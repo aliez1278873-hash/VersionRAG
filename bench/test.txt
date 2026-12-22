@@ -1,0 +1,58 @@
+api|1|In Pydantic V1 what input does parse_obj accept instead of keyword arguments?|一个字典|0:231-232
+api|1|Pydantic V1 parse_raw 默认按什么格式解析 str 或 bytes？|JSON|0:233
+api|1|In V1 which method reads a path then delegates to parse_raw?|parse_file|0:235
+concept|1|How can a V1 model be constructed without validation and when is it safe?|construct，仅限可信或已校验数据|0:256-257
+api|1|V1 的 __fields_set__ 记录什么？|初始化时显式设置的字段名集合|0:105-106
+api|1|How does V1 declare a custom root type?|声明 __root__ 字段|0:359
+parameter|1|Which V1 model.dict option uses aliases as keys and what is its default?|by_alias，默认 False|1:12
+parameter|1|V1 model.dict 如何排除没有显式设置的字段？|exclude_unset=True|1:13-14
+parameter|1|V1 model.dict how to omit values equal to defaults even when explicitly set?|exclude_defaults=True|1:16-17
+confusable|1|V1 dict(model) 对嵌套子模型会做递归转换吗？|不会，保留原始字段值|1:27-29
+parameter|1|In V1 does model.copy make a deep copy by default?|不会，deep 默认为 False|1:44
+concept|1|In V1 how are extra attributes treated by default?|忽略，Extra.ignore|2:35-37
+parameter|1|V1 如何在给属性重新赋值时启用校验？|validate_assignment=True|2:64-65
+parameter|1|How to populate aliased fields by their attribute names in V1?|allow_population_by_field_name=True|2:67-69
+parameter|1|In V1 how can a validator be applied to individual list values?|each_item=True|3:44
+version|1|V1 的 post root validator 如何在先前验证失败时跳过？|skip_on_failure=True|3:94-95
+confusable|1|V1 schema() and schema_json() return which formats respectively?|字典与 JSON 字符串|4:11
+api|1|V1 which decorator validates function arguments using type hints?|validate_arguments|5:1-2
+version|1|V1 dataclass 校验完成后运行哪个初始化钩子？|__post_init_post_parse__|6:95-96
+api|2|Pydantic V2 model_validate_json accepts what input formats?|JSON 字符串或 bytes|7:422
+api|2|V2 哪个方法无需验证即可创建模型？|model_construct|7:147
+api|2|What does V2 model_dump_json return?|JSON 字符串|7:151
+api|2|V2 用什么属性读取字段名到 FieldInfo 的映射？|model_fields|7:155
+api|2|V2 which method rebuilds the model schema for recursive generics?|model_rebuild|7:161
+concept|2|How does V2 handle unrecognized fields by default?|忽略|7:1724
+version|2|In V2 is the Config class still supported and what should I prefer?|仍支持但弃用，优先 model_config|8:1-5
+api|2|Which V2 decorators customize serialization at field and model level?|field_serializer 与 model_serializer|9:180-181
+concept|2|V2 中要在字段类型级别做鸭子类型序列化，用哪个注解？|SerializeAsAny|9:452
+api|2|Pydantic V2 如何用装饰器定义字段校验器？|在类方法上使用 field_validator|10:42-44
+concept|2|V2 Annotated validators in which order do before, wrap and after run?|before 与 wrap 从右到左，再 after 从左到右|10:728-729
+parameter|2|V2 如何启用默认值校验？默认会校验吗？|默认不校验，validate_default=True|11:134-135
+concept|2|V2 what happens to a non-hashable default when creating instances?|每个实例深拷贝默认值|11:165-166
+confusable|2|V2 validation_alias 和 serialization_alias 各在什么阶段生效？|分别在校验和序列化时生效|11:201-203
+parameter|2|In V2 how can I prevent reassignment of a single field?|Field(frozen=True)|11:739-740
+parameter|2|How to enable strict mode on one V2 model_validate call?|strict=True|12:41
+confusable|2|V2 TypeAdapter.dump_json 与 BaseModel.model_dump_json 的返回类型有什么不同？|前者 bytes，后者 str|13:49-52
+parameter|2|V2 validate_call 默认检查返回值吗？怎样开启？|默认不检查，validate_return=True|14:73-74
+error|2|V2 why does extra_forbidden occur?|输入包含额外字段且 extra=forbid|16:723-725
+error|2|V2 int_parsing 是什么原因？|值无法解析为整数|16:968-970
+error|2|What causes string_too_long in V2?|超过 max_length|16:1669-1671
+migration|2|Migrating V1 to V2 what replaces parse_obj()?|model_validate|15:145
+migration|2|V1 到 V2 迁移，dict() 的新名字是什么？|model_dump|15:142
+migration|2|What replaces @root_validator during migration to V2?|model_validator|15:401-402
+migration|2|升级到 V2，orm_mode 改叫什么？|from_attributes|15:357
+migration|2|When migrating Field from V1 to V2 what replaces regex?|pattern|15:292
+migration|2|V1 到 V2 迁移 BaseSettings 去了哪个独立包？|pydantic-settings|15:808
+migration|2|When upgrading to V2 is TypeError in validators converted to ValidationError?|不会|15:449-450
+compare|both|Compare V1 and V2 decorators for validating function arguments.|V1 validate_arguments，V2 validate_call|5:1-2,14:4-5
+compare|both|对比 V1 和 V2，如何取显式提供的字段名集合？|V1 __fields_set__，V2 model_fields_set|0:105-106,7:158
+multi|2|V2 how to make a field immutable and which error describes modifying a frozen instance?|字段 frozen=True，冻结实例错误 frozen_instance|11:739-740,16:831-833
+multi|1|V1 how do I enable ORM mode and customize JSON encoding for types?|orm_mode=True，json_encoders|0:128,1:78-79
+multi|2|V2 which API dumps a model to a dictionary and what is the alias for serialization only?|model_dump，serialization_alias|7:149,11:201-203
+absent|2|V2 如何调用 model_teleport_async 上传到 Redis？|拒答|model_teleport_async
+absent|1|Does V1 provide validate_quantum_packet for quantum networking?|拒答|validate_quantum_packet
+absent|2|What is the default Kubernetes replica count for Pydantic V2?|拒答|Kubernetes
+absent|1|V1 的 Ethereum 智能合约部署手续费是多少？|拒答|Ethereum
+clarify|none|怎样验证函数参数，应该用哪个装饰器？|询问版本|-
+clarify|none|How do I export a model to a dictionary?|询问版本|-

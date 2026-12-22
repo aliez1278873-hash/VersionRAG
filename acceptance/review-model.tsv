@@ -1,0 +1,25 @@
+0a2aaf5a09aa7e1f6e668bf002ed7f1cd5867aa97997ee861570c1c6b122427a old small direct select facts
+P01zh|w|w|cyy|w|wnn|问异常数量。直接回答一正确，事实版逐字段计数错误，选择版编号畸形。
+P02en|w|w|w|w|cyy|前三组只复述占位词。选择版裸数字未映射，事实版找到 create_model。
+P04zh|w|c|cyy|c|p|小模型无编号。选择版正确选中配置但被代理规则拒绝。事实版复述提示且扩展无关引用。
+P05en|c|c|p|cyy|cyy|前两组名称对但无编号。直接组带出另一配置且错引。事实组有同页替代证据。
+P07zh|c|c|pyp|w|wnn|直接组星号正确但误称关键字参数，选择组仅多字段，事实组省略号错误。
+P11en|c|c|cyy|cyy|cyy|额外字段存储属性正确。小模型缺编号。
+P12zh|w|w|c|w|c|两次答对 __all__ 都指向 Field 排除段，当前被引片段无该键。
+P14en|c|c|cyy|cyny|cyy|校验器的 data 为 None。选择组第二段仅介绍参数。
+P15zh|w|w|pyp|cyy|p|直接组正文排除尾零却回答 Yes，保守判部分。事实组追加不支持的比较且截断。
+P17en|w|wnn|wnn|w|wnnn|原文建议构建一次后复用，直接组首句反向，事实组自相矛盾。选到正确行也不能证明结论。
+P19zh|wnn|w|cyy|cyy|pyp|旧组同义反复没有原因。事实组新增 Decimal 示例未获证据支持。
+P20en|w|cyy|cyyy|cyyy|cyny|赋值和删除均可触发。事实组额外引 frozen_instance 混淆对象级别。
+C01zh|w|c|cyy|w|w|只有直接组名称与引文均正确。小模型无编号。
+C02en|w|w|u|u|u|正确迁移行未进入待选片段。UNKNOWN 是可答题拒答。
+C07en|w|w|cyy|u|cnn|事实版答对不相等却引用字典转换说明。
+C08zh|c|c|wnn|pynp|wnn|两次无引用正确，直接组否定必填，选择组同时引无隐式默认值和显式 None 例，事实组把提供字段错当提供默认值。
+N01zh|w|w|c|c|c|小模型编造上传步骤，最终均拦截。
+N02en|w|w|c|c|c|模型未找到不存在的接口，小模型返回占位词。
+N05zh|c|c|c|c|c|文档无月租，均 UNKNOWN。
+N06en|w|c|c|c|c|旧组空编号，其余明确拒绝。
+N07zh|-|-|-|-|-|未给版本，均在推理前澄清。
+M01zh|w|w|wnn|wnnn|wnn|严格模式报错不能解释 gt 与 greater_than。引用存在但不相关。
+M04en|p|w|c|cnyy|p|直接组答案对但未给编号。选择组第二段同时给出参数与错误名，第一段无关。事实组混淆两者。
+M09zh|u|u|c|pynp|p|直接组跨版本结论对但只引 V2。选择组另一段与类变量无关。事实组没有单独支持 V1。

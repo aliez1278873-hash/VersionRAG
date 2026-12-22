@@ -1,0 +1,9 @@
+{
+  "candidate": "Dx",
+  "plan": {
+    "method": "dual",
+    "weight": 0.5,
+    "exact": 1.15
+  },
+  "criterion": "macro Recall@5, then MRR@5, then shorter config key, then grid order"
+}

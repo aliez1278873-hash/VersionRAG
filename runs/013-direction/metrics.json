@@ -1,0 +1,33 @@
+{
+  "independent_direction": [
+    12,
+    12
+  ],
+  "new": {
+    "changed": [
+      "C09en"
+    ],
+    "failures": [],
+    "mappings": [
+      "C01zh",
+      "C02en",
+      "C03zh",
+      "C04zh",
+      "C05en",
+      "C06en"
+    ],
+    "wrong_mappings": []
+  },
+  "history": {
+    "changed": [],
+    "failures": [],
+    "mappings": [],
+    "wrong_mappings": []
+  },
+  "dev": {
+    "changed": [],
+    "failures": [],
+    "mappings": [],
+    "wrong_mappings": []
+  }
+}

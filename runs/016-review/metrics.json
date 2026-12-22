@@ -1,0 +1,260 @@
+{
+  "old": {
+    "calls": 23,
+    "positive": 19,
+    "negative": 4,
+    "clarify": 1,
+    "stages": {
+      "retrieved": 15,
+      "kept": 14,
+      "cited": 2
+    },
+    "raw": {
+      "w": 12,
+      "c": 5,
+      "p": 1,
+      "u": 1
+    },
+    "outcomes": {
+      "false_refusal": 18,
+      "wrong": 1
+    },
+    "first_loss": {
+      "model": 10,
+      "guard_or_citation": 4,
+      "retrieval": 4,
+      "construction": 1
+    },
+    "refused": 4,
+    "valid": [
+      0,
+      1
+    ],
+    "supported": [
+      0,
+      1
+    ],
+    "grounded_correct": 0,
+    "checks": {
+      "format": 9,
+      "range": 9,
+      "source": 9,
+      "membership": 9,
+      "version": 9,
+      "related_proxy": 8,
+      "passed": 2
+    },
+    "ms": [
+      4604.521199998999,
+      6108.23484999928
+    ]
+  },
+  "small": {
+    "calls": 23,
+    "positive": 19,
+    "negative": 4,
+    "clarify": 1,
+    "stages": {
+      "retrieved": 15,
+      "kept": 15,
+      "cited": 4
+    },
+    "raw": {
+      "w": 10,
+      "c": 8,
+      "u": 1
+    },
+    "outcomes": {
+      "false_refusal": 17,
+      "wrong": 1,
+      "correct": 1
+    },
+    "first_loss": {
+      "model": 8,
+      "guard_or_citation": 6,
+      "ok": 1,
+      "retrieval": 4
+    },
+    "refused": 4,
+    "valid": [
+      1,
+      2
+    ],
+    "supported": [
+      1,
+      2
+    ],
+    "grounded_correct": 1,
+    "checks": {
+      "format": 9,
+      "range": 9,
+      "source": 9,
+      "membership": 9,
+      "version": 9,
+      "related_proxy": 9,
+      "passed": 3
+    },
+    "ms": [
+      2433.050899999216,
+      3735.576940001556
+    ]
+  },
+  "direct": {
+    "calls": 23,
+    "positive": 19,
+    "negative": 4,
+    "clarify": 1,
+    "stages": {
+      "retrieved": 15,
+      "kept": 15,
+      "cited": 12
+    },
+    "raw": {
+      "c": 11,
+      "w": 4,
+      "p": 3,
+      "u": 1
+    },
+    "outcomes": {
+      "correct": 8,
+      "false_refusal": 6,
+      "partial": 2,
+      "wrong": 3
+    },
+    "first_loss": {
+      "ok": 8,
+      "model": 5,
+      "guard_or_citation": 2,
+      "retrieval": 4
+    },
+    "refused": 4,
+    "valid": [
+      11,
+      14
+    ],
+    "supported": [
+      8,
+      13
+    ],
+    "grounded_correct": 8,
+    "checks": {
+      "format": 17,
+      "range": 17,
+      "source": 17,
+      "membership": 17,
+      "version": 16,
+      "related_proxy": 17,
+      "passed": 13
+    },
+    "ms": [
+      10217.073900003015,
+      13260.89321999898
+    ]
+  },
+  "select": {
+    "calls": 23,
+    "positive": 19,
+    "negative": 4,
+    "clarify": 1,
+    "stages": {
+      "retrieved": 15,
+      "kept": 10,
+      "cited": 7
+    },
+    "raw": {
+      "w": 7,
+      "c": 8,
+      "u": 2,
+      "p": 2
+    },
+    "outcomes": {
+      "false_refusal": 9,
+      "correct": 7,
+      "partial": 2,
+      "wrong": 1
+    },
+    "first_loss": {
+      "construction": 4,
+      "model": 3,
+      "guard_or_citation": 1,
+      "ok": 7,
+      "retrieval": 4
+    },
+    "refused": 4,
+    "valid": [
+      10,
+      16
+    ],
+    "supported": [
+      7,
+      10
+    ],
+    "grounded_correct": 7,
+    "checks": {
+      "format": 11,
+      "range": 15,
+      "source": 15,
+      "membership": 15,
+      "version": 15,
+      "related_proxy": 14,
+      "passed": 10
+    },
+    "ms": [
+      4595.918799997889,
+      7165.501439998115
+    ]
+  },
+  "facts": {
+    "calls": 23,
+    "positive": 19,
+    "negative": 4,
+    "clarify": 1,
+    "stages": {
+      "retrieved": 15,
+      "kept": 10,
+      "cited": 7
+    },
+    "raw": {
+      "w": 6,
+      "c": 7,
+      "p": 5,
+      "u": 1
+    },
+    "outcomes": {
+      "wrong": 5,
+      "correct": 6,
+      "false_refusal": 7,
+      "partial": 1
+    },
+    "first_loss": {
+      "construction": 4,
+      "ok": 6,
+      "model": 4,
+      "guard_or_citation": 1,
+      "retrieval": 4
+    },
+    "refused": 4,
+    "valid": [
+      6,
+      14
+    ],
+    "supported": [
+      5,
+      12
+    ],
+    "grounded_correct": 5,
+    "checks": {
+      "format": 17,
+      "range": 17,
+      "source": 17,
+      "membership": 17,
+      "version": 16,
+      "related_proxy": 16,
+      "passed": 12
+    },
+    "ms": [
+      2400.0087000022177,
+      4824.690980000376
+    ]
+  }
+}

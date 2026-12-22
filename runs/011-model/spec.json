@@ -1,0 +1,68 @@
+{
+  "config": {
+    "index": "002-index",
+    "selected_by": "003-dev/005-dev-context",
+    "plan": {
+      "method": "dual",
+      "weight": 0.5,
+      "exact": 1.15
+    },
+    "budget": 640,
+    "model": "q3",
+    "strategy": "A",
+    "comparison": {
+      "old": [
+        "q2",
+        "800",
+        "A"
+      ],
+      "small": [
+        "q2",
+        "window",
+        "A"
+      ],
+      "direct": [
+        "q3",
+        "window",
+        "A"
+      ],
+      "select": [
+        "q3",
+        "window",
+        "B"
+      ],
+      "facts": [
+        "q3",
+        "window",
+        "C"
+      ]
+    }
+  },
+  "selection": [
+    "P01zh",
+    "P02en",
+    "P04zh",
+    "P05en",
+    "P07zh",
+    "P11en",
+    "P12zh",
+    "P14en",
+    "P15zh",
+    "P17en",
+    "P19zh",
+    "P20en",
+    "C01zh",
+    "C02en",
+    "C07en",
+    "C08zh",
+    "M01zh",
+    "M04en",
+    "M09zh",
+    "N01zh",
+    "N02en",
+    "N05zh",
+    "N06en",
+    "N07zh"
+  ],
+  "split": "new"
+}

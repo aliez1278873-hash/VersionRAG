@@ -1,0 +1,78 @@
+{
+  "320": {
+    "n": 52,
+    "gold": 57,
+    "retrieved": 45,
+    "kept": 22,
+    "added": 0,
+    "retention": 0.4888888888888889,
+    "end_recall": 0.375,
+    "full": 19,
+    "multi_n": 5,
+    "multi_full": 2,
+    "unlabelled": 0.9153846153846154,
+    "tokens": 453.40384615384613,
+    "thirds": [
+      16,
+      2,
+      4
+    ]
+  },
+  "800": {
+    "n": 52,
+    "gold": 57,
+    "retrieved": 45,
+    "kept": 42,
+    "added": 0,
+    "retention": 0.9333333333333333,
+    "end_recall": 0.75,
+    "full": 39,
+    "multi_n": 5,
+    "multi_full": 3,
+    "unlabelled": 0.8384615384615385,
+    "tokens": 824.8076923076923,
+    "thirds": [
+      32,
+      5,
+      5
+    ]
+  },
+  "full": {
+    "n": 52,
+    "gold": 57,
+    "retrieved": 45,
+    "kept": 45,
+    "added": 0,
+    "retention": 1.0,
+    "end_recall": 0.8076923076923077,
+    "full": 42,
+    "multi_n": 5,
+    "multi_full": 3,
+    "unlabelled": 0.8269230769230769,
+    "tokens": 1001.4423076923077,
+    "thirds": [
+      33,
+      6,
+      6
+    ]
+  },
+  "window640": {
+    "n": 52,
+    "gold": 57,
+    "retrieved": 45,
+    "kept": 44,
+    "added": 1,
+    "retention": 0.9777777777777777,
+    "end_recall": 0.8076923076923077,
+    "full": 42,
+    "multi_n": 5,
+    "multi_full": 3,
+    "unlabelled": 0.8221343873517787,
+    "tokens": 574.0769230769231,
+    "thirds": [
+      33,
+      11,
+      1
+    ]
+  }
+}

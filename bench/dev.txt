@@ -1,0 +1,18 @@
+parameter|1|How to exclude None values in V1 model.dict?|exclude_none=True|1:18-19
+concept|1|V1 what configuration strips whitespace from strings?|anystr_strip_whitespace|2:16-17
+api|1|What does V1 __fields__ contain?|字段字典|0:108-109
+parameter|1|V1 how to reuse validator functions?|allow_reuse=True|3:70-71
+parameter|1|V1 schema 如何自定义引用格式？|ref_template|4:28-29
+version|1|V1 validate_arguments validates return values by default?|否|5:145
+concept|2|In V2 what method validates a nested dictionary with string values in JSON mode?|model_validate_strings|7:425-426
+api|2|What is V2 model_extra?|校验时设置的额外字段|7:157
+parameter|2|V2 default_factory with one required argument receives what?|已校验数据的字典|11:113
+api|2|V2 validate_call how to access the original function?|raw_function|14:248
+error|2|In V2 why do I see a missing error?|缺少必填字段|16:1314-1316
+migration|2|Migrating to V2 what replaces update_forward_refs?|model_rebuild|15:146
+migration|2|V1 到 V2 迁移，validate_arguments 改成什么？|validate_call|15:497
+migration|2|When migrating V1 to V2 what replaces allow_mutation on Field?|frozen|15:291
+compare|both|Compare V1 and V2 configuration entry points.|Config 与 model_config|2:1,8:1
+multi|2|V2 how to copy a model and to strictly validate a field?|model_copy，Field(strict=True)|7:152,12:43
+absent|2|V2 how to use automatic lunar_sync?|拒答|lunar_sync
+clarify|none|怎样设置模型的配置？|询问版本|-

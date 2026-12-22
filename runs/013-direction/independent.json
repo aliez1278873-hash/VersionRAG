@@ -1,0 +1,74 @@
+[
+  {
+    "id": "R01",
+    "query": "迁移到 V2 后，V1 的 update_forward_refs 改用哪个名字？",
+    "expected": "forward",
+    "actual": "forward"
+  },
+  {
+    "id": "R02",
+    "query": "When migrating to V1 from V2, what did model_construct used to be called?",
+    "expected": "reverse",
+    "actual": "reverse"
+  },
+  {
+    "id": "R03",
+    "query": "Migrating to Pydantic 2.10.6 from 1.10.15, can a generic model take a V1 model as a type parameter?",
+    "expected": "forward",
+    "actual": "forward"
+  },
+  {
+    "id": "R04",
+    "query": "迁移到 V1 后，V2 的 model_dump_json 如何改名？",
+    "expected": "reverse",
+    "actual": "reverse"
+  },
+  {
+    "id": "R05",
+    "query": "从 V1 切换到 V2，未配置别名时 alias 属性的返回值会变吗？",
+    "expected": "forward",
+    "actual": "forward"
+  },
+  {
+    "id": "R06",
+    "query": "Pydantic 2.10.6 → 1.10.15，model_fields 在旧项目里叫什么？",
+    "expected": "reverse",
+    "actual": "reverse"
+  },
+  {
+    "id": "R07",
+    "query": "我升级到 Pydantic V2 后，普通 dataclass 还能沿用 V1 的父类配置吗？",
+    "expected": "forward",
+    "actual": "forward"
+  },
+  {
+    "id": "R08",
+    "query": "If I downgrade from V2 to V1, do AnyUrl objects still inherit from str there?",
+    "expected": "reverse",
+    "actual": "reverse"
+  },
+  {
+    "id": "R09",
+    "query": "Compare V2 and V1 model equality prerequisites.",
+    "expected": "compare",
+    "actual": "compare"
+  },
+  {
+    "id": "R10",
+    "query": "Does Pydantic v2.10 include a mypy plugin?",
+    "expected": "single",
+    "actual": "single"
+  },
+  {
+    "id": "R11",
+    "query": "我的项目需要迁移，泛型参数会变吗？",
+    "expected": "clarify",
+    "actual": "clarify"
+  },
+  {
+    "id": "R12",
+    "query": "Pydantic V1.10.9 升级到 V2.10.6 如何设置 from_orm？",
+    "expected": "unsupported",
+    "actual": "unsupported"
+  }
+]

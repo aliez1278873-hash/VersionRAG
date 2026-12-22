@@ -1,0 +1,178 @@
+[
+  {
+    "id": "R01",
+    "query": "迁移到 V2 后，V1 的 update_forward_refs 改用哪个名字？",
+    "expected": "forward",
+    "answer": "model_rebuild",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L146-L146",
+        "start": 146,
+        "end": 146,
+        "quote": "| `update_forward_refs()` | `model_rebuild()` |"
+      }
+    ],
+    "review": "AI checked, human pending. Routing only"
+  },
+  {
+    "id": "R02",
+    "query": "When migrating to V1 from V2, what did model_construct used to be called?",
+    "expected": "reverse",
+    "answer": "construct",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L140-L140",
+        "start": 140,
+        "end": 140,
+        "quote": "| `construct()` | `model_construct()` |"
+      }
+    ],
+    "review": "AI checked, human pending. Routing only"
+  },
+  {
+    "id": "R03",
+    "query": "Migrating to Pydantic 2.10.6 from 1.10.15, can a generic model take a V1 model as a type parameter?",
+    "expected": "forward",
+    "answer": "不支持混用",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L263-L264",
+        "start": 263,
+        "end": 264,
+        "quote": "Mixing of V1 and V2 models is not supported which means that type parameters of such generic `BaseModel` (V2)\ncannot be V1 models."
+      }
+    ],
+    "review": "AI checked, human pending. Routing only"
+  },
+  {
+    "id": "R04",
+    "query": "迁移到 V1 后，V2 的 model_dump_json 如何改名？",
+    "expected": "reverse",
+    "answer": "json",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L144-L144",
+        "start": 144,
+        "end": 144,
+        "quote": "| `json()` | `model_dump_json()` |"
+      }
+    ],
+    "review": "AI checked, human pending. Routing only"
+  },
+  {
+    "id": "R05",
+    "query": "从 V1 切换到 V2，未配置别名时 alias 属性的返回值会变吗？",
+    "expected": "forward",
+    "answer": "字段名改为 None",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L282-L283",
+        "start": 282,
+        "end": 283,
+        "quote": "In Pydantic V1, the `alias` property returns the field's name when no alias is set.\nIn Pydantic V2, this behavior has changed to return `None` when no alias is set."
+      }
+    ],
+    "review": "AI checked, human pending. Routing only"
+  },
+  {
+    "id": "R06",
+    "query": "Pydantic 2.10.6 → 1.10.15，model_fields 在旧项目里叫什么？",
+    "expected": "reverse",
+    "answer": "__fields__",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L137-L137",
+        "start": 137,
+        "end": 137,
+        "quote": "| `__fields__` | `model_fields` |"
+      }
+    ],
+    "review": "AI checked, human pending. Routing only"
+  },
+  {
+    "id": "R07",
+    "query": "我升级到 Pydantic V2 后，普通 dataclass 还能沿用 V1 的父类配置吗？",
+    "expected": "forward",
+    "answer": "不再沿用",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L318-L319",
+        "start": 318,
+        "end": 319,
+        "quote": "* In Pydantic V1, if you used a vanilla (i.e., non-Pydantic) dataclass as a field, the config of the parent type would\n    be used as though it was the config for the dataclass itself as well. In Pydantic V2, this is no longer the case."
+      }
+    ],
+    "review": "AI checked, human pending. Routing only"
+  },
+  {
+    "id": "R08",
+    "query": "If I downgrade from V2 to V1, do AnyUrl objects still inherit from str there?",
+    "expected": "reverse",
+    "answer": "V1 继承 str",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L829-L830",
+        "start": 829,
+        "end": 830,
+        "quote": "In Pydantic V1 the [`AnyUrl`][pydantic.networks.AnyUrl] type inherited from `str`, and all the other\n`Url` and `Dsn` types inherited from these. In Pydantic V2 these types are built on two new `Url` and `MultiHostUrl`"
+      }
+    ],
+    "review": "AI checked, human pending. Routing only"
+  },
+  {
+    "id": "R09",
+    "query": "Compare V2 and V1 model equality prerequisites.",
+    "expected": "compare",
+    "answer": "V2 要求另一方为模型",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L152-L153",
+        "start": 152,
+        "end": 153,
+        "quote": "* The `__eq__` method has changed for models.\n    * Models can only be equal to other `BaseModel` instances."
+      }
+    ],
+    "review": "AI checked, human pending. Routing only"
+  },
+  {
+    "id": "R10",
+    "query": "Does Pydantic v2.10 include a mypy plugin?",
+    "expected": "single",
+    "answer": "包含",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L890-L890",
+        "start": 890,
+        "end": 890,
+        "quote": "Pydantic V2 contains a [mypy](https://mypy.readthedocs.io/en/stable/extending_mypy.html#configuring-mypy-to-use-plugins) plugin in"
+      }
+    ],
+    "review": "AI checked, human pending. Routing only"
+  },
+  {
+    "id": "R11",
+    "query": "我的项目需要迁移，泛型参数会变吗？",
+    "expected": "clarify",
+    "answer": "澄清迁移方向",
+    "evidence": [],
+    "review": "AI checked, human pending. Routing only"
+  },
+  {
+    "id": "R12",
+    "query": "Pydantic V1.10.9 升级到 V2.10.6 如何设置 from_orm？",
+    "expected": "unsupported",
+    "answer": "声明快照不匹配",
+    "evidence": [],
+    "review": "AI checked, human pending. Routing only"
+  }
+]

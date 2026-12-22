@@ -1,0 +1,2632 @@
+[
+  {
+    "id": "P01zh",
+    "query": "V1 校验输入时有五个字段出错，会抛几个异常？",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P01en",
+    "query": "In V1 if five fields fail validation, how many exceptions are raised?",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P02zh",
+    "query": "V1 运行期间才知道模型结构，用哪个函数动态创建？",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P02en",
+    "query": "Which V1 function creates a model when its shape is known only at runtime?",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P03zh",
+    "query": "V1 字段校验能读取声明在它后面的字段值吗？",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P03en",
+    "query": "Can a V1 field validator access values of later fields?",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P04zh",
+    "query": "V1 什么配置可以覆盖默认错误消息模板？",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P04en",
+    "query": "Which V1 configuration overrides default error message templates?",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P05zh",
+    "query": "V1 自动把字段名转换成别名的可调用配置项叫什么？",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P05en",
+    "query": "Which V1 configuration callable generates an alias from a field name?",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P06zh",
+    "query": "V1 怎样禁止浮点字段接受无穷大和非数值 NaN？",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P06en",
+    "query": "How can V1 disallow infinity and NaN for float fields?",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P07zh",
+    "query": "V1 同一个校验器应用于所有字段需要传哪种通配符？",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P07en",
+    "query": "Which wildcard applies a single V1 validator to all fields?",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P08zh",
+    "query": "V1 只验证装饰后函数的参数但不执行函数，调用哪个绑定方法？",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P08en",
+    "query": "Which bound V1 method validates arguments without actually calling the decorated function?",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P09zh",
+    "query": "V1 数据类没有 json 方法，转 JSON 要借助什么编码器？",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P09en",
+    "query": "Which encoder dumps V1 dataclasses to JSON when they lack a json method?",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P10zh",
+    "query": "V1 自定义字段类型如何用类方法修改生成的模式？",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P10en",
+    "query": "Which class method customizes the generated schema for a custom V1 field type?",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P11zh",
+    "query": "V2 允许额外字段后，这些值保存在模型的哪个特殊属性里？",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P11en",
+    "query": "Where are extra fields stored in V2 when allowed?",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P12zh",
+    "query": "V2 序列化时从列表的每个成员排除相同字段，字典用哪个特殊键？",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P12en",
+    "query": "Which special dictionary key excludes a field from every member of a list during V2 serialization?",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P13zh",
+    "query": "V2 序列化子类实例时，默认包含子类新增的字段吗？",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P13en",
+    "query": "Does default V2 serialization include subclass-only fields beyond the annotated model type?",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P14zh",
+    "query": "V2 模型级校验器中 ValidationInfo.data 是什么值？",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P14en",
+    "query": "What is ValidationInfo.data for V2 model validators?",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P15zh",
+    "query": "V2 decimal_places 计数是否包含末尾的小数零？",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P15en",
+    "query": "Does V2 decimal_places count trailing decimal zeroes?",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P16zh",
+    "query": "V2 哪个装饰器会在序列化模型时包含计算属性？",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P16en",
+    "query": "Which V2 decorator includes computed properties during model serialization?",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P17zh",
+    "query": "V2 性能敏感的循环中应该反复创建 TypeAdapter 吗？",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P17en",
+    "query": "Should I repeatedly construct a TypeAdapter in a performance-critical V2 loop?",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P18zh",
+    "query": "V2 的 TypeAdapter 如何推迟核心模式构建，到什么时候才构建？",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P18en",
+    "query": "How can V2 TypeAdapter defer core schema construction and until when?",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P19zh",
+    "query": "V2 什么时候会报 json_type？",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P19en",
+    "query": "When does V2 raise json_type?",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P20zh",
+    "query": "V2 触发 frozen_field 的两种操作是什么？",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "P20en",
+    "query": "Which two operations trigger frozen_field in V2?",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "C01zh",
+    "query": "V1 升级到 V2，anystr_lower 改成什么配置？",
+    "old": {
+      "requested": [
+        "1",
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。方向为 V1 → V2，依据 V2 官方迁移指南。",
+      "versions": [
+        "2"
+      ],
+      "kind": "forward",
+      "source": "1",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "1",
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。方向为 V1 → V2，依据 V2 官方迁移指南。",
+      "versions": [
+        "2"
+      ],
+      "kind": "forward",
+      "source": "1",
+      "target": "2"
+    },
+    "tool": {
+      "action": "mapping",
+      "found": {
+        "anystr_lower": {
+          "chunk": "4f7bee59010ef520",
+          "tag": "v2.10.6",
+          "section": "Migration guide / Changes to config",
+          "quote": "* `anystr_lower` → `str_to_lower`",
+          "start": 351,
+          "end": 351,
+          "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L351-L351",
+          "destination": "str_to_lower"
+        }
+      },
+      "missing": [],
+      "message": "仅核对名称对应关系，不能保证语义或行为完全等价。"
+    },
+    "ok": true,
+    "exact_mapping": true
+  },
+  {
+    "id": "C02en",
+    "query": "Downgrading V2 to V1, what is the old name for ignored_types?",
+    "old": {
+      "requested": [
+        "2",
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。方向为 V2 → V1，依据 V2 官方迁移指南。",
+      "versions": [
+        "2"
+      ],
+      "kind": "reverse",
+      "source": "2",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "2",
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。方向为 V2 → V1，依据 V2 官方迁移指南。",
+      "versions": [
+        "2"
+      ],
+      "kind": "reverse",
+      "source": "2",
+      "target": "1"
+    },
+    "tool": {
+      "action": "mapping",
+      "found": {
+        "ignored_types": {
+          "chunk": "4f7bee59010ef520",
+          "tag": "v2.10.6",
+          "section": "Migration guide / Changes to config",
+          "quote": "* `keep_untouched` → `ignored_types`",
+          "start": 354,
+          "end": 354,
+          "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L354-L354",
+          "destination": "keep_untouched"
+        }
+      },
+      "missing": [],
+      "message": "仅核对名称对应关系，不能保证语义或行为完全等价。"
+    },
+    "ok": true,
+    "exact_mapping": true
+  },
+  {
+    "id": "C03zh",
+    "query": "从 V1 到 V2，schema_extra 配置改成什么？",
+    "old": {
+      "requested": [
+        "1",
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。方向为 V1 → V2，依据 V2 官方迁移指南。",
+      "versions": [
+        "2"
+      ],
+      "kind": "forward",
+      "source": "1",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "1",
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。方向为 V1 → V2，依据 V2 官方迁移指南。",
+      "versions": [
+        "2"
+      ],
+      "kind": "forward",
+      "source": "1",
+      "target": "2"
+    },
+    "tool": {
+      "action": "mapping",
+      "found": {
+        "schema_extra": {
+          "chunk": "4f7bee59010ef520",
+          "tag": "v2.10.6",
+          "section": "Migration guide / Changes to config",
+          "quote": "* `schema_extra` → `json_schema_extra`",
+          "start": 358,
+          "end": 358,
+          "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L358-L358",
+          "destination": "json_schema_extra"
+        }
+      },
+      "missing": [],
+      "message": "仅核对名称对应关系，不能保证语义或行为完全等价。"
+    },
+    "ok": true,
+    "exact_mapping": true
+  },
+  {
+    "id": "C04zh",
+    "query": "V2 降级到 V1，str_max_length 对应哪个名称？",
+    "old": {
+      "requested": [
+        "2",
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。方向为 V2 → V1，依据 V2 官方迁移指南。",
+      "versions": [
+        "2"
+      ],
+      "kind": "reverse",
+      "source": "2",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "2",
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。方向为 V2 → V1，依据 V2 官方迁移指南。",
+      "versions": [
+        "2"
+      ],
+      "kind": "reverse",
+      "source": "2",
+      "target": "1"
+    },
+    "tool": {
+      "action": "mapping",
+      "found": {
+        "str_max_length": {
+          "chunk": "4f7bee59010ef520",
+          "tag": "v2.10.6",
+          "section": "Migration guide / Changes to config",
+          "quote": "* `max_anystr_length` → `str_max_length`",
+          "start": 355,
+          "end": 355,
+          "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L355-L355",
+          "destination": "max_anystr_length"
+        }
+      },
+      "missing": [],
+      "message": "仅核对名称对应关系，不能保证语义或行为完全等价。"
+    },
+    "ok": true,
+    "exact_mapping": true
+  },
+  {
+    "id": "C05en",
+    "query": "V1 to V2 migration: what replaces __private_attributes__?",
+    "old": {
+      "requested": [
+        "1",
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。方向为 V1 → V2，依据 V2 官方迁移指南。",
+      "versions": [
+        "2"
+      ],
+      "kind": "forward",
+      "source": "1",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "1",
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。方向为 V1 → V2，依据 V2 官方迁移指南。",
+      "versions": [
+        "2"
+      ],
+      "kind": "forward",
+      "source": "1",
+      "target": "2"
+    },
+    "tool": {
+      "action": "mapping",
+      "found": {
+        "__private_attributes__": {
+          "chunk": "fad73309e4e0d7ed",
+          "tag": "v2.10.6",
+          "section": "Migration guide / Changes to `pydantic.BaseModel`",
+          "quote": "| `__private_attributes__` | `__pydantic_private__` |",
+          "start": 138,
+          "end": 138,
+          "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L138-L138",
+          "destination": "__pydantic_private__"
+        }
+      },
+      "missing": [],
+      "message": "仅核对名称对应关系，不能保证语义或行为完全等价。"
+    },
+    "ok": true,
+    "exact_mapping": true
+  },
+  {
+    "id": "C06en",
+    "query": "From V2 back to V1, which attribute corresponds to __pydantic_validator__?",
+    "old": {
+      "requested": [
+        "2",
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。方向为 V2 → V1，依据 V2 官方迁移指南。",
+      "versions": [
+        "2"
+      ],
+      "kind": "reverse",
+      "source": "2",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "2",
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。方向为 V2 → V1，依据 V2 官方迁移指南。",
+      "versions": [
+        "2"
+      ],
+      "kind": "reverse",
+      "source": "2",
+      "target": "1"
+    },
+    "tool": {
+      "action": "mapping",
+      "found": {
+        "__pydantic_validator__": {
+          "chunk": "fad73309e4e0d7ed",
+          "tag": "v2.10.6",
+          "section": "Migration guide / Changes to `pydantic.BaseModel`",
+          "quote": "| `__validators__` | `__pydantic_validator__` |",
+          "start": 139,
+          "end": 139,
+          "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L139-L139",
+          "destination": "__validators__"
+        }
+      },
+      "missing": [],
+      "message": "仅核对名称对应关系，不能保证语义或行为完全等价。"
+    },
+    "ok": true,
+    "exact_mapping": true
+  },
+  {
+    "id": "C07en",
+    "query": "After upgrading to V2, are models equal to dictionaries containing their data?",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。方向为 V1 → V2，依据 V2 官方迁移指南。",
+      "versions": [
+        "2"
+      ],
+      "kind": "forward",
+      "source": "1",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。方向为 V1 → V2，依据 V2 官方迁移指南。",
+      "versions": [
+        "2"
+      ],
+      "kind": "forward",
+      "source": "1",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "C08zh",
+    "query": "V1 迁移到 V2 后，Optional[T] 没写默认值时还必须提供吗？",
+    "old": {
+      "requested": [
+        "1",
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。方向为 V1 → V2，依据 V2 官方迁移指南。",
+      "versions": [
+        "2"
+      ],
+      "kind": "forward",
+      "source": "1",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "1",
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。方向为 V1 → V2，依据 V2 官方迁移指南。",
+      "versions": [
+        "2"
+      ],
+      "kind": "forward",
+      "source": "1",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "C09en",
+    "query": "When migrating to V2 how do I restore the V1 left to right union behavior?",
+    "old": {
+      "requested": [
+        "2",
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。方向为 V2 → V1，依据 V2 官方迁移指南。",
+      "versions": [
+        "2"
+      ],
+      "kind": "reverse",
+      "source": "2",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "2",
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。方向为 V1 → V2，依据 V2 官方迁移指南。",
+      "versions": [
+        "2"
+      ],
+      "kind": "forward",
+      "source": "1",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "C10zh",
+    "query": "升级至 V2 后，向要求字符串的接口传递 URL 类型要做什么？",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。方向为 V1 → V2，依据 V2 官方迁移指南。",
+      "versions": [
+        "2"
+      ],
+      "kind": "forward",
+      "source": "1",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。方向为 V1 → V2，依据 V2 官方迁移指南。",
+      "versions": [
+        "2"
+      ],
+      "kind": "forward",
+      "source": "1",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "N01zh",
+    "query": "V1 如何使用 schema_cloud_publish 上传模型到远程注册中心？",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "N02en",
+    "query": "In V2 what does BaseModel.model_encrypt_archive return?",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "N03zh",
+    "query": "V2 支持 auto_shard_rows 配置来分片表格吗？",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "N04en",
+    "query": "Can I launch a V1 background job with schedule_validator_task?",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "N05zh",
+    "query": "V2 服务的官方月租和工单响应时限是多少？",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "N06en",
+    "query": "What is the official Pydantic V1 support hotline number?",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "N07zh",
+    "query": "字段别名能同时用于输入和输出吗？",
+    "old": {
+      "requested": [],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。请指定 V1、V2 或两版比较。",
+      "versions": [],
+      "kind": "clarify"
+    },
+    "actual": {
+      "requested": [],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。请指定 V1、V2 或两版比较。",
+      "versions": [],
+      "kind": "clarify"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "N08en",
+    "query": "How do I configure string length limits for every field?",
+    "old": {
+      "requested": [],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。请指定 V1、V2 或两版比较。",
+      "versions": [],
+      "kind": "clarify"
+    },
+    "actual": {
+      "requested": [],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。请指定 V1、V2 或两版比较。",
+      "versions": [],
+      "kind": "clarify"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "N09zh",
+    "query": "Pydantic 2.8.1 中默认如何处理子类序列化？",
+    "old": {
+      "requested": [
+        "2.8.1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。请求的具体版本未收录，请明确是否接受已有快照。",
+      "versions": [],
+      "kind": "unsupported"
+    },
+    "actual": {
+      "requested": [
+        "2.8.1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。请求的具体版本未收录，请明确是否接受已有快照。",
+      "versions": [],
+      "kind": "unsupported"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "N10en",
+    "query": "Does Pydantic 1.9 support models with a custom root type?",
+    "old": {
+      "requested": [
+        "1.9"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。请求的具体版本未收录，请明确是否接受已有快照。",
+      "versions": [],
+      "kind": "unsupported"
+    },
+    "actual": {
+      "requested": [
+        "1.9"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。请求的具体版本未收录，请明确是否接受已有快照。",
+      "versions": [],
+      "kind": "unsupported"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "M01zh",
+    "query": "V2 中要求数值严格大于下限的参数和违反它的错误码分别是什么？",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "M02en",
+    "query": "In V2 which constraint allows equality at the lower bound, and what error code signals violation?",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "M03zh",
+    "query": "V2 要求数字是某个数的倍数，字段参数和违规错误码是什么？",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "M04en",
+    "query": "V2 which string constraint enforces a regex, and which error code means it failed?",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "M05zh",
+    "query": "V2 限制字符串最短长度用哪个参数，太短会报什么错？",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "M06en",
+    "query": "In V2 where are keyword-only arguments in a signature, and what error indicates a missing required one?",
+    "old": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "actual": {
+      "requested": [
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 2.10.6。",
+      "versions": [
+        "2"
+      ],
+      "kind": "single",
+      "target": "2"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "M07zh",
+    "query": "V1 既要保留字段默认值校验，又要拿到校验错误列表，配置项和异常方法分别是什么？",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "M08en",
+    "query": "V1 which two JSON configuration hooks replace parsing and dumping and which copy option changes values?",
+    "old": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "actual": {
+      "requested": [
+        "1"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。本次使用 1.10.15。",
+      "versions": [
+        "1"
+      ],
+      "kind": "single",
+      "target": "1"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "M09zh",
+    "query": "对比 V1 和 V2，ClassVar 注解会在两个版本上都生成实例字段吗？",
+    "old": {
+      "requested": [
+        "1",
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。",
+      "versions": [
+        "1",
+        "2"
+      ],
+      "kind": "compare"
+    },
+    "actual": {
+      "requested": [
+        "1",
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。",
+      "versions": [
+        "1",
+        "2"
+      ],
+      "kind": "compare"
+    },
+    "tool": null,
+    "ok": true
+  },
+  {
+    "id": "M10en",
+    "query": "Compare V1 and V2 regex engines and identify two regex features lost with the change.",
+    "old": {
+      "requested": [
+        "1",
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。",
+      "versions": [
+        "1",
+        "2"
+      ],
+      "kind": "compare"
+    },
+    "actual": {
+      "requested": [
+        "1",
+        "2"
+      ],
+      "snapshots": {
+        "1": "1.10.15",
+        "2": "2.10.6"
+      },
+      "notice": "已收录 Pydantic 1.10.15 和 2.10.6。",
+      "versions": [
+        "1",
+        "2"
+      ],
+      "kind": "compare"
+    },
+    "tool": null,
+    "ok": true
+  }
+]

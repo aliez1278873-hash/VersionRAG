@@ -1,0 +1,27 @@
+{
+  "A": {
+    "method": "original",
+    "weight": 0.5,
+    "exact": 1.0
+  },
+  "B": {
+    "method": "multilingual",
+    "weight": 0.5,
+    "exact": 1.0
+  },
+  "C": {
+    "method": "rewrite",
+    "weight": 0.5,
+    "exact": 1.0
+  },
+  "D": {
+    "method": "dual",
+    "weight": 0.5,
+    "exact": 1.0
+  },
+  "E": {
+    "method": "dual",
+    "weight": 0.5,
+    "exact": 1.15
+  }
+}

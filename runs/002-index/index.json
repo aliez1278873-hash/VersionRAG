@@ -1,0 +1,46 @@
+{
+  "models": {
+    "q3": {
+      "file": "qwen.gguf",
+      "sha256": "061b54daade076b5d3362dac252678d17da8c68f07560be70818cace6590cb1a"
+    },
+    "mini": {
+      "file": "model_quint8_avx2.onnx",
+      "sha256": "98a01d88b7de996cdea58c32ca71208c09968d143798814b2ea09d3439dc334f"
+    },
+    "tokenizer": {
+      "file": "tokenizer.json",
+      "sha256": "2c3387be76557bd40970cec13153b3bbf80407865484b209e655e5e4729076b8"
+    },
+    "bge": {
+      "file": "bge-small-en-v1.5-q8_0.gguf",
+      "sha256": "ec38e8da142596baa913124ae50550de284b6916bf59577ef2f0cb9660c2f514"
+    },
+    "q2": {
+      "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+    }
+  },
+  "indexes": {
+    "mini": {
+      "load_s": 0.8423704000015277,
+      "build_s": 14.160675200000696,
+      "shape": [
+        1069,
+        384
+      ],
+      "bytes": 1711658,
+      "sha": "44681c830ab1141f3e0cc7428baa846f0ada51788407bb6d80c3fa59327a7eff"
+    },
+    "bge": {
+      "load_s": 4.636486100000184,
+      "build_s": 21.54855569999927,
+      "shape": [
+        1069,
+        384
+      ],
+      "bytes": 1711654,
+      "sha": "1d99f0e73e39f0c02af78945e636b29c51081a4e5e72c50723cefea336c26d59"
+    }
+  }
+}

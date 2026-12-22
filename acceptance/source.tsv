@@ -1,0 +1,50 @@
+pair|1|V1 校验输入时有五个字段出错，会抛几个异常？|In V1 if five fields fail validation, how many exceptions are raised?|一次 ValidationError 包含全部错误|0:181-182
+pair|1|V1 运行期间才知道模型结构，用哪个函数动态创建？|Which V1 function creates a model when its shape is known only at runtime?|create_model|0:325-326
+pair|1|V1 字段校验能读取声明在它后面的字段值吗？|Can a V1 field validator access values of later fields?|不能，只能访问更早的字段|0:413-414
+pair|1|V1 什么配置可以覆盖默认错误消息模板？|Which V1 configuration overrides default error message templates?|error_msg_templates 字典|2:75-76
+pair|1|V1 自动把字段名转换成别名的可调用配置项叫什么？|Which V1 configuration callable generates an alias from a field name?|alias_generator|2:92-93
+pair|1|V1 怎样禁止浮点字段接受无穷大和非数值 NaN？|How can V1 disallow infinity and NaN for float fields?|allow_inf_nan=False|2:129-131
+pair|1|V1 同一个校验器应用于所有字段需要传哪种通配符？|Which wildcard applies a single V1 validator to all fields?|星号 *|3:42
+pair|1|V1 只验证装饰后函数的参数但不执行函数，调用哪个绑定方法？|Which bound V1 method validates arguments without actually calling the decorated function?|validate|5:73-74
+pair|1|V1 数据类没有 json 方法，转 JSON 要借助什么编码器？|Which encoder dumps V1 dataclasses to JSON when they lack a json method?|pydantic_encoder|6:119
+pair|1|V1 自定义字段类型如何用类方法修改生成的模式？|Which class method customizes the generated schema for a custom V1 field type?|__modify_schema__|4:133
+pair|2|V2 允许额外字段后，这些值保存在模型的哪个特殊属性里？|Where are extra fields stored in V2 when allowed?|__pydantic_extra__|7:1762-1763
+pair|2|V2 序列化时从列表的每个成员排除相同字段，字典用哪个特殊键？|Which special dictionary key excludes a field from every member of a list during V2 serialization?|__all__|9:708
+pair|2|V2 序列化子类实例时，默认包含子类新增的字段吗？|Does default V2 serialization include subclass-only fields beyond the annotated model type?|不包含，只序列化注解类型字段|9:396-398
+pair|2|V2 模型级校验器中 ValidationInfo.data 是什么值？|What is ValidationInfo.data for V2 model validators?|None|10:637
+pair|2|V2 decimal_places 计数是否包含末尾的小数零？|Does V2 decimal_places count trailing decimal zeroes?|不包含|11:562
+pair|2|V2 哪个装饰器会在序列化模型时包含计算属性？|Which V2 decorator includes computed properties during model serialization?|computed_field|11:906-907
+pair|2|V2 性能敏感的循环中应该反复创建 TypeAdapter 吗？|Should I repeatedly construct a TypeAdapter in a performance-critical V2 loop?|应只创建一次并复用|13:95-96
+pair|2|V2 的 TypeAdapter 如何推迟核心模式构建，到什么时候才构建？|How can V2 TypeAdapter defer core schema construction and until when?|defer_build=True，到第一次需要校验或序列化时|13:110-111
+pair|2|V2 什么时候会报 json_type？|When does V2 raise json_type?|输入类型无法解析为 JSON|16:1176-1178
+pair|2|V2 触发 frozen_field 的两种操作是什么？|Which two operations trigger frozen_field in V2?|给冻结字段赋值或删除它|16:804-806
+change|2|V1 升级到 V2，anystr_lower 改成什么配置？|str_to_lower|15:351
+change|1|Downgrading V2 to V1, what is the old name for ignored_types?|keep_untouched|15:354
+change|2|从 V1 到 V2，schema_extra 配置改成什么？|json_schema_extra|15:358
+change|1|V2 降级到 V1，str_max_length 对应哪个名称？|max_anystr_length|15:355
+change|2|V1 to V2 migration: what replaces __private_attributes__?|__pydantic_private__|15:138
+change|1|From V2 back to V1, which attribute corresponds to __pydantic_validator__?|__validators__|15:139
+change|2|After upgrading to V2, are models equal to dictionaries containing their data?|不再相等|15:159
+change|2|V1 迁移到 V2 后，Optional[T] 没写默认值时还必须提供吗？|必填，允许 None 但没有隐式默认值|15:673-674
+change|2|When migrating to V2 how do I restore the V1 left to right union behavior?|Field(union_mode='left_to_right')|15:650
+change|2|升级至 V2 后，向要求字符串的接口传递 URL 类型要做什么？|使用 str(url) 转换|15:833-834
+negative|1|V1 如何使用 schema_cloud_publish 上传模型到远程注册中心？|拒答|schema_cloud_publish
+negative|2|In V2 what does BaseModel.model_encrypt_archive return?|拒答|model_encrypt_archive
+negative|2|V2 支持 auto_shard_rows 配置来分片表格吗？|拒答|auto_shard_rows
+negative|1|Can I launch a V1 background job with schedule_validator_task?|拒答|schedule_validator_task
+negative|2|V2 服务的官方月租和工单响应时限是多少？|拒答|月租
+negative|1|What is the official Pydantic V1 support hotline number?|拒答|hotline
+negative|none|字段别名能同时用于输入和输出吗？|澄清主版本|-
+negative|none|How do I configure string length limits for every field?|澄清主版本|-
+negative|unsupported|Pydantic 2.8.1 中默认如何处理子类序列化？|声明快照不匹配|-
+negative|unsupported|Does Pydantic 1.9 support models with a custom root type?|声明快照不匹配|-
+multi|2|V2 中要求数值严格大于下限的参数和违反它的错误码分别是什么？|gt，greater_than|11:377,16:911-913
+multi|2|In V2 which constraint allows equality at the lower bound, and what error code signals violation?|ge，greater_than_equal|11:379,16:930-932
+multi|2|V2 要求数字是某个数的倍数，字段参数和违规错误码是什么？|参数及错误码均为 multiple_of|11:381,16:1480-1482
+multi|2|V2 which string constraint enforces a regex, and which error code means it failed?|pattern，string_pattern_mismatch|11:497,16:1625-1627
+multi|2|V2 限制字符串最短长度用哪个参数，太短会报什么错？|min_length，string_too_short|11:495,16:1688-1690
+multi|2|In V2 where are keyword-only arguments in a signature, and what error indicates a missing required one?|星号之后，missing_keyword_only_argument|14:82,16:1354-1356
+multi|1|V1 既要保留字段默认值校验，又要拿到校验错误列表，配置项和异常方法分别是什么？|validate_all=True，e.errors()|2:31-32,0:186-187
+multi|1|V1 which two JSON configuration hooks replace parsing and dumping and which copy option changes values?|json_loads、json_dumps 和 update|1:113-114,1:43
+multi|both|对比 V1 和 V2，ClassVar 注解会在两个版本上都生成实例字段吗？|两个版本均不生成|0:481-482,7:1514-1515
+multi|both|Compare V1 and V2 regex engines and identify two regex features lost with the change.|V1 Python，V2 Rust，丢失环视和反向引用|15:706,15:708

@@ -1,0 +1,14 @@
+{
+  "bm": 32,
+  "vec": 32,
+  "raw": 32,
+  "cap": 128,
+  "pool": 32,
+  "rerank": 0,
+  "k": 5,
+  "lexical": 0.5,
+  "constant": 60,
+  "dynamic": false,
+  "policy": "off",
+  "migration_bonus": 1.0
+}

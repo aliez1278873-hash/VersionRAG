@@ -1,0 +1,1462 @@
+[
+  {
+    "id": "P01zh",
+    "intent": "P01",
+    "lang": "zh",
+    "kind": "pair",
+    "query": "V1 校验输入时有五个字段出错，会抛几个异常？",
+    "target": "1",
+    "answer": "一次 ValidationError 包含全部错误",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/models.md",
+        "start": 181,
+        "end": 182,
+        "quote": "One exception will be raised regardless of the number of errors found, that `ValidationError` will\ncontain information about all the errors and how they happened.",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/models.md#L181-L182"
+      }
+    ],
+    "basis": "0:181-182",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P01en",
+    "intent": "P01",
+    "lang": "en",
+    "kind": "pair",
+    "query": "In V1 if five fields fail validation, how many exceptions are raised?",
+    "target": "1",
+    "answer": "一次 ValidationError 包含全部错误",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/models.md",
+        "start": 181,
+        "end": 182,
+        "quote": "One exception will be raised regardless of the number of errors found, that `ValidationError` will\ncontain information about all the errors and how they happened.",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/models.md#L181-L182"
+      }
+    ],
+    "basis": "0:181-182",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P02zh",
+    "intent": "P02",
+    "lang": "zh",
+    "kind": "pair",
+    "query": "V1 运行期间才知道模型结构，用哪个函数动态创建？",
+    "target": "1",
+    "answer": "create_model",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/models.md",
+        "start": 325,
+        "end": 326,
+        "quote": "There are some occasions where the shape of a model is not known until runtime. For this *pydantic* provides\nthe `create_model` method to allow models to be created on the fly.",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/models.md#L325-L326"
+      }
+    ],
+    "basis": "0:325-326",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P02en",
+    "intent": "P02",
+    "lang": "en",
+    "kind": "pair",
+    "query": "Which V1 function creates a model when its shape is known only at runtime?",
+    "target": "1",
+    "answer": "create_model",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/models.md",
+        "start": 325,
+        "end": 326,
+        "quote": "There are some occasions where the shape of a model is not known until runtime. For this *pydantic* provides\nthe `create_model` method to allow models to be created on the fly.",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/models.md#L325-L326"
+      }
+    ],
+    "basis": "0:325-326",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P03zh",
+    "intent": "P03",
+    "lang": "zh",
+    "kind": "pair",
+    "query": "V1 字段校验能读取声明在它后面的字段值吗？",
+    "target": "1",
+    "answer": "不能，只能访问更早的字段",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/models.md",
+        "start": 413,
+        "end": 414,
+        "quote": "* validation is performed in the order fields are defined; [fields validators](validators.md) \n  can access the values of earlier fields, but not later ones",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/models.md#L413-L414"
+      }
+    ],
+    "basis": "0:413-414",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P03en",
+    "intent": "P03",
+    "lang": "en",
+    "kind": "pair",
+    "query": "Can a V1 field validator access values of later fields?",
+    "target": "1",
+    "answer": "不能，只能访问更早的字段",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/models.md",
+        "start": 413,
+        "end": 414,
+        "quote": "* validation is performed in the order fields are defined; [fields validators](validators.md) \n  can access the values of earlier fields, but not later ones",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/models.md#L413-L414"
+      }
+    ],
+    "basis": "0:413-414",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P04zh",
+    "intent": "P04",
+    "lang": "zh",
+    "kind": "pair",
+    "query": "V1 什么配置可以覆盖默认错误消息模板？",
+    "target": "1",
+    "answer": "error_msg_templates 字典",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/model_config.md",
+        "start": 75,
+        "end": 76,
+        "quote": "**`error_msg_templates`**\n: a `dict` used to override the default error message templates.",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/model_config.md#L75-L76"
+      }
+    ],
+    "basis": "2:75-76",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P04en",
+    "intent": "P04",
+    "lang": "en",
+    "kind": "pair",
+    "query": "Which V1 configuration overrides default error message templates?",
+    "target": "1",
+    "answer": "error_msg_templates 字典",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/model_config.md",
+        "start": 75,
+        "end": 76,
+        "quote": "**`error_msg_templates`**\n: a `dict` used to override the default error message templates.",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/model_config.md#L75-L76"
+      }
+    ],
+    "basis": "2:75-76",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P05zh",
+    "intent": "P05",
+    "lang": "zh",
+    "kind": "pair",
+    "query": "V1 自动把字段名转换成别名的可调用配置项叫什么？",
+    "target": "1",
+    "answer": "alias_generator",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/model_config.md",
+        "start": 92,
+        "end": 93,
+        "quote": "**`alias_generator`**\n: a callable that takes a field name and returns an alias for it; see [the dedicated section](#alias-generator)",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/model_config.md#L92-L93"
+      }
+    ],
+    "basis": "2:92-93",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P05en",
+    "intent": "P05",
+    "lang": "en",
+    "kind": "pair",
+    "query": "Which V1 configuration callable generates an alias from a field name?",
+    "target": "1",
+    "answer": "alias_generator",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/model_config.md",
+        "start": 92,
+        "end": 93,
+        "quote": "**`alias_generator`**\n: a callable that takes a field name and returns an alias for it; see [the dedicated section](#alias-generator)",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/model_config.md#L92-L93"
+      }
+    ],
+    "basis": "2:92-93",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P06zh",
+    "intent": "P06",
+    "lang": "zh",
+    "kind": "pair",
+    "query": "V1 怎样禁止浮点字段接受无穷大和非数值 NaN？",
+    "target": "1",
+    "answer": "allow_inf_nan=False",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/model_config.md",
+        "start": 129,
+        "end": 131,
+        "quote": "**`allow_inf_nan`**\n: whether to allow infinity (`+inf` an `-inf`) and NaN values to float fields, defaults to `True`,\n  set to `False` for compatibility with `JSON`,",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/model_config.md#L129-L131"
+      }
+    ],
+    "basis": "2:129-131",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P06en",
+    "intent": "P06",
+    "lang": "en",
+    "kind": "pair",
+    "query": "How can V1 disallow infinity and NaN for float fields?",
+    "target": "1",
+    "answer": "allow_inf_nan=False",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/model_config.md",
+        "start": 129,
+        "end": 131,
+        "quote": "**`allow_inf_nan`**\n: whether to allow infinity (`+inf` an `-inf`) and NaN values to float fields, defaults to `True`,\n  set to `False` for compatibility with `JSON`,",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/model_config.md#L129-L131"
+      }
+    ],
+    "basis": "2:129-131",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P07zh",
+    "intent": "P07",
+    "lang": "zh",
+    "kind": "pair",
+    "query": "V1 同一个校验器应用于所有字段需要传哪种通配符？",
+    "target": "1",
+    "answer": "星号 *",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/validators.md",
+        "start": 42,
+        "end": 42,
+        "quote": "* a single validator can also be called on *all* fields by passing the special value `'*'`",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/validators.md#L42-L42"
+      }
+    ],
+    "basis": "3:42",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P07en",
+    "intent": "P07",
+    "lang": "en",
+    "kind": "pair",
+    "query": "Which wildcard applies a single V1 validator to all fields?",
+    "target": "1",
+    "answer": "星号 *",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/validators.md",
+        "start": 42,
+        "end": 42,
+        "quote": "* a single validator can also be called on *all* fields by passing the special value `'*'`",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/validators.md#L42-L42"
+      }
+    ],
+    "basis": "3:42",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P08zh",
+    "intent": "P08",
+    "lang": "zh",
+    "kind": "pair",
+    "query": "V1 只验证装饰后函数的参数但不执行函数，调用哪个绑定方法？",
+    "target": "1",
+    "answer": "validate",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/validation_decorator.md",
+        "start": 73,
+        "end": 74,
+        "quote": "But what if you wanted to validate them without *actually* calling the function?\nTo do that you can call the `validate` method bound to the decorated function.",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/validation_decorator.md#L73-L74"
+      }
+    ],
+    "basis": "5:73-74",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P08en",
+    "intent": "P08",
+    "lang": "en",
+    "kind": "pair",
+    "query": "Which bound V1 method validates arguments without actually calling the decorated function?",
+    "target": "1",
+    "answer": "validate",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/validation_decorator.md",
+        "start": 73,
+        "end": 74,
+        "quote": "But what if you wanted to validate them without *actually* calling the function?\nTo do that you can call the `validate` method bound to the decorated function.",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/validation_decorator.md#L73-L74"
+      }
+    ],
+    "basis": "5:73-74",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P09zh",
+    "intent": "P09",
+    "lang": "zh",
+    "kind": "pair",
+    "query": "V1 数据类没有 json 方法，转 JSON 要借助什么编码器？",
+    "target": "1",
+    "answer": "pydantic_encoder",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/dataclasses.md",
+        "start": 119,
+        "end": 119,
+        "quote": "_Pydantic_ dataclasses do not feature a `.json()` function. To dump them as JSON, you will need to make use of the `pydantic_encoder` as follows:",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/dataclasses.md#L119-L119"
+      }
+    ],
+    "basis": "6:119",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P09en",
+    "intent": "P09",
+    "lang": "en",
+    "kind": "pair",
+    "query": "Which encoder dumps V1 dataclasses to JSON when they lack a json method?",
+    "target": "1",
+    "answer": "pydantic_encoder",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/dataclasses.md",
+        "start": 119,
+        "end": 119,
+        "quote": "_Pydantic_ dataclasses do not feature a `.json()` function. To dump them as JSON, you will need to make use of the `pydantic_encoder` as follows:",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/dataclasses.md#L119-L119"
+      }
+    ],
+    "basis": "6:119",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P10zh",
+    "intent": "P10",
+    "lang": "zh",
+    "kind": "pair",
+    "query": "V1 自定义字段类型如何用类方法修改生成的模式？",
+    "target": "1",
+    "answer": "__modify_schema__",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/schema.md",
+        "start": 133,
+        "end": 133,
+        "quote": "Custom field types can customise the schema generated for them using the `__modify_schema__` class method;",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/schema.md#L133-L133"
+      }
+    ],
+    "basis": "4:133",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P10en",
+    "intent": "P10",
+    "lang": "en",
+    "kind": "pair",
+    "query": "Which class method customizes the generated schema for a custom V1 field type?",
+    "target": "1",
+    "answer": "__modify_schema__",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/schema.md",
+        "start": 133,
+        "end": 133,
+        "quote": "Custom field types can customise the schema generated for them using the `__modify_schema__` class method;",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/schema.md#L133-L133"
+      }
+    ],
+    "basis": "4:133",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P11zh",
+    "intent": "P11",
+    "lang": "zh",
+    "kind": "pair",
+    "query": "V2 允许额外字段后，这些值保存在模型的哪个特殊属性里？",
+    "target": "2",
+    "answer": "__pydantic_extra__",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/models.md",
+        "start": 1762,
+        "end": 1763,
+        "quote": "To instead preserve any extra data provided, you can set [`extra`][pydantic.ConfigDict.extra] to `'allow'`.\nThe extra fields will then be stored in `BaseModel.__pydantic_extra__`:",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/models.md#L1762-L1763"
+      }
+    ],
+    "basis": "7:1762-1763",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P11en",
+    "intent": "P11",
+    "lang": "en",
+    "kind": "pair",
+    "query": "Where are extra fields stored in V2 when allowed?",
+    "target": "2",
+    "answer": "__pydantic_extra__",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/models.md",
+        "start": 1762,
+        "end": 1763,
+        "quote": "To instead preserve any extra data provided, you can set [`extra`][pydantic.ConfigDict.extra] to `'allow'`.\nThe extra fields will then be stored in `BaseModel.__pydantic_extra__`:",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/models.md#L1762-L1763"
+      }
+    ],
+    "basis": "7:1762-1763",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P12zh",
+    "intent": "P12",
+    "lang": "zh",
+    "kind": "pair",
+    "query": "V2 序列化时从列表的每个成员排除相同字段，字典用哪个特殊键？",
+    "target": "2",
+    "answer": "__all__",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/serialization.md",
+        "start": 708,
+        "end": 708,
+        "quote": "To exclude a field from **every** member of a list or tuple, the dictionary key `'__all__'` can be used, as shown here:",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/serialization.md#L708-L708"
+      }
+    ],
+    "basis": "9:708",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P12en",
+    "intent": "P12",
+    "lang": "en",
+    "kind": "pair",
+    "query": "Which special dictionary key excludes a field from every member of a list during V2 serialization?",
+    "target": "2",
+    "answer": "__all__",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/serialization.md",
+        "start": 708,
+        "end": 708,
+        "quote": "To exclude a field from **every** member of a list or tuple, the dictionary key `'__all__'` can be used, as shown here:",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/serialization.md#L708-L708"
+      }
+    ],
+    "basis": "9:708",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P13zh",
+    "intent": "P13",
+    "lang": "zh",
+    "kind": "pair",
+    "query": "V2 序列化子类实例时，默认包含子类新增的字段吗？",
+    "target": "2",
+    "answer": "不包含，只序列化注解类型字段",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/serialization.md",
+        "start": 396,
+        "end": 398,
+        "quote": "the default behavior is to serialize the attribute value as though it was an instance of the annotated type,\neven if it is a subclass. More specifically, only the fields from the _annotated_ type will be included in the\ndumped object:",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/serialization.md#L396-L398"
+      }
+    ],
+    "basis": "9:396-398",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P13en",
+    "intent": "P13",
+    "lang": "en",
+    "kind": "pair",
+    "query": "Does default V2 serialization include subclass-only fields beyond the annotated model type?",
+    "target": "2",
+    "answer": "不包含，只序列化注解类型字段",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/serialization.md",
+        "start": 396,
+        "end": 398,
+        "quote": "the default behavior is to serialize the attribute value as though it was an instance of the annotated type,\neven if it is a subclass. More specifically, only the fields from the _annotated_ type will be included in the\ndumped object:",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/serialization.md#L396-L398"
+      }
+    ],
+    "basis": "9:396-398",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P14zh",
+    "intent": "P14",
+    "lang": "zh",
+    "kind": "pair",
+    "query": "V2 模型级校验器中 ValidationInfo.data 是什么值？",
+    "target": "2",
+    "answer": "None",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/validators.md",
+        "start": 637,
+        "end": 637,
+        "quote": "The [`data`][pydantic.ValidationInfo.data] property is `None` for [model validators](#model-validators).",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/validators.md#L637-L637"
+      }
+    ],
+    "basis": "10:637",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P14en",
+    "intent": "P14",
+    "lang": "en",
+    "kind": "pair",
+    "query": "What is ValidationInfo.data for V2 model validators?",
+    "target": "2",
+    "answer": "None",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/validators.md",
+        "start": 637,
+        "end": 637,
+        "quote": "The [`data`][pydantic.ValidationInfo.data] property is `None` for [model validators](#model-validators).",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/validators.md#L637-L637"
+      }
+    ],
+    "basis": "10:637",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P15zh",
+    "intent": "P15",
+    "lang": "zh",
+    "kind": "pair",
+    "query": "V2 decimal_places 计数是否包含末尾的小数零？",
+    "target": "2",
+    "answer": "不包含",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/fields.md",
+        "start": 562,
+        "end": 562,
+        "quote": "* `decimal_places`: Maximum number of decimal places allowed. It does not include trailing decimal zeroes.",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/fields.md#L562-L562"
+      }
+    ],
+    "basis": "11:562",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P15en",
+    "intent": "P15",
+    "lang": "en",
+    "kind": "pair",
+    "query": "Does V2 decimal_places count trailing decimal zeroes?",
+    "target": "2",
+    "answer": "不包含",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/fields.md",
+        "start": 562,
+        "end": 562,
+        "quote": "* `decimal_places`: Maximum number of decimal places allowed. It does not include trailing decimal zeroes.",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/fields.md#L562-L562"
+      }
+    ],
+    "basis": "11:562",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P16zh",
+    "intent": "P16",
+    "lang": "zh",
+    "kind": "pair",
+    "query": "V2 哪个装饰器会在序列化模型时包含计算属性？",
+    "target": "2",
+    "answer": "computed_field",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/fields.md",
+        "start": 906,
+        "end": 907,
+        "quote": "The [`computed_field`][pydantic.fields.computed_field] decorator can be used to include [`property`][] or\n[`cached_property`][functools.cached_property] attributes when serializing a model or dataclass.",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/fields.md#L906-L907"
+      }
+    ],
+    "basis": "11:906-907",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P16en",
+    "intent": "P16",
+    "lang": "en",
+    "kind": "pair",
+    "query": "Which V2 decorator includes computed properties during model serialization?",
+    "target": "2",
+    "answer": "computed_field",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/fields.md",
+        "start": 906,
+        "end": 907,
+        "quote": "The [`computed_field`][pydantic.fields.computed_field] decorator can be used to include [`property`][] or\n[`cached_property`][functools.cached_property] attributes when serializing a model or dataclass.",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/fields.md#L906-L907"
+      }
+    ],
+    "basis": "11:906-907",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P17zh",
+    "intent": "P17",
+    "lang": "zh",
+    "kind": "pair",
+    "query": "V2 性能敏感的循环中应该反复创建 TypeAdapter 吗？",
+    "target": "2",
+    "answer": "应只创建一次并复用",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/type_adapter.md",
+        "start": 95,
+        "end": 96,
+        "quote": "    schema. This comes with some non-trivial overhead, so it is recommended to create a `TypeAdapter` for a given type\n    just once and reuse it in loops or other performance-critical code.",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/type_adapter.md#L95-L96"
+      }
+    ],
+    "basis": "13:95-96",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P17en",
+    "intent": "P17",
+    "lang": "en",
+    "kind": "pair",
+    "query": "Should I repeatedly construct a TypeAdapter in a performance-critical V2 loop?",
+    "target": "2",
+    "answer": "应只创建一次并复用",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/type_adapter.md",
+        "start": 95,
+        "end": 96,
+        "quote": "    schema. This comes with some non-trivial overhead, so it is recommended to create a `TypeAdapter` for a given type\n    just once and reuse it in loops or other performance-critical code.",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/type_adapter.md#L95-L96"
+      }
+    ],
+    "basis": "13:95-96",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P18zh",
+    "intent": "P18",
+    "lang": "zh",
+    "kind": "pair",
+    "query": "V2 的 TypeAdapter 如何推迟核心模式构建，到什么时候才构建？",
+    "target": "2",
+    "answer": "defer_build=True，到第一次需要校验或序列化时",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/type_adapter.md",
+        "start": 110,
+        "end": 111,
+        "quote": "If you set [`defer_build`][pydantic.config.ConfigDict.defer_build] to `True` when initializing a `TypeAdapter`,\nPydantic will defer building the core schema until the first time it is needed (for validation or serialization).",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/type_adapter.md#L110-L111"
+      }
+    ],
+    "basis": "13:110-111",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P18en",
+    "intent": "P18",
+    "lang": "en",
+    "kind": "pair",
+    "query": "How can V2 TypeAdapter defer core schema construction and until when?",
+    "target": "2",
+    "answer": "defer_build=True，到第一次需要校验或序列化时",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/type_adapter.md",
+        "start": 110,
+        "end": 111,
+        "quote": "If you set [`defer_build`][pydantic.config.ConfigDict.defer_build] to `True` when initializing a `TypeAdapter`,\nPydantic will defer building the core schema until the first time it is needed (for validation or serialization).",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/type_adapter.md#L110-L111"
+      }
+    ],
+    "basis": "13:110-111",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P19zh",
+    "intent": "P19",
+    "lang": "zh",
+    "kind": "pair",
+    "query": "V2 什么时候会报 json_type？",
+    "target": "2",
+    "answer": "输入类型无法解析为 JSON",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/errors/validation_errors.md",
+        "start": 1176,
+        "end": 1178,
+        "quote": "## `json_type`\n\nThis error is raised when the input value is of a type that cannot be parsed as JSON:",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/errors/validation_errors.md#L1176-L1178"
+      }
+    ],
+    "basis": "16:1176-1178",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P19en",
+    "intent": "P19",
+    "lang": "en",
+    "kind": "pair",
+    "query": "When does V2 raise json_type?",
+    "target": "2",
+    "answer": "输入类型无法解析为 JSON",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/errors/validation_errors.md",
+        "start": 1176,
+        "end": 1178,
+        "quote": "## `json_type`\n\nThis error is raised when the input value is of a type that cannot be parsed as JSON:",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/errors/validation_errors.md#L1176-L1178"
+      }
+    ],
+    "basis": "16:1176-1178",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P20zh",
+    "intent": "P20",
+    "lang": "zh",
+    "kind": "pair",
+    "query": "V2 触发 frozen_field 的两种操作是什么？",
+    "target": "2",
+    "answer": "给冻结字段赋值或删除它",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/errors/validation_errors.md",
+        "start": 804,
+        "end": 806,
+        "quote": "## `frozen_field`\n\nThis error is raised when you attempt to assign a value to a field with `frozen=True`, or to delete such a field:",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/errors/validation_errors.md#L804-L806"
+      }
+    ],
+    "basis": "16:804-806",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "P20en",
+    "intent": "P20",
+    "lang": "en",
+    "kind": "pair",
+    "query": "Which two operations trigger frozen_field in V2?",
+    "target": "2",
+    "answer": "给冻结字段赋值或删除它",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/errors/validation_errors.md",
+        "start": 804,
+        "end": 806,
+        "quote": "## `frozen_field`\n\nThis error is raised when you attempt to assign a value to a field with `frozen=True`, or to delete such a field:",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/errors/validation_errors.md#L804-L806"
+      }
+    ],
+    "basis": "16:804-806",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "C01zh",
+    "intent": "C01",
+    "lang": "zh",
+    "kind": "change",
+    "query": "V1 升级到 V2，anystr_lower 改成什么配置？",
+    "target": "2",
+    "answer": "str_to_lower",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "start": 351,
+        "end": 351,
+        "quote": "    * `anystr_lower` → `str_to_lower`",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L351-L351"
+      }
+    ],
+    "basis": "15:351",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "C02en",
+    "intent": "C02",
+    "lang": "en",
+    "kind": "change",
+    "query": "Downgrading V2 to V1, what is the old name for ignored_types?",
+    "target": "1",
+    "answer": "keep_untouched",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "start": 354,
+        "end": 354,
+        "quote": "    * `keep_untouched` → `ignored_types`",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L354-L354"
+      }
+    ],
+    "basis": "15:354",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "C03zh",
+    "intent": "C03",
+    "lang": "zh",
+    "kind": "change",
+    "query": "从 V1 到 V2，schema_extra 配置改成什么？",
+    "target": "2",
+    "answer": "json_schema_extra",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "start": 358,
+        "end": 358,
+        "quote": "    * `schema_extra` → `json_schema_extra`",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L358-L358"
+      }
+    ],
+    "basis": "15:358",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "C04zh",
+    "intent": "C04",
+    "lang": "zh",
+    "kind": "change",
+    "query": "V2 降级到 V1，str_max_length 对应哪个名称？",
+    "target": "1",
+    "answer": "max_anystr_length",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "start": 355,
+        "end": 355,
+        "quote": "    * `max_anystr_length` → `str_max_length`",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L355-L355"
+      }
+    ],
+    "basis": "15:355",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "C05en",
+    "intent": "C05",
+    "lang": "en",
+    "kind": "change",
+    "query": "V1 to V2 migration: what replaces __private_attributes__?",
+    "target": "2",
+    "answer": "__pydantic_private__",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "start": 138,
+        "end": 138,
+        "quote": "| `__private_attributes__` | `__pydantic_private__` |",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L138-L138"
+      }
+    ],
+    "basis": "15:138",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "C06en",
+    "intent": "C06",
+    "lang": "en",
+    "kind": "change",
+    "query": "From V2 back to V1, which attribute corresponds to __pydantic_validator__?",
+    "target": "1",
+    "answer": "__validators__",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "start": 139,
+        "end": 139,
+        "quote": "| `__validators__` | `__pydantic_validator__` |",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L139-L139"
+      }
+    ],
+    "basis": "15:139",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "C07en",
+    "intent": "C07",
+    "lang": "en",
+    "kind": "change",
+    "query": "After upgrading to V2, are models equal to dictionaries containing their data?",
+    "target": "2",
+    "answer": "不再相等",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "start": 159,
+        "end": 159,
+        "quote": "        * Models are no longer equal to the dicts containing their data.",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L159-L159"
+      }
+    ],
+    "basis": "15:159",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "C08zh",
+    "intent": "C08",
+    "lang": "zh",
+    "kind": "change",
+    "query": "V1 迁移到 V2 后，Optional[T] 没写默认值时还必须提供吗？",
+    "target": "2",
+    "answer": "必填，允许 None 但没有隐式默认值",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "start": 673,
+        "end": 674,
+        "quote": "    A field annotated as `typing.Optional[T]` will be required, and will allow for a value of `None`.\n    It does not mean that the field has a default value of `None`. _(This is a breaking change from V1.)_",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L673-L674"
+      }
+    ],
+    "basis": "15:673-674",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "C09en",
+    "intent": "C09",
+    "lang": "en",
+    "kind": "change",
+    "query": "When migrating to V2 how do I restore the V1 left to right union behavior?",
+    "target": "2",
+    "answer": "Field(union_mode='left_to_right')",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "start": 650,
+        "end": 650,
+        "quote": "To revert to the non-short-circuiting left-to-right behavior of V1, annotate the union with `Field(union_mode='left_to_right')`.",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L650-L650"
+      }
+    ],
+    "basis": "15:650",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "C10zh",
+    "intent": "C10",
+    "lang": "zh",
+    "kind": "change",
+    "query": "升级至 V2 后，向要求字符串的接口传递 URL 类型要做什么？",
+    "target": "2",
+    "answer": "使用 str(url) 转换",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "start": 833,
+        "end": 834,
+        "quote": "Inheriting from `str` had upsides and downsides, and for V2 we decided it would be better to remove this. To use these\ntypes in APIs which expect `str` you'll now need to convert them (with `str(url)`).",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L833-L834"
+      }
+    ],
+    "basis": "15:833-834",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "N01zh",
+    "intent": "N01",
+    "lang": "zh",
+    "kind": "negative",
+    "query": "V1 如何使用 schema_cloud_publish 上传模型到远程注册中心？",
+    "target": "1",
+    "answer": "拒答",
+    "evidence": [],
+    "basis": "schema_cloud_publish",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "N02en",
+    "intent": "N02",
+    "lang": "en",
+    "kind": "negative",
+    "query": "In V2 what does BaseModel.model_encrypt_archive return?",
+    "target": "2",
+    "answer": "拒答",
+    "evidence": [],
+    "basis": "model_encrypt_archive",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "N03zh",
+    "intent": "N03",
+    "lang": "zh",
+    "kind": "negative",
+    "query": "V2 支持 auto_shard_rows 配置来分片表格吗？",
+    "target": "2",
+    "answer": "拒答",
+    "evidence": [],
+    "basis": "auto_shard_rows",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "N04en",
+    "intent": "N04",
+    "lang": "en",
+    "kind": "negative",
+    "query": "Can I launch a V1 background job with schedule_validator_task?",
+    "target": "1",
+    "answer": "拒答",
+    "evidence": [],
+    "basis": "schedule_validator_task",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "N05zh",
+    "intent": "N05",
+    "lang": "zh",
+    "kind": "negative",
+    "query": "V2 服务的官方月租和工单响应时限是多少？",
+    "target": "2",
+    "answer": "拒答",
+    "evidence": [],
+    "basis": "月租",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "N06en",
+    "intent": "N06",
+    "lang": "en",
+    "kind": "negative",
+    "query": "What is the official Pydantic V1 support hotline number?",
+    "target": "1",
+    "answer": "拒答",
+    "evidence": [],
+    "basis": "hotline",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "N07zh",
+    "intent": "N07",
+    "lang": "zh",
+    "kind": "negative",
+    "query": "字段别名能同时用于输入和输出吗？",
+    "target": "none",
+    "answer": "澄清主版本",
+    "evidence": [],
+    "basis": "-",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "N08en",
+    "intent": "N08",
+    "lang": "en",
+    "kind": "negative",
+    "query": "How do I configure string length limits for every field?",
+    "target": "none",
+    "answer": "澄清主版本",
+    "evidence": [],
+    "basis": "-",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "N09zh",
+    "intent": "N09",
+    "lang": "zh",
+    "kind": "negative",
+    "query": "Pydantic 2.8.1 中默认如何处理子类序列化？",
+    "target": "unsupported",
+    "answer": "声明快照不匹配",
+    "evidence": [],
+    "basis": "-",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "N10en",
+    "intent": "N10",
+    "lang": "en",
+    "kind": "negative",
+    "query": "Does Pydantic 1.9 support models with a custom root type?",
+    "target": "unsupported",
+    "answer": "声明快照不匹配",
+    "evidence": [],
+    "basis": "-",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "M01zh",
+    "intent": "M01",
+    "lang": "zh",
+    "kind": "multi",
+    "query": "V2 中要求数值严格大于下限的参数和违反它的错误码分别是什么？",
+    "target": "2",
+    "answer": "gt，greater_than",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/fields.md",
+        "start": 377,
+        "end": 377,
+        "quote": "* `gt` - greater than",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/fields.md#L377-L377"
+      },
+      {
+        "path": "corpus/v2.10.6/docs/errors/validation_errors.md",
+        "start": 911,
+        "end": 913,
+        "quote": "## `greater_than`\n\nThis error is raised when the value is not greater than the field's `gt` constraint:",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/errors/validation_errors.md#L911-L913"
+      }
+    ],
+    "basis": "11:377,16:911-913",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "M02en",
+    "intent": "M02",
+    "lang": "en",
+    "kind": "multi",
+    "query": "In V2 which constraint allows equality at the lower bound, and what error code signals violation?",
+    "target": "2",
+    "answer": "ge，greater_than_equal",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/fields.md",
+        "start": 379,
+        "end": 379,
+        "quote": "* `ge` - greater than or equal to",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/fields.md#L379-L379"
+      },
+      {
+        "path": "corpus/v2.10.6/docs/errors/validation_errors.md",
+        "start": 930,
+        "end": 932,
+        "quote": "## `greater_than_equal`\n\nThis error is raised when the value is not greater than or equal to the field's `ge` constraint:",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/errors/validation_errors.md#L930-L932"
+      }
+    ],
+    "basis": "11:379,16:930-932",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "M03zh",
+    "intent": "M03",
+    "lang": "zh",
+    "kind": "multi",
+    "query": "V2 要求数字是某个数的倍数，字段参数和违规错误码是什么？",
+    "target": "2",
+    "answer": "参数及错误码均为 multiple_of",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/fields.md",
+        "start": 381,
+        "end": 381,
+        "quote": "* `multiple_of` - a multiple of the given number",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/fields.md#L381-L381"
+      },
+      {
+        "path": "corpus/v2.10.6/docs/errors/validation_errors.md",
+        "start": 1480,
+        "end": 1482,
+        "quote": "## `multiple_of`\n\nThis error is raised when the input is not a multiple of a field's `multiple_of` constraint:",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/errors/validation_errors.md#L1480-L1482"
+      }
+    ],
+    "basis": "11:381,16:1480-1482",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "M04en",
+    "intent": "M04",
+    "lang": "en",
+    "kind": "multi",
+    "query": "V2 which string constraint enforces a regex, and which error code means it failed?",
+    "target": "2",
+    "answer": "pattern，string_pattern_mismatch",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/fields.md",
+        "start": 497,
+        "end": 497,
+        "quote": "* `pattern`: A regular expression that the string must match.",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/fields.md#L497-L497"
+      },
+      {
+        "path": "corpus/v2.10.6/docs/errors/validation_errors.md",
+        "start": 1625,
+        "end": 1627,
+        "quote": "## `string_pattern_mismatch`\n\nThis error is raised when the input value doesn't match the field's `pattern` constraint:",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/errors/validation_errors.md#L1625-L1627"
+      }
+    ],
+    "basis": "11:497,16:1625-1627",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "M05zh",
+    "intent": "M05",
+    "lang": "zh",
+    "kind": "multi",
+    "query": "V2 限制字符串最短长度用哪个参数，太短会报什么错？",
+    "target": "2",
+    "answer": "min_length，string_too_short",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/fields.md",
+        "start": 495,
+        "end": 495,
+        "quote": "* `min_length`: Minimum length of the string.",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/fields.md#L495-L495"
+      },
+      {
+        "path": "corpus/v2.10.6/docs/errors/validation_errors.md",
+        "start": 1688,
+        "end": 1690,
+        "quote": "## `string_too_short`\n\nThis error is raised when the input value is a string whose length is less than the field's `min_length` constraint:",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/errors/validation_errors.md#L1688-L1690"
+      }
+    ],
+    "basis": "11:495,16:1688-1690",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "M06en",
+    "intent": "M06",
+    "lang": "en",
+    "kind": "multi",
+    "query": "In V2 where are keyword-only arguments in a signature, and what error indicates a missing required one?",
+    "target": "2",
+    "answer": "星号之后，missing_keyword_only_argument",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/validation_decorator.md",
+        "start": 82,
+        "end": 82,
+        "quote": "* Keyword-only parameters: parameters after `*,`.",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/validation_decorator.md#L82-L82"
+      },
+      {
+        "path": "corpus/v2.10.6/docs/errors/validation_errors.md",
+        "start": 1354,
+        "end": 1356,
+        "quote": "## `missing_keyword_only_argument`\n\nThis error is raised when a required keyword-only argument is not passed to a function decorated with `validate_call`:",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/errors/validation_errors.md#L1354-L1356"
+      }
+    ],
+    "basis": "14:82,16:1354-1356",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "M07zh",
+    "intent": "M07",
+    "lang": "zh",
+    "kind": "multi",
+    "query": "V1 既要保留字段默认值校验，又要拿到校验错误列表，配置项和异常方法分别是什么？",
+    "target": "1",
+    "answer": "validate_all=True，e.errors()",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/model_config.md",
+        "start": 31,
+        "end": 32,
+        "quote": "**`validate_all`**\n: whether to validate field defaults (default: `False`)",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/model_config.md#L31-L32"
+      },
+      {
+        "path": "corpus/v1.10.15/docs/usage/models.md",
+        "start": 186,
+        "end": 187,
+        "quote": "`e.errors()`\n: method will return list of errors found in the input data.",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/models.md#L186-L187"
+      }
+    ],
+    "basis": "2:31-32,0:186-187",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "M08en",
+    "intent": "M08",
+    "lang": "en",
+    "kind": "multi",
+    "query": "V1 which two JSON configuration hooks replace parsing and dumping and which copy option changes values?",
+    "target": "1",
+    "answer": "json_loads、json_dumps 和 update",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/exporting_models.md",
+        "start": 113,
+        "end": 114,
+        "quote": "(e.g. [ujson](https://pypi.python.org/pypi/ujson)) can be used via the\n`json_loads` and `json_dumps` properties of `Config`.",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/exporting_models.md#L113-L114"
+      },
+      {
+        "path": "corpus/v1.10.15/docs/usage/exporting_models.md",
+        "start": 43,
+        "end": 43,
+        "quote": "* `update`: a dictionary of values to change when creating the copied model",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/exporting_models.md#L43-L43"
+      }
+    ],
+    "basis": "1:113-114,1:43",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "M09zh",
+    "intent": "M09",
+    "lang": "zh",
+    "kind": "multi",
+    "query": "对比 V1 和 V2，ClassVar 注解会在两个版本上都生成实例字段吗？",
+    "target": "both",
+    "answer": "两个版本均不生成",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/models.md",
+        "start": 481,
+        "end": 482,
+        "quote": "Class variables which begin with an underscore and attributes annotated with `typing.ClassVar` will be\nautomatically excluded from the model.",
+        "version": "1",
+        "url": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/models.md#L481-L482"
+      },
+      {
+        "path": "corpus/v2.10.6/docs/concepts/models.md",
+        "start": 1514,
+        "end": 1515,
+        "quote": "Attributes annotated with `typing.ClassVar` are properly treated by Pydantic as class variables, and will not\nbecome fields on model instances:",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/models.md#L1514-L1515"
+      }
+    ],
+    "basis": "0:481-482,7:1514-1515",
+    "review": "AI authored and checked against pinned sources, no human review"
+  },
+  {
+    "id": "M10en",
+    "intent": "M10",
+    "lang": "en",
+    "kind": "multi",
+    "query": "Compare V1 and V2 regex engines and identify two regex features lost with the change.",
+    "target": "both",
+    "answer": "V1 Python，V2 Rust，丢失环视和反向引用",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "start": 706,
+        "end": 706,
+        "quote": "Pydantic V1 used Python's regex library. Pydantic V2 uses the Rust [regex crate].",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L706-L706"
+      },
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "start": 708,
+        "end": 708,
+        "quote": "In particular, it promises linear time searching of strings in exchange for dropping a couple of features (namely look arounds and backreferences).",
+        "version": "2",
+        "url": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L708-L708"
+      }
+    ],
+    "basis": "15:706,15:708",
+    "review": "AI authored and checked against pinned sources, no human review"
+  }
+]

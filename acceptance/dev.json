@@ -1,0 +1,646 @@
+[
+  {
+    "id": "D01orig",
+    "intent": "D01",
+    "lang": "en",
+    "query": "How to exclude None values in V1 model.dict?",
+    "target": "1",
+    "kind": "dev",
+    "answer": "exclude_none=True",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/exporting_models.md",
+        "version": "1",
+        "start": 18,
+        "end": 19,
+        "quote": "* `exclude_none`: whether fields which are equal to `None` should be excluded from the returned dictionary; default\n  `False`"
+      }
+    ]
+  },
+  {
+    "id": "D01other",
+    "intent": "D01",
+    "lang": "zh",
+    "query": "V1 的 model.dict 导出时如何排除 None 值？",
+    "target": "1",
+    "kind": "dev",
+    "answer": "exclude_none=True",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/exporting_models.md",
+        "version": "1",
+        "start": 18,
+        "end": 19,
+        "quote": "* `exclude_none`: whether fields which are equal to `None` should be excluded from the returned dictionary; default\n  `False`"
+      }
+    ]
+  },
+  {
+    "id": "D02orig",
+    "intent": "D02",
+    "lang": "en",
+    "query": "V1 what configuration strips whitespace from strings?",
+    "target": "1",
+    "kind": "dev",
+    "answer": "anystr_strip_whitespace",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/model_config.md",
+        "version": "1",
+        "start": 16,
+        "end": 17,
+        "quote": "**`anystr_strip_whitespace`**\n: whether to strip leading and trailing whitespace for str & byte types (default: `False`)"
+      }
+    ]
+  },
+  {
+    "id": "D02other",
+    "intent": "D02",
+    "lang": "zh",
+    "query": "V1 哪项配置能去除字符串首尾的空白？",
+    "target": "1",
+    "kind": "dev",
+    "answer": "anystr_strip_whitespace",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/model_config.md",
+        "version": "1",
+        "start": 16,
+        "end": 17,
+        "quote": "**`anystr_strip_whitespace`**\n: whether to strip leading and trailing whitespace for str & byte types (default: `False`)"
+      }
+    ]
+  },
+  {
+    "id": "D03orig",
+    "intent": "D03",
+    "lang": "en",
+    "query": "What does V1 __fields__ contain?",
+    "target": "1",
+    "kind": "dev",
+    "answer": "字段字典",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/models.md",
+        "version": "1",
+        "start": 108,
+        "end": 109,
+        "quote": "`__fields__`\n: a dictionary of the model's fields"
+      }
+    ]
+  },
+  {
+    "id": "D03other",
+    "intent": "D03",
+    "lang": "zh",
+    "query": "V1 的 __fields__ 中包含什么？",
+    "target": "1",
+    "kind": "dev",
+    "answer": "字段字典",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/models.md",
+        "version": "1",
+        "start": 108,
+        "end": 109,
+        "quote": "`__fields__`\n: a dictionary of the model's fields"
+      }
+    ]
+  },
+  {
+    "id": "D04orig",
+    "intent": "D04",
+    "lang": "en",
+    "query": "V1 how to reuse validator functions?",
+    "target": "1",
+    "kind": "dev",
+    "answer": "allow_reuse=True",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/validators.md",
+        "version": "1",
+        "start": 70,
+        "end": 71,
+        "quote": "boiler plate code. To circumvent this, the `allow_reuse` parameter has been added to\n`pydantic.validator` in **v1.2** (`False` by default):"
+      }
+    ]
+  },
+  {
+    "id": "D04other",
+    "intent": "D04",
+    "lang": "zh",
+    "query": "V1 怎样复用校验函数？",
+    "target": "1",
+    "kind": "dev",
+    "answer": "allow_reuse=True",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/validators.md",
+        "version": "1",
+        "start": 70,
+        "end": 71,
+        "quote": "boiler plate code. To circumvent this, the `allow_reuse` parameter has been added to\n`pydantic.validator` in **v1.2** (`False` by default):"
+      }
+    ]
+  },
+  {
+    "id": "D05orig",
+    "intent": "D05",
+    "lang": "zh",
+    "query": "V1 schema 如何自定义引用格式？",
+    "target": "1",
+    "kind": "dev",
+    "answer": "ref_template",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/schema.md",
+        "version": "1",
+        "start": 28,
+        "end": 29,
+        "quote": "The format of `$ref`s (`\"#/definitions/FooBar\"` above) can be altered by calling `schema()` or `schema_json()`\nwith the `ref_template` keyword argument, e.g. `ApplePie.schema(ref_template='/schemas/{model}.json#/')`, here `{model}`"
+      }
+    ]
+  },
+  {
+    "id": "D05other",
+    "intent": "D05",
+    "lang": "en",
+    "query": "How can V1 schema customize reference formatting?",
+    "target": "1",
+    "kind": "dev",
+    "answer": "ref_template",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/schema.md",
+        "version": "1",
+        "start": 28,
+        "end": 29,
+        "quote": "The format of `$ref`s (`\"#/definitions/FooBar\"` above) can be altered by calling `schema()` or `schema_json()`\nwith the `ref_template` keyword argument, e.g. `ApplePie.schema(ref_template='/schemas/{model}.json#/')`, here `{model}`"
+      }
+    ]
+  },
+  {
+    "id": "D06orig",
+    "intent": "D06",
+    "lang": "en",
+    "query": "V1 validate_arguments validates return values by default?",
+    "target": "1",
+    "kind": "dev",
+    "answer": "否",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/validation_decorator.md",
+        "version": "1",
+        "start": 145,
+        "end": 145,
+        "quote": "The return value of the function is not validated against its return type annotation, this may be added as an option"
+      }
+    ]
+  },
+  {
+    "id": "D06other",
+    "intent": "D06",
+    "lang": "zh",
+    "query": "V1 validate_arguments 默认校验返回值吗？",
+    "target": "1",
+    "kind": "dev",
+    "answer": "否",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/validation_decorator.md",
+        "version": "1",
+        "start": 145,
+        "end": 145,
+        "quote": "The return value of the function is not validated against its return type annotation, this may be added as an option"
+      }
+    ]
+  },
+  {
+    "id": "D07orig",
+    "intent": "D07",
+    "lang": "en",
+    "query": "In V2 what method validates a nested dictionary with string values in JSON mode?",
+    "target": "2",
+    "kind": "dev",
+    "answer": "model_validate_strings",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/models.md",
+        "version": "2",
+        "start": 425,
+        "end": 426,
+        "quote": "* [`model_validate_strings()`][pydantic.main.BaseModel.model_validate_strings]: this takes a dictionary (can be nested) with string keys and values and validates the data in JSON mode so that said strings can be coerced into the correct types.\n"
+      }
+    ]
+  },
+  {
+    "id": "D07other",
+    "intent": "D07",
+    "lang": "zh",
+    "query": "V2 用哪个方法以 JSON 模式验证带字符串值的嵌套字典？",
+    "target": "2",
+    "kind": "dev",
+    "answer": "model_validate_strings",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/models.md",
+        "version": "2",
+        "start": 425,
+        "end": 426,
+        "quote": "* [`model_validate_strings()`][pydantic.main.BaseModel.model_validate_strings]: this takes a dictionary (can be nested) with string keys and values and validates the data in JSON mode so that said strings can be coerced into the correct types.\n"
+      }
+    ]
+  },
+  {
+    "id": "D08orig",
+    "intent": "D08",
+    "lang": "en",
+    "query": "What is V2 model_extra?",
+    "target": "2",
+    "kind": "dev",
+    "answer": "校验时设置的额外字段",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/models.md",
+        "version": "2",
+        "start": 157,
+        "end": 157,
+        "quote": "* [`model_extra`][pydantic.main.BaseModel.model_extra]: The extra fields set during validation."
+      }
+    ]
+  },
+  {
+    "id": "D08other",
+    "intent": "D08",
+    "lang": "zh",
+    "query": "V2 的 model_extra 是什么？",
+    "target": "2",
+    "kind": "dev",
+    "answer": "校验时设置的额外字段",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/models.md",
+        "version": "2",
+        "start": 157,
+        "end": 157,
+        "quote": "* [`model_extra`][pydantic.main.BaseModel.model_extra]: The extra fields set during validation."
+      }
+    ]
+  },
+  {
+    "id": "D09orig",
+    "intent": "D09",
+    "lang": "en",
+    "query": "V2 default_factory with one required argument receives what?",
+    "target": "2",
+    "kind": "dev",
+    "answer": "已校验数据的字典",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/fields.md",
+        "version": "2",
+        "start": 113,
+        "end": 113,
+        "quote": "The default factory can also take a single required argument, in which the case the already validated data will be passed as a dictionary."
+      }
+    ]
+  },
+  {
+    "id": "D09other",
+    "intent": "D09",
+    "lang": "zh",
+    "query": "V2 default_factory 的单个必需参数接收什么？",
+    "target": "2",
+    "kind": "dev",
+    "answer": "已校验数据的字典",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/fields.md",
+        "version": "2",
+        "start": 113,
+        "end": 113,
+        "quote": "The default factory can also take a single required argument, in which the case the already validated data will be passed as a dictionary."
+      }
+    ]
+  },
+  {
+    "id": "D10orig",
+    "intent": "D10",
+    "lang": "en",
+    "query": "V2 validate_call how to access the original function?",
+    "target": "2",
+    "kind": "dev",
+    "answer": "raw_function",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/validation_decorator.md",
+        "version": "2",
+        "start": 248,
+        "end": 248,
+        "quote": "The original function which was decorated can still be accessed by using the `raw_function` attribute."
+      }
+    ]
+  },
+  {
+    "id": "D10other",
+    "intent": "D10",
+    "lang": "zh",
+    "query": "V2 validate_call 如何访问原函数？",
+    "target": "2",
+    "kind": "dev",
+    "answer": "raw_function",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/validation_decorator.md",
+        "version": "2",
+        "start": 248,
+        "end": 248,
+        "quote": "The original function which was decorated can still be accessed by using the `raw_function` attribute."
+      }
+    ]
+  },
+  {
+    "id": "D11orig",
+    "intent": "D11",
+    "lang": "en",
+    "query": "In V2 why do I see a missing error?",
+    "target": "2",
+    "kind": "dev",
+    "answer": "缺少必填字段",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/errors/validation_errors.md",
+        "version": "2",
+        "start": 1314,
+        "end": 1316,
+        "quote": "## `missing`\n\nThis error is raised when there are required fields missing from the input value:"
+      }
+    ]
+  },
+  {
+    "id": "D11other",
+    "intent": "D11",
+    "lang": "zh",
+    "query": "V2 为什么提示 missing 错误？",
+    "target": "2",
+    "kind": "dev",
+    "answer": "缺少必填字段",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/errors/validation_errors.md",
+        "version": "2",
+        "start": 1314,
+        "end": 1316,
+        "quote": "## `missing`\n\nThis error is raised when there are required fields missing from the input value:"
+      }
+    ]
+  },
+  {
+    "id": "D12orig",
+    "intent": "D12",
+    "lang": "en",
+    "query": "Migrating to V2 what replaces update_forward_refs?",
+    "target": "2",
+    "kind": "dev",
+    "answer": "model_rebuild",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "version": "2",
+        "start": 146,
+        "end": 146,
+        "quote": "| `update_forward_refs()` | `model_rebuild()` |"
+      }
+    ]
+  },
+  {
+    "id": "D12other",
+    "intent": "D12",
+    "lang": "zh",
+    "query": "迁移到 V2 时如何替换 update_forward_refs？",
+    "target": "2",
+    "kind": "dev",
+    "answer": "model_rebuild",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "version": "2",
+        "start": 146,
+        "end": 146,
+        "quote": "| `update_forward_refs()` | `model_rebuild()` |"
+      }
+    ]
+  },
+  {
+    "id": "D13orig",
+    "intent": "D13",
+    "lang": "zh",
+    "query": "V1 到 V2 迁移，validate_arguments 改成什么？",
+    "target": "2",
+    "kind": "dev",
+    "answer": "validate_call",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "version": "2",
+        "start": 497,
+        "end": 497,
+        "quote": "In Pydantic V2, the `@validate_arguments` decorator has been renamed to `@validate_call`."
+      }
+    ]
+  },
+  {
+    "id": "D13other",
+    "intent": "D13",
+    "lang": "en",
+    "query": "What replaces validate_arguments when migrating V1 to V2?",
+    "target": "2",
+    "kind": "dev",
+    "answer": "validate_call",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "version": "2",
+        "start": 497,
+        "end": 497,
+        "quote": "In Pydantic V2, the `@validate_arguments` decorator has been renamed to `@validate_call`."
+      }
+    ]
+  },
+  {
+    "id": "D14orig",
+    "intent": "D14",
+    "lang": "en",
+    "query": "When migrating V1 to V2 what replaces allow_mutation on Field?",
+    "target": "2",
+    "kind": "dev",
+    "answer": "frozen",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "version": "2",
+        "start": 291,
+        "end": 291,
+        "quote": "- `allow_mutation` (use `frozen` instead)"
+      }
+    ]
+  },
+  {
+    "id": "D14other",
+    "intent": "D14",
+    "lang": "zh",
+    "query": "V1 升级到 V2，Field 中的 allow_mutation 如何替换？",
+    "target": "2",
+    "kind": "dev",
+    "answer": "frozen",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "version": "2",
+        "start": 291,
+        "end": 291,
+        "quote": "- `allow_mutation` (use `frozen` instead)"
+      }
+    ]
+  },
+  {
+    "id": "D15orig",
+    "intent": "D15",
+    "lang": "en",
+    "query": "Compare V1 and V2 configuration entry points.",
+    "target": "both",
+    "kind": "dev",
+    "answer": "Config 与 model_config",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/model_config.md",
+        "version": "1",
+        "start": 1,
+        "end": 1,
+        "quote": "Behaviour of _pydantic_ can be controlled via the `Config` class on a model or a _pydantic_ dataclass."
+      },
+      {
+        "path": "corpus/v2.10.6/docs/concepts/config.md",
+        "version": "2",
+        "start": 1,
+        "end": 1,
+        "quote": "Behaviour of Pydantic can be controlled via the [`BaseModel.model_config`][pydantic.BaseModel.model_config],"
+      }
+    ]
+  },
+  {
+    "id": "D15other",
+    "intent": "D15",
+    "lang": "zh",
+    "query": "比较 V1 和 V2 的模型配置入口。",
+    "target": "both",
+    "kind": "dev",
+    "answer": "Config 与 model_config",
+    "evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/model_config.md",
+        "version": "1",
+        "start": 1,
+        "end": 1,
+        "quote": "Behaviour of _pydantic_ can be controlled via the `Config` class on a model or a _pydantic_ dataclass."
+      },
+      {
+        "path": "corpus/v2.10.6/docs/concepts/config.md",
+        "version": "2",
+        "start": 1,
+        "end": 1,
+        "quote": "Behaviour of Pydantic can be controlled via the [`BaseModel.model_config`][pydantic.BaseModel.model_config],"
+      }
+    ]
+  },
+  {
+    "id": "D16orig",
+    "intent": "D16",
+    "lang": "en",
+    "query": "V2 how to copy a model and to strictly validate a field?",
+    "target": "2",
+    "kind": "dev",
+    "answer": "model_copy，Field(strict=True)",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/models.md",
+        "version": "2",
+        "start": 152,
+        "end": 152,
+        "quote": "* [`model_copy()`][pydantic.main.BaseModel.model_copy]: Returns a copy (by default, shallow copy) of the model. See"
+      },
+      {
+        "path": "corpus/v2.10.6/docs/concepts/strict_mode.md",
+        "version": "2",
+        "start": 43,
+        "end": 43,
+        "quote": "* [Using `Field(strict=True)`](#strict-mode-with-field) with fields of a `BaseModel`, `dataclass`, or `TypedDict`"
+      }
+    ]
+  },
+  {
+    "id": "D16other",
+    "intent": "D16",
+    "lang": "zh",
+    "query": "V2 如何复制模型并严格校验一个字段？",
+    "target": "2",
+    "kind": "dev",
+    "answer": "model_copy，Field(strict=True)",
+    "evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/models.md",
+        "version": "2",
+        "start": 152,
+        "end": 152,
+        "quote": "* [`model_copy()`][pydantic.main.BaseModel.model_copy]: Returns a copy (by default, shallow copy) of the model. See"
+      },
+      {
+        "path": "corpus/v2.10.6/docs/concepts/strict_mode.md",
+        "version": "2",
+        "start": 43,
+        "end": 43,
+        "quote": "* [Using `Field(strict=True)`](#strict-mode-with-field) with fields of a `BaseModel`, `dataclass`, or `TypedDict`"
+      }
+    ]
+  },
+  {
+    "id": "D17orig",
+    "intent": "D17",
+    "lang": "en",
+    "query": "V2 how to use automatic lunar_sync?",
+    "target": "2",
+    "kind": "dev",
+    "answer": "拒答",
+    "evidence": []
+  },
+  {
+    "id": "D17other",
+    "intent": "D17",
+    "lang": "zh",
+    "query": "V2 怎么用自动 lunar_sync？",
+    "target": "2",
+    "kind": "dev",
+    "answer": "拒答",
+    "evidence": []
+  },
+  {
+    "id": "D18orig",
+    "intent": "D18",
+    "lang": "zh",
+    "query": "怎样设置模型的配置？",
+    "target": "none",
+    "kind": "dev",
+    "answer": "询问版本",
+    "evidence": []
+  },
+  {
+    "id": "D18other",
+    "intent": "D18",
+    "lang": "en",
+    "query": "How do I configure the model?",
+    "target": "none",
+    "kind": "dev",
+    "answer": "询问版本",
+    "evidence": []
+  }
+]

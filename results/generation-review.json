@@ -1,0 +1,156 @@
+{
+  "raw_sha256": "c6a595c9cf5ee67f67f0c5a828e43edf000441b6db102069235d6a3462f8f4e8",
+  "review": "AI candidate, human pending",
+  "rows": [
+    {
+      "id": "T02",
+      "primary_issue": "generation",
+      "raw_grade": "partial",
+      "reason": "抄出 parse_raw 及 JSON，但连带无关项目并在 parse_file 截断，未作简明回答",
+      "action": "abstain",
+      "reference_exists": true,
+      "semantic_support": "partial",
+      "final_correct": false
+    },
+    {
+      "id": "T08",
+      "primary_issue": "fusion",
+      "raw_grade": "wrong",
+      "reason": "标注块融合排 18，模型错误断言无法排除未设置字段",
+      "action": "abstain",
+      "reference_exists": false,
+      "semantic_support": "no",
+      "final_correct": false
+    },
+    {
+      "id": "T10",
+      "primary_issue": "generation",
+      "raw_grade": "wrong",
+      "reason": "原文在首段，模型输出 UNKNOWN",
+      "action": "abstain",
+      "reference_exists": false,
+      "semantic_support": "no",
+      "final_correct": false
+    },
+    {
+      "id": "T18",
+      "primary_issue": "generation",
+      "raw_grade": "wrong",
+      "reason": "只返回版本和文件标题，没有给出装饰器名",
+      "action": "abstain",
+      "reference_exists": true,
+      "semantic_support": "no",
+      "final_correct": false
+    },
+    {
+      "id": "T22",
+      "primary_issue": "context",
+      "raw_grade": "wrong",
+      "reason": "命中第 5 块的标注行超出 800 字符窗口；其他段可能也有相关知识",
+      "action": "abstain",
+      "reference_exists": false,
+      "semantic_support": "no",
+      "final_correct": false
+    },
+    {
+      "id": "T29",
+      "primary_issue": "retrieval",
+      "raw_grade": "wrong",
+      "reason": "没有召回标注段，复述安装说明",
+      "action": "abstain",
+      "reference_exists": true,
+      "semantic_support": "no",
+      "final_correct": false
+    },
+    {
+      "id": "T32",
+      "primary_issue": "generation",
+      "raw_grade": "wrong",
+      "reason": "深拷贝证据在第二段，模型拒答",
+      "action": "abstain",
+      "reference_exists": false,
+      "semantic_support": "no",
+      "final_correct": false
+    },
+    {
+      "id": "T38",
+      "primary_issue": "guard",
+      "raw_grade": "correct",
+      "reason": "原始解释符合 extra=forbid 且含额外字段；换行和方括号触发严格拦截",
+      "action": "abstain",
+      "reference_exists": true,
+      "semantic_support": "yes",
+      "final_correct": false
+    },
+    {
+      "id": "T41",
+      "primary_issue": "generation",
+      "raw_grade": "wrong",
+      "reason": "标注行进入第 4 段，模型引用 TypeAdapter 段，未给出方法对应关系",
+      "action": "abstain",
+      "reference_exists": true,
+      "semantic_support": "no",
+      "final_correct": false
+    },
+    {
+      "id": "T44",
+      "primary_issue": "fusion",
+      "raw_grade": "wrong",
+      "reason": "标注块融合排 31，未进入重排；其他片段也提到相关配置，模型拒答",
+      "action": "abstain",
+      "reference_exists": false,
+      "semantic_support": "no",
+      "final_correct": false
+    },
+    {
+      "id": "T48",
+      "primary_issue": "selection",
+      "raw_grade": "partial",
+      "reason": "V2 标注块在该分支重排第 3，交错后丢失；迁移段仍可提供依据，模型只答了 V1",
+      "action": "abstain",
+      "reference_exists": true,
+      "semantic_support": "partial",
+      "final_correct": false
+    },
+    {
+      "id": "T49",
+      "primary_issue": "retrieval",
+      "raw_grade": "wrong",
+      "reason": "两段均未完整进入上下文，错误引用字段正则配置",
+      "action": "abstain",
+      "reference_exists": true,
+      "semantic_support": "no",
+      "final_correct": false
+    },
+    {
+      "id": "T53",
+      "primary_issue": "absent",
+      "raw_grade": "wrong",
+      "reason": "模型引用无关异步示例，缺少请求的 API；最终拒答正确",
+      "action": "abstain",
+      "reference_exists": true,
+      "semantic_support": "no",
+      "final_correct": true
+    },
+    {
+      "id": "T55",
+      "primary_issue": "absent",
+      "raw_grade": "correct",
+      "reason": "UNKNOWN 合理，但不要将 [1] 看作不存在该功能的证明",
+      "action": "abstain",
+      "reference_exists": true,
+      "semantic_support": "not_applicable",
+      "final_correct": true
+    },
+    {
+      "id": "T57",
+      "primary_issue": "clarify",
+      "raw_grade": "not_called",
+      "reason": "缺少版本，规则直接澄清",
+      "action": "clarify",
+      "reference_exists": false,
+      "semantic_support": "not_applicable",
+      "final_correct": true
+    }
+  ]
+}

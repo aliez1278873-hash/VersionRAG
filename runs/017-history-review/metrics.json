@@ -1,0 +1,53 @@
+{
+  "direct": {
+    "calls": 14,
+    "positive": 12,
+    "negative": 2,
+    "clarify": 1,
+    "stages": {
+      "retrieved": 9,
+      "kept": 9,
+      "cited": 5
+    },
+    "raw": {
+      "w": 5,
+      "c": 6,
+      "p": 1
+    },
+    "outcomes": {
+      "wrong": 1,
+      "false_refusal": 6,
+      "correct": 4,
+      "partial": 1
+    },
+    "first_loss": {
+      "model": 4,
+      "retrieval": 2,
+      "guard_or_citation": 2,
+      "ok": 4
+    },
+    "refused": 2,
+    "valid": [
+      6,
+      8
+    ],
+    "supported": [
+      4,
+      6
+    ],
+    "grounded_correct": 4,
+    "checks": {
+      "format": 9,
+      "range": 9,
+      "source": 9,
+      "membership": 9,
+      "version": 8,
+      "related_proxy": 8,
+      "passed": 6
+    },
+    "ms": [
+      11256.612000001041,
+      14335.641300000134
+    ]
+  }
+}

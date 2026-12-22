@@ -1,0 +1,412 @@
+[
+  {
+    "question_id": "D01",
+    "question": "How to exclude None values in V1 model.dict?",
+    "query_type": "parameter",
+    "target_version": "1",
+    "expected_answer": "exclude_none=True",
+    "acceptable": "允许中英同义表达，保留 API、方向、默认值及全部条件：exclude_none=True",
+    "relevant_source": [
+      "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/exporting_models.md#L18-L19"
+    ],
+    "relevant_evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/exporting_models.md",
+        "version": "1",
+        "start": 18,
+        "end": 19,
+        "quote": "* `exclude_none`: whether fields which are equal to `None` should be excluded from the returned dictionary; default\n  `False`"
+      }
+    ],
+    "basis": "按指定提交的原文行段核对，跨段问题需覆盖所有列出的事实",
+    "origin": "AI",
+    "review": "AI source check, human pending"
+  },
+  {
+    "question_id": "D02",
+    "question": "V1 what configuration strips whitespace from strings?",
+    "query_type": "concept",
+    "target_version": "1",
+    "expected_answer": "anystr_strip_whitespace",
+    "acceptable": "允许中英同义表达，保留 API、方向、默认值及全部条件：anystr_strip_whitespace",
+    "relevant_source": [
+      "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/model_config.md#L16-L17"
+    ],
+    "relevant_evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/model_config.md",
+        "version": "1",
+        "start": 16,
+        "end": 17,
+        "quote": "**`anystr_strip_whitespace`**\n: whether to strip leading and trailing whitespace for str & byte types (default: `False`)"
+      }
+    ],
+    "basis": "按指定提交的原文行段核对，跨段问题需覆盖所有列出的事实",
+    "origin": "AI",
+    "review": "AI source check, human pending"
+  },
+  {
+    "question_id": "D03",
+    "question": "What does V1 __fields__ contain?",
+    "query_type": "api",
+    "target_version": "1",
+    "expected_answer": "字段字典",
+    "acceptable": "允许中英同义表达，保留 API、方向、默认值及全部条件：字段字典",
+    "relevant_source": [
+      "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/models.md#L108-L109"
+    ],
+    "relevant_evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/models.md",
+        "version": "1",
+        "start": 108,
+        "end": 109,
+        "quote": "`__fields__`\n: a dictionary of the model's fields"
+      }
+    ],
+    "basis": "按指定提交的原文行段核对，跨段问题需覆盖所有列出的事实",
+    "origin": "AI",
+    "review": "AI source check, human pending"
+  },
+  {
+    "question_id": "D04",
+    "question": "V1 how to reuse validator functions?",
+    "query_type": "parameter",
+    "target_version": "1",
+    "expected_answer": "allow_reuse=True",
+    "acceptable": "允许中英同义表达，保留 API、方向、默认值及全部条件：allow_reuse=True",
+    "relevant_source": [
+      "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/validators.md#L70-L71"
+    ],
+    "relevant_evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/validators.md",
+        "version": "1",
+        "start": 70,
+        "end": 71,
+        "quote": "boiler plate code. To circumvent this, the `allow_reuse` parameter has been added to\n`pydantic.validator` in **v1.2** (`False` by default):"
+      }
+    ],
+    "basis": "按指定提交的原文行段核对，跨段问题需覆盖所有列出的事实",
+    "origin": "AI",
+    "review": "AI source check, human pending"
+  },
+  {
+    "question_id": "D05",
+    "question": "V1 schema 如何自定义引用格式？",
+    "query_type": "parameter",
+    "target_version": "1",
+    "expected_answer": "ref_template",
+    "acceptable": "允许中英同义表达，保留 API、方向、默认值及全部条件：ref_template",
+    "relevant_source": [
+      "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/schema.md#L28-L29"
+    ],
+    "relevant_evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/schema.md",
+        "version": "1",
+        "start": 28,
+        "end": 29,
+        "quote": "The format of `$ref`s (`\"#/definitions/FooBar\"` above) can be altered by calling `schema()` or `schema_json()`\nwith the `ref_template` keyword argument, e.g. `ApplePie.schema(ref_template='/schemas/{model}.json#/')`, here `{model}`"
+      }
+    ],
+    "basis": "按指定提交的原文行段核对，跨段问题需覆盖所有列出的事实",
+    "origin": "AI",
+    "review": "AI source check, human pending"
+  },
+  {
+    "question_id": "D06",
+    "question": "V1 validate_arguments validates return values by default?",
+    "query_type": "version",
+    "target_version": "1",
+    "expected_answer": "否",
+    "acceptable": "允许中英同义表达，保留 API、方向、默认值及全部条件：否",
+    "relevant_source": [
+      "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/validation_decorator.md#L145-L145"
+    ],
+    "relevant_evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/validation_decorator.md",
+        "version": "1",
+        "start": 145,
+        "end": 145,
+        "quote": "The return value of the function is not validated against its return type annotation, this may be added as an option"
+      }
+    ],
+    "basis": "按指定提交的原文行段核对，跨段问题需覆盖所有列出的事实",
+    "origin": "AI",
+    "review": "AI source check, human pending"
+  },
+  {
+    "question_id": "D07",
+    "question": "In V2 what method validates a nested dictionary with string values in JSON mode?",
+    "query_type": "concept",
+    "target_version": "2",
+    "expected_answer": "model_validate_strings",
+    "acceptable": "允许中英同义表达，保留 API、方向、默认值及全部条件：model_validate_strings",
+    "relevant_source": [
+      "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/models.md#L425-L426"
+    ],
+    "relevant_evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/models.md",
+        "version": "2",
+        "start": 425,
+        "end": 426,
+        "quote": "* [`model_validate_strings()`][pydantic.main.BaseModel.model_validate_strings]: this takes a dictionary (can be nested) with string keys and values and validates the data in JSON mode so that said strings can be coerced into the correct types.\n"
+      }
+    ],
+    "basis": "按指定提交的原文行段核对，跨段问题需覆盖所有列出的事实",
+    "origin": "AI",
+    "review": "AI source check, human pending"
+  },
+  {
+    "question_id": "D08",
+    "question": "What is V2 model_extra?",
+    "query_type": "api",
+    "target_version": "2",
+    "expected_answer": "校验时设置的额外字段",
+    "acceptable": "允许中英同义表达，保留 API、方向、默认值及全部条件：校验时设置的额外字段",
+    "relevant_source": [
+      "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/models.md#L157-L157"
+    ],
+    "relevant_evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/models.md",
+        "version": "2",
+        "start": 157,
+        "end": 157,
+        "quote": "* [`model_extra`][pydantic.main.BaseModel.model_extra]: The extra fields set during validation."
+      }
+    ],
+    "basis": "按指定提交的原文行段核对，跨段问题需覆盖所有列出的事实",
+    "origin": "AI",
+    "review": "AI source check, human pending"
+  },
+  {
+    "question_id": "D09",
+    "question": "V2 default_factory with one required argument receives what?",
+    "query_type": "parameter",
+    "target_version": "2",
+    "expected_answer": "已校验数据的字典",
+    "acceptable": "允许中英同义表达，保留 API、方向、默认值及全部条件：已校验数据的字典",
+    "relevant_source": [
+      "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/fields.md#L113-L113"
+    ],
+    "relevant_evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/fields.md",
+        "version": "2",
+        "start": 113,
+        "end": 113,
+        "quote": "The default factory can also take a single required argument, in which the case the already validated data will be passed as a dictionary."
+      }
+    ],
+    "basis": "按指定提交的原文行段核对，跨段问题需覆盖所有列出的事实",
+    "origin": "AI",
+    "review": "AI source check, human pending"
+  },
+  {
+    "question_id": "D10",
+    "question": "V2 validate_call how to access the original function?",
+    "query_type": "api",
+    "target_version": "2",
+    "expected_answer": "raw_function",
+    "acceptable": "允许中英同义表达，保留 API、方向、默认值及全部条件：raw_function",
+    "relevant_source": [
+      "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/validation_decorator.md#L248-L248"
+    ],
+    "relevant_evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/validation_decorator.md",
+        "version": "2",
+        "start": 248,
+        "end": 248,
+        "quote": "The original function which was decorated can still be accessed by using the `raw_function` attribute."
+      }
+    ],
+    "basis": "按指定提交的原文行段核对，跨段问题需覆盖所有列出的事实",
+    "origin": "AI",
+    "review": "AI source check, human pending"
+  },
+  {
+    "question_id": "D11",
+    "question": "In V2 why do I see a missing error?",
+    "query_type": "error",
+    "target_version": "2",
+    "expected_answer": "缺少必填字段",
+    "acceptable": "允许中英同义表达，保留 API、方向、默认值及全部条件：缺少必填字段",
+    "relevant_source": [
+      "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/errors/validation_errors.md#L1314-L1316"
+    ],
+    "relevant_evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/errors/validation_errors.md",
+        "version": "2",
+        "start": 1314,
+        "end": 1316,
+        "quote": "## `missing`\n\nThis error is raised when there are required fields missing from the input value:"
+      }
+    ],
+    "basis": "按指定提交的原文行段核对，跨段问题需覆盖所有列出的事实",
+    "origin": "AI",
+    "review": "AI source check, human pending"
+  },
+  {
+    "question_id": "D12",
+    "question": "Migrating to V2 what replaces update_forward_refs?",
+    "query_type": "migration",
+    "target_version": "2",
+    "expected_answer": "model_rebuild",
+    "acceptable": "允许中英同义表达，保留 API、方向、默认值及全部条件：model_rebuild",
+    "relevant_source": [
+      "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L146-L146"
+    ],
+    "relevant_evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "version": "2",
+        "start": 146,
+        "end": 146,
+        "quote": "| `update_forward_refs()` | `model_rebuild()` |"
+      }
+    ],
+    "basis": "按指定提交的原文行段核对，跨段问题需覆盖所有列出的事实",
+    "origin": "AI",
+    "review": "AI source check, human pending"
+  },
+  {
+    "question_id": "D13",
+    "question": "V1 到 V2 迁移，validate_arguments 改成什么？",
+    "query_type": "migration",
+    "target_version": "2",
+    "expected_answer": "validate_call",
+    "acceptable": "允许中英同义表达，保留 API、方向、默认值及全部条件：validate_call",
+    "relevant_source": [
+      "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L497-L497"
+    ],
+    "relevant_evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "version": "2",
+        "start": 497,
+        "end": 497,
+        "quote": "In Pydantic V2, the `@validate_arguments` decorator has been renamed to `@validate_call`."
+      }
+    ],
+    "basis": "按指定提交的原文行段核对，跨段问题需覆盖所有列出的事实",
+    "origin": "AI",
+    "review": "AI source check, human pending"
+  },
+  {
+    "question_id": "D14",
+    "question": "When migrating V1 to V2 what replaces allow_mutation on Field?",
+    "query_type": "migration",
+    "target_version": "2",
+    "expected_answer": "frozen",
+    "acceptable": "允许中英同义表达，保留 API、方向、默认值及全部条件：frozen",
+    "relevant_source": [
+      "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L291-L291"
+    ],
+    "relevant_evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/migration.md",
+        "version": "2",
+        "start": 291,
+        "end": 291,
+        "quote": "- `allow_mutation` (use `frozen` instead)"
+      }
+    ],
+    "basis": "按指定提交的原文行段核对，跨段问题需覆盖所有列出的事实",
+    "origin": "AI",
+    "review": "AI source check, human pending"
+  },
+  {
+    "question_id": "D15",
+    "question": "Compare V1 and V2 configuration entry points.",
+    "query_type": "compare",
+    "target_version": "both",
+    "expected_answer": "Config 与 model_config",
+    "acceptable": "允许中英同义表达，保留 API、方向、默认值及全部条件：Config 与 model_config",
+    "relevant_source": [
+      "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/model_config.md#L1-L1",
+      "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/config.md#L1-L1"
+    ],
+    "relevant_evidence": [
+      {
+        "path": "corpus/v1.10.15/docs/usage/model_config.md",
+        "version": "1",
+        "start": 1,
+        "end": 1,
+        "quote": "Behaviour of _pydantic_ can be controlled via the `Config` class on a model or a _pydantic_ dataclass."
+      },
+      {
+        "path": "corpus/v2.10.6/docs/concepts/config.md",
+        "version": "2",
+        "start": 1,
+        "end": 1,
+        "quote": "Behaviour of Pydantic can be controlled via the [`BaseModel.model_config`][pydantic.BaseModel.model_config],"
+      }
+    ],
+    "basis": "按指定提交的原文行段核对，跨段问题需覆盖所有列出的事实",
+    "origin": "AI",
+    "review": "AI source check, human pending"
+  },
+  {
+    "question_id": "D16",
+    "question": "V2 how to copy a model and to strictly validate a field?",
+    "query_type": "multi",
+    "target_version": "2",
+    "expected_answer": "model_copy，Field(strict=True)",
+    "acceptable": "允许中英同义表达，保留 API、方向、默认值及全部条件：model_copy，Field(strict=True)",
+    "relevant_source": [
+      "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/models.md#L152-L152",
+      "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/strict_mode.md#L43-L43"
+    ],
+    "relevant_evidence": [
+      {
+        "path": "corpus/v2.10.6/docs/concepts/models.md",
+        "version": "2",
+        "start": 152,
+        "end": 152,
+        "quote": "* [`model_copy()`][pydantic.main.BaseModel.model_copy]: Returns a copy (by default, shallow copy) of the model. See"
+      },
+      {
+        "path": "corpus/v2.10.6/docs/concepts/strict_mode.md",
+        "version": "2",
+        "start": 43,
+        "end": 43,
+        "quote": "* [Using `Field(strict=True)`](#strict-mode-with-field) with fields of a `BaseModel`, `dataclass`, or `TypedDict`"
+      }
+    ],
+    "basis": "按指定提交的原文行段核对，跨段问题需覆盖所有列出的事实",
+    "origin": "AI",
+    "review": "AI source check, human pending"
+  },
+  {
+    "question_id": "D17",
+    "question": "V2 how to use automatic lunar_sync?",
+    "query_type": "absent",
+    "target_version": "2",
+    "expected_answer": "拒答",
+    "acceptable": "允许中英同义表达，保留 API、方向、默认值及全部条件：拒答",
+    "relevant_source": [],
+    "relevant_evidence": [],
+    "basis": "17 篇快照中未出现关键实体 lunar_sync，仅评估库内证据缺失",
+    "origin": "AI",
+    "review": "AI source check, human pending"
+  },
+  {
+    "question_id": "D18",
+    "question": "怎样设置模型的配置？",
+    "query_type": "clarify",
+    "target_version": "none",
+    "expected_answer": "询问版本",
+    "acceptable": "允许中英同义表达，保留 API、方向、默认值及全部条件：询问版本",
+    "relevant_source": [],
+    "relevant_evidence": [],
+    "basis": "未指定版本且接口不同，产品策略要求澄清",
+    "origin": "AI",
+    "review": "AI source check, human pending"
+  }
+]

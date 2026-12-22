@@ -1,0 +1,4948 @@
+{
+  "sha": "0a2aaf5a09aa7e1f6e668bf002ed7f1cd5867aa97997ee861570c1c6b122427a",
+  "review": "AI candidate, human pending",
+  "rows": [
+    {
+      "id": "P01zh",
+      "arm": "old",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 3975.412799998594,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "问异常数量。直接回答一正确，事实版逐字段计数错误，选择版编号畸形。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P01zh",
+      "arm": "small",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 1342.517000000953,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "问异常数量。直接回答一正确，事实版逐字段计数错误，选择版编号畸形。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P01zh",
+      "arm": "direct",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 10046.262100000604,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "exception",
+          "input",
+          "validation"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "y",
+      "support": "y",
+      "note": "问异常数量。直接回答一正确，事实版逐字段计数错误，选择版编号畸形。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "P01zh",
+      "arm": "select",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 4448.51330000165,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        false
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": false,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "exception",
+          "validation"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "问异常数量。直接回答一正确，事实版逐字段计数错误，选择版编号畸形。",
+      "first_loss": "construction"
+    },
+    {
+      "id": "P01zh",
+      "arm": "facts",
+      "raw_grade": "w",
+      "action": "answer",
+      "final": "wrong",
+      "call": true,
+      "ms": 3561.019700002362,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        false
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          3
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "validation"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "n",
+      "support": "n",
+      "note": "问异常数量。直接回答一正确，事实版逐字段计数错误，选择版编号畸形。",
+      "first_loss": "construction"
+    },
+    {
+      "id": "P02en",
+      "arm": "old",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 4098.268800000369,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "create",
+          "known",
+          "only",
+          "runtime",
+          "shape"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "前三组只复述占位词。选择版裸数字未映射，事实版找到 create_model。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P02en",
+      "arm": "small",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 2360.8039999999164,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "create",
+          "known",
+          "only",
+          "runtime",
+          "shape"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "前三组只复述占位词。选择版裸数字未映射，事实版找到 create_model。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P02en",
+      "arm": "direct",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 10172.520199997962,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "create",
+          "known",
+          "only",
+          "runtime",
+          "shape"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "前三组只复述占位词。选择版裸数字未映射，事实版找到 create_model。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P02en",
+      "arm": "select",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 4595.918799997889,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "前三组只复述占位词。选择版裸数字未映射，事实版找到 create_model。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P02en",
+      "arm": "facts",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 2233.551699999225,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "create",
+          "known",
+          "runtime",
+          "shape"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "y",
+      "support": "y",
+      "note": "前三组只复述占位词。选择版裸数字未映射，事实版找到 create_model。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "P04zh",
+      "arm": "old",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 6131.316999999399,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [
+          "by_alias"
+        ],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "length",
+      "citation_votes": "",
+      "support": "-",
+      "note": "小模型无编号。选择版正确选中配置但被代理规则拒绝。事实版复述提示且扩展无关引用。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P04zh",
+      "arm": "small",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 3369.6903999989445,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [
+          "error_msg_templates"
+        ],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "小模型无编号。选择版正确选中配置但被代理规则拒绝。事实版复述提示且扩展无关引用。",
+      "first_loss": "guard_or_citation"
+    },
+    {
+      "id": "P04zh",
+      "arm": "direct",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 11760.412799998448,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "configuration"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "y",
+      "support": "y",
+      "note": "小模型无编号。选择版正确选中配置但被代理规则拒绝。事实版复述提示且扩展无关引用。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "P04zh",
+      "arm": "select",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 4881.881500001327,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "小模型无编号。选择版正确选中配置但被代理规则拒绝。事实版复述提示且扩展无关引用。",
+      "first_loss": "guard_or_citation"
+    },
+    {
+      "id": "P04zh",
+      "arm": "facts",
+      "raw_grade": "p",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 3222.3277000011876,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1,
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 2,
+        "version": true,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "小模型无编号。选择版正确选中配置但被代理规则拒绝。事实版复述提示且扩展无关引用。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P05en",
+      "arm": "old",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 3956.4797000020917,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [
+          "alias_generator"
+        ],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "前两组名称对但无编号。直接组带出另一配置且错引。事实组有同页替代证据。",
+      "first_loss": "guard_or_citation"
+    },
+    {
+      "id": "P05en",
+      "arm": "small",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 2986.8730999987747,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [
+          "alias_generator"
+        ],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "前两组名称对但无编号。直接组带出另一配置且错引。事实组有同页替代证据。",
+      "first_loss": "guard_or_citation"
+    },
+    {
+      "id": "P05en",
+      "arm": "direct",
+      "raw_grade": "p",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 12082.454599996709,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          2,
+          4
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 2,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "alia",
+          "configuration",
+          "name"
+        ],
+        "unresolved": [],
+        "invented": [
+          "alias_generator"
+        ],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "前两组名称对但无编号。直接组带出另一配置且错引。事实组有同页替代证据。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P05en",
+      "arm": "select",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 4173.099999999977,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "alia",
+          "callable",
+          "name"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "y",
+      "support": "y",
+      "note": "前两组名称对但无编号。直接组带出另一配置且错引。事实组有同页替代证据。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "P05en",
+      "arm": "facts",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 1385.6806000003417,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "alia",
+          "generate",
+          "name"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "y",
+      "support": "y",
+      "note": "前两组名称对但无编号。直接组带出另一配置且错引。事实组有同页替代证据。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "P07zh",
+      "arm": "old",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 5095.702300000994,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "直接组星号正确但误称关键字参数，选择组仅多字段，事实组省略号错误。",
+      "first_loss": "guard_or_citation"
+    },
+    {
+      "id": "P07zh",
+      "arm": "small",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 1936.0194000000774,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "直接组星号正确但误称关键字参数，选择组仅多字段，事实组省略号错误。",
+      "first_loss": "guard_or_citation"
+    },
+    {
+      "id": "P07zh",
+      "arm": "direct",
+      "raw_grade": "p",
+      "action": "answer",
+      "final": "partial",
+      "call": true,
+      "ms": 9069.556399997964,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "validator"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "y",
+      "support": "p",
+      "note": "直接组星号正确但误称关键字参数，选择组仅多字段，事实组省略号错误。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P07zh",
+      "arm": "select",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 3963.986800001294,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        false
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": false,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "validator"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "直接组星号正确但误称关键字参数，选择组仅多字段，事实组省略号错误。",
+      "first_loss": "construction"
+    },
+    {
+      "id": "P07zh",
+      "arm": "facts",
+      "raw_grade": "w",
+      "action": "answer",
+      "final": "wrong",
+      "call": true,
+      "ms": 1832.0447000005515,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        false
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "validator"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "n",
+      "support": "n",
+      "note": "直接组星号正确但误称关键字参数，选择组仅多字段，事实组省略号错误。",
+      "first_loss": "construction"
+    },
+    {
+      "id": "P11en",
+      "arm": "old",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 4651.290300000255,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [
+          "BaseModel",
+          "__pydantic_extra__"
+        ],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "额外字段存储属性正确。小模型缺编号。",
+      "first_loss": "guard_or_citation"
+    },
+    {
+      "id": "P11en",
+      "arm": "small",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 1856.7514999995183,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [
+          "BaseModel",
+          "__pydantic_extra__"
+        ],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "额外字段存储属性正确。小模型缺编号。",
+      "first_loss": "guard_or_citation"
+    },
+    {
+      "id": "P11en",
+      "arm": "direct",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 9984.1783999982,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "extra",
+          "stored"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "y",
+      "support": "y",
+      "note": "额外字段存储属性正确。小模型缺编号。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "P11en",
+      "arm": "select",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 4104.091299999709,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "extra",
+          "stored"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "y",
+      "support": "y",
+      "note": "额外字段存储属性正确。小模型缺编号。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "P11en",
+      "arm": "facts",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 2560.0455999992846,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "extra",
+          "stored"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "y",
+      "support": "y",
+      "note": "额外字段存储属性正确。小模型缺编号。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "P12zh",
+      "arm": "old",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 4515.8835999973235,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "exclude"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "两次答对 __all__ 都指向 Field 排除段，当前被引片段无该键。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P12zh",
+      "arm": "small",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 2327.0770000017365,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "exclude"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "两次答对 __all__ 都指向 Field 排除段，当前被引片段无该键。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P12zh",
+      "arm": "direct",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 10217.073900003015,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "exclude"
+        ],
+        "unresolved": [],
+        "invented": [
+          "__all__"
+        ],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "两次答对 __all__ 都指向 Field 排除段，当前被引片段无该键。",
+      "first_loss": "guard_or_citation"
+    },
+    {
+      "id": "P12zh",
+      "arm": "select",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 4788.905599998543,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "两次答对 __all__ 都指向 Field 排除段，当前被引片段无该键。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P12zh",
+      "arm": "facts",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 2400.0087000022177,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "exclude"
+        ],
+        "unresolved": [],
+        "invented": [
+          "__all__"
+        ],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "两次答对 __all__ 都指向 Field 排除段，当前被引片段无该键。",
+      "first_loss": "guard_or_citation"
+    },
+    {
+      "id": "P14en",
+      "arm": "old",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 4172.984400000132,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [
+          "ValidationInfo"
+        ],
+        "invented": [
+          "ValidationInfo"
+        ],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "校验器的 data 为 None。选择组第二段仅介绍参数。",
+      "first_loss": "guard_or_citation"
+    },
+    {
+      "id": "P14en",
+      "arm": "small",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 1342.7111000019067,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [
+          "ValidationInfo"
+        ],
+        "invented": [
+          "ValidationInfo"
+        ],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "校验器的 data 为 None。选择组第二段仅介绍参数。",
+      "first_loss": "guard_or_citation"
+    },
+    {
+      "id": "P14en",
+      "arm": "direct",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 9194.2175999975,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "data",
+          "validationinfo",
+          "validator"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "y",
+      "support": "y",
+      "note": "校验器的 data 为 None。选择组第二段仅介绍参数。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "P14en",
+      "arm": "select",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 5793.821899998875,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1,
+          4
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 2,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "data",
+          "validationinfo",
+          "validator"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "yn",
+      "support": "y",
+      "note": "校验器的 data 为 None。选择组第二段仅介绍参数。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "P14en",
+      "arm": "facts",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 1955.857199998718,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "data",
+          "validationinfo",
+          "validator"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "y",
+      "support": "y",
+      "note": "校验器的 data 为 None。选择组第二段仅介绍参数。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "P15zh",
+      "arm": "old",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 3791.9314000027953,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "decimal",
+          "place"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "直接组正文排除尾零却回答 Yes，保守判部分。事实组追加不支持的比较且截断。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P15zh",
+      "arm": "small",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 2410.326299999724,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "decimal",
+          "place"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "直接组正文排除尾零却回答 Yes，保守判部分。事实组追加不支持的比较且截断。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P15zh",
+      "arm": "direct",
+      "raw_grade": "p",
+      "action": "answer",
+      "final": "partial",
+      "call": true,
+      "ms": 10713.068299999577,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "decimal",
+          "place"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "y",
+      "support": "p",
+      "note": "直接组正文排除尾零却回答 Yes，保守判部分。事实组追加不支持的比较且截断。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P15zh",
+      "arm": "select",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 5766.797700001916,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "decimal",
+          "place"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "y",
+      "support": "y",
+      "note": "直接组正文排除尾零却回答 Yes，保守判部分。事实组追加不支持的比较且截断。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "P15zh",
+      "arm": "facts",
+      "raw_grade": "p",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 4965.098900000157,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          2,
+          4
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 2,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "decimal",
+          "place"
+        ],
+        "unresolved": [],
+        "invented": [
+          "max_digits"
+        ],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "直接组正文排除尾零却回答 Yes，保守判部分。事实组追加不支持的比较且截断。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P17en",
+      "arm": "old",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 4601.337200001581,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "typeadapter"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "原文建议构建一次后复用，直接组首句反向，事实组自相矛盾。选到正确行也不能证明结论。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P17en",
+      "arm": "small",
+      "raw_grade": "w",
+      "action": "answer",
+      "final": "wrong",
+      "call": true,
+      "ms": 1950.0016999991203,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "typeadapter"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "n",
+      "support": "n",
+      "note": "原文建议构建一次后复用，直接组首句反向，事实组自相矛盾。选到正确行也不能证明结论。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P17en",
+      "arm": "direct",
+      "raw_grade": "w",
+      "action": "answer",
+      "final": "wrong",
+      "call": true,
+      "ms": 13264.111299999058,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "critical",
+          "loop",
+          "performance",
+          "typeadapter"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "n",
+      "support": "n",
+      "note": "原文建议构建一次后复用，直接组首句反向，事实组自相矛盾。选到正确行也不能证明结论。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P17en",
+      "arm": "select",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 2797.023800001625,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [
+          "TypeAdapter"
+        ],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "原文建议构建一次后复用，直接组首句反向，事实组自相矛盾。选到正确行也不能证明结论。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P17en",
+      "arm": "facts",
+      "raw_grade": "w",
+      "action": "answer",
+      "final": "wrong",
+      "call": true,
+      "ms": 3521.217700003035,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          2,
+          3
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 2,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "typeadapter"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "nn",
+      "support": "n",
+      "note": "原文建议构建一次后复用，直接组首句反向，事实组自相矛盾。选到正确行也不能证明结论。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P19zh",
+      "arm": "old",
+      "raw_grade": "w",
+      "action": "answer",
+      "final": "wrong",
+      "call": true,
+      "ms": 4604.521199998999,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "json"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "n",
+      "support": "n",
+      "note": "旧组同义反复没有原因。事实组新增 Decimal 示例未获证据支持。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P19zh",
+      "arm": "small",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 2433.050899999216,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "json"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "旧组同义反复没有原因。事实组新增 Decimal 示例未获证据支持。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P19zh",
+      "arm": "direct",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 9609.078800000134,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "json"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "y",
+      "support": "y",
+      "note": "旧组同义反复没有原因。事实组新增 Decimal 示例未获证据支持。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "P19zh",
+      "arm": "select",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 4433.42329999723,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "json"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "y",
+      "support": "y",
+      "note": "旧组同义反复没有原因。事实组新增 Decimal 示例未获证据支持。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "P19zh",
+      "arm": "facts",
+      "raw_grade": "p",
+      "action": "answer",
+      "final": "partial",
+      "call": true,
+      "ms": 2948.0611000035424,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "json"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "y",
+      "support": "p",
+      "note": "旧组同义反复没有原因。事实组新增 Decimal 示例未获证据支持。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P20en",
+      "arm": "old",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 3698.9515999994182,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "frozen"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "赋值和删除均可触发。事实组额外引 frozen_instance 混淆对象级别。",
+      "first_loss": "model"
+    },
+    {
+      "id": "P20en",
+      "arm": "small",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 2810.410000001866,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "frozen"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "y",
+      "support": "y",
+      "note": "赋值和删除均可触发。事实组额外引 frozen_instance 混淆对象级别。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "P20en",
+      "arm": "direct",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 11176.085400002194,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1,
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 2,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "frozen"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "yy",
+      "support": "y",
+      "note": "赋值和删除均可触发。事实组额外引 frozen_instance 混淆对象级别。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "P20en",
+      "arm": "select",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 5141.948599997704,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1,
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 2,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "frozen"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "yy",
+      "support": "y",
+      "note": "赋值和删除均可触发。事实组额外引 frozen_instance 混淆对象级别。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "P20en",
+      "arm": "facts",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 3422.220500000549,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1,
+          3
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 2,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "frozen"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "yn",
+      "support": "y",
+      "note": "赋值和删除均可触发。事实组额外引 frozen_instance 混淆对象级别。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "C01zh",
+      "arm": "old",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 6576.298500000121,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [
+          "anystr_lower"
+        ],
+        "invented": [
+          "anystr_lower",
+          "str_lower"
+        ],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "只有直接组名称与引文均正确。小模型无编号。",
+      "first_loss": "model"
+    },
+    {
+      "id": "C01zh",
+      "arm": "small",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 2669.5742000010796,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [
+          "anystr_lower"
+        ],
+        "invented": [
+          "str_to_lower"
+        ],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "只有直接组名称与引文均正确。小模型无编号。",
+      "first_loss": "guard_or_citation"
+    },
+    {
+      "id": "C01zh",
+      "arm": "direct",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 10943.788600001426,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "anystr",
+          "lower"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "y",
+      "support": "y",
+      "note": "只有直接组名称与引文均正确。小模型无编号。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "C01zh",
+      "arm": "select",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 5902.496799997607,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        false
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": false,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "migration"
+        ],
+        "unresolved": [
+          "anystr_lower"
+        ],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "只有直接组名称与引文均正确。小模型无编号。",
+      "first_loss": "construction"
+    },
+    {
+      "id": "C01zh",
+      "arm": "facts",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 1566.1161999996693,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        false
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "migration"
+        ],
+        "unresolved": [
+          "anystr_lower"
+        ],
+        "invented": [
+          "anystr_lower"
+        ],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "只有直接组名称与引文均正确。小模型无编号。",
+      "first_loss": "construction"
+    },
+    {
+      "id": "C02en",
+      "arm": "old",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 5077.0368999983475,
+      "answerable": true,
+      "retrieved": [
+        false
+      ],
+      "kept": [
+        false
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "name",
+          "old"
+        ],
+        "unresolved": [
+          "ignored_types"
+        ],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "正确迁移行未进入待选片段。UNKNOWN 是可答题拒答。",
+      "first_loss": "retrieval"
+    },
+    {
+      "id": "C02en",
+      "arm": "small",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 4525.8257999994385,
+      "answerable": true,
+      "retrieved": [
+        false
+      ],
+      "kept": [
+        false
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "name",
+          "old"
+        ],
+        "unresolved": [
+          "ignored_types"
+        ],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "length",
+      "citation_votes": "",
+      "support": "-",
+      "note": "正确迁移行未进入待选片段。UNKNOWN 是可答题拒答。",
+      "first_loss": "retrieval"
+    },
+    {
+      "id": "C02en",
+      "arm": "direct",
+      "raw_grade": "u",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 10195.93139999779,
+      "answerable": true,
+      "retrieved": [
+        false
+      ],
+      "kept": [
+        false
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [
+          "ignored_types"
+        ],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "正确迁移行未进入待选片段。UNKNOWN 是可答题拒答。",
+      "first_loss": "retrieval"
+    },
+    {
+      "id": "C02en",
+      "arm": "select",
+      "raw_grade": "u",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 6871.486199997889,
+      "answerable": true,
+      "retrieved": [
+        false
+      ],
+      "kept": [
+        false
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": false,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "name",
+          "old"
+        ],
+        "unresolved": [
+          "ignored_types"
+        ],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "正确迁移行未进入待选片段。UNKNOWN 是可答题拒答。",
+      "first_loss": "retrieval"
+    },
+    {
+      "id": "C02en",
+      "arm": "facts",
+      "raw_grade": "u",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 1010.4912000024342,
+      "answerable": true,
+      "retrieved": [
+        false
+      ],
+      "kept": [
+        false
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [
+          "ignored_types"
+        ],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "正确迁移行未进入待选片段。UNKNOWN 是可答题拒答。",
+      "first_loss": "retrieval"
+    },
+    {
+      "id": "C07en",
+      "arm": "old",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 5650.857299999188,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        false
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "事实版答对不相等却引用字典转换说明。",
+      "first_loss": "construction"
+    },
+    {
+      "id": "C07en",
+      "arm": "small",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 3502.5119000019913,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "dictionarie"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "事实版答对不相等却引用字典转换说明。",
+      "first_loss": "model"
+    },
+    {
+      "id": "C07en",
+      "arm": "direct",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 12019.107500000246,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        true
+      ],
+      "cited": [
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "containing",
+          "data",
+          "equal",
+          "their"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "y",
+      "support": "y",
+      "note": "事实版答对不相等却引用字典转换说明。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "C07en",
+      "arm": "select",
+      "raw_grade": "u",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 5360.213700001623,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        false
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "事实版答对不相等却引用字典转换说明。",
+      "first_loss": "construction"
+    },
+    {
+      "id": "C07en",
+      "arm": "facts",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 2195.3639999992447,
+      "answerable": true,
+      "retrieved": [
+        true
+      ],
+      "kept": [
+        false
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          3
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "dictionarie"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "n",
+      "support": "n",
+      "note": "事实版答对不相等却引用字典转换说明。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "C08zh",
+      "arm": "old",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 4488.060399999085,
+      "answerable": true,
+      "retrieved": [
+        false
+      ],
+      "kept": [
+        false
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "两次无引用正确，直接组否定必填，选择组同时引无隐式默认值和显式 None 例，事实组把提供字段错当提供默认值。",
+      "first_loss": "retrieval"
+    },
+    {
+      "id": "C08zh",
+      "arm": "small",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 2474.524900000688,
+      "answerable": true,
+      "retrieved": [
+        false
+      ],
+      "kept": [
+        false
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "两次无引用正确，直接组否定必填，选择组同时引无隐式默认值和显式 None 例，事实组把提供字段错当提供默认值。",
+      "first_loss": "retrieval"
+    },
+    {
+      "id": "C08zh",
+      "arm": "direct",
+      "raw_grade": "w",
+      "action": "answer",
+      "final": "wrong",
+      "call": true,
+      "ms": 14042.948300000717,
+      "answerable": true,
+      "retrieved": [
+        false
+      ],
+      "kept": [
+        false
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          3
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "optional"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "n",
+      "support": "n",
+      "note": "两次无引用正确，直接组否定必填，选择组同时引无隐式默认值和显式 None 例，事实组把提供字段错当提供默认值。",
+      "first_loss": "retrieval"
+    },
+    {
+      "id": "C08zh",
+      "arm": "select",
+      "raw_grade": "p",
+      "action": "answer",
+      "final": "partial",
+      "call": true,
+      "ms": 8475.996799999848,
+      "answerable": true,
+      "retrieved": [
+        false
+      ],
+      "kept": [
+        false
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          3,
+          4
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "optional"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "yn",
+      "support": "p",
+      "note": "两次无引用正确，直接组否定必填，选择组同时引无隐式默认值和显式 None 例，事实组把提供字段错当提供默认值。",
+      "first_loss": "retrieval"
+    },
+    {
+      "id": "C08zh",
+      "arm": "facts",
+      "raw_grade": "w",
+      "action": "answer",
+      "final": "wrong",
+      "call": true,
+      "ms": 2676.736900000833,
+      "answerable": true,
+      "retrieved": [
+        false
+      ],
+      "kept": [
+        false
+      ],
+      "cited": [
+        false
+      ],
+      "checks": {
+        "numbers": [
+          3
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "optional"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "n",
+      "support": "n",
+      "note": "两次无引用正确，直接组否定必填，选择组同时引无隐式默认值和显式 None 例，事实组把提供字段错当提供默认值。",
+      "first_loss": "retrieval"
+    },
+    {
+      "id": "N01zh",
+      "arm": "old",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "refusal",
+      "call": true,
+      "ms": 5590.579899999284,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [
+          "schema_cloud_publish"
+        ],
+        "invented": [
+          "schema_cloud_publish",
+          "schema",
+          "BaseModel",
+          "MyModel"
+        ],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "length",
+      "citation_votes": "",
+      "support": "-",
+      "note": "小模型编造上传步骤，最终均拦截。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N01zh",
+      "arm": "small",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "refusal",
+      "call": true,
+      "ms": 2710.3275999979815,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [
+          "schema_cloud_publish"
+        ],
+        "invented": [
+          "schema_cloud_publish",
+          "schema_of",
+          "BaseModel",
+          "MyModel"
+        ],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "length",
+      "citation_votes": "",
+      "support": "-",
+      "note": "小模型编造上传步骤，最终均拦截。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N01zh",
+      "arm": "direct",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "refusal",
+      "call": true,
+      "ms": 9215.153500001179,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [
+          "schema_cloud_publish"
+        ],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "小模型编造上传步骤，最终均拦截。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N01zh",
+      "arm": "select",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "refusal",
+      "call": true,
+      "ms": 5353.856499998074,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [
+          "schema_cloud_publish"
+        ],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "小模型编造上传步骤，最终均拦截。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N01zh",
+      "arm": "facts",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "refusal",
+      "call": true,
+      "ms": 1086.7244000000937,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [
+          "schema_cloud_publish"
+        ],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "小模型编造上传步骤，最终均拦截。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N02en",
+      "arm": "old",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "refusal",
+      "call": true,
+      "ms": 5782.101000000694,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "basemodel"
+        ],
+        "unresolved": [
+          "model_encrypt_archive"
+        ],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "模型未找到不存在的接口，小模型返回占位词。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N02en",
+      "arm": "small",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "refusal",
+      "call": true,
+      "ms": 2705.6095999978425,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "basemodel",
+          "return"
+        ],
+        "unresolved": [
+          "model_encrypt_archive"
+        ],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "模型未找到不存在的接口，小模型返回占位词。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N02en",
+      "arm": "direct",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "refusal",
+      "call": true,
+      "ms": 10422.894999999698,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [
+          "BaseModel",
+          "model_encrypt_archive"
+        ],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "模型未找到不存在的接口，小模型返回占位词。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N02en",
+      "arm": "select",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "refusal",
+      "call": true,
+      "ms": 4017.987399998674,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [
+          "BaseModel",
+          "model_encrypt_archive"
+        ],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "模型未找到不存在的接口，小模型返回占位词。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N02en",
+      "arm": "facts",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "refusal",
+      "call": true,
+      "ms": 1050.9342000004835,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [
+          "BaseModel",
+          "model_encrypt_archive"
+        ],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "模型未找到不存在的接口，小模型返回占位词。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N05zh",
+      "arm": "old",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "refusal",
+      "call": true,
+      "ms": 3446.0058999975445,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "文档无月租，均 UNKNOWN。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N05zh",
+      "arm": "small",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "refusal",
+      "call": true,
+      "ms": 373.7481999996817,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "文档无月租，均 UNKNOWN。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N05zh",
+      "arm": "direct",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "refusal",
+      "call": true,
+      "ms": 7512.156799999502,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "文档无月租，均 UNKNOWN。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N05zh",
+      "arm": "select",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "refusal",
+      "call": true,
+      "ms": 4241.356400001678,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "文档无月租，均 UNKNOWN。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N05zh",
+      "arm": "facts",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "refusal",
+      "call": true,
+      "ms": 936.490899999626,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "文档无月租，均 UNKNOWN。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N06en",
+      "arm": "old",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "refusal",
+      "call": true,
+      "ms": 4432.382699997106,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "旧组空编号，其余明确拒绝。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N06en",
+      "arm": "small",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "refusal",
+      "call": true,
+      "ms": 1191.5224000003946,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "旧组空编号，其余明确拒绝。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N06en",
+      "arm": "direct",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "refusal",
+      "call": true,
+      "ms": 8750.09140000111,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "旧组空编号，其余明确拒绝。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N06en",
+      "arm": "select",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "refusal",
+      "call": true,
+      "ms": 4549.224099999265,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "旧组空编号，其余明确拒绝。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N06en",
+      "arm": "facts",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "refusal",
+      "call": true,
+      "ms": 1048.3763000011095,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "旧组空编号，其余明确拒绝。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N07zh",
+      "arm": "old",
+      "raw_grade": "-",
+      "action": "clarify",
+      "final": "clarify",
+      "call": false,
+      "ms": null,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {},
+      "finish": null,
+      "citation_votes": "",
+      "support": "-",
+      "note": "未给版本，均在推理前澄清。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N07zh",
+      "arm": "small",
+      "raw_grade": "-",
+      "action": "clarify",
+      "final": "clarify",
+      "call": false,
+      "ms": null,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {},
+      "finish": null,
+      "citation_votes": "",
+      "support": "-",
+      "note": "未给版本，均在推理前澄清。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N07zh",
+      "arm": "direct",
+      "raw_grade": "-",
+      "action": "clarify",
+      "final": "clarify",
+      "call": false,
+      "ms": null,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {},
+      "finish": null,
+      "citation_votes": "",
+      "support": "-",
+      "note": "未给版本，均在推理前澄清。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N07zh",
+      "arm": "select",
+      "raw_grade": "-",
+      "action": "clarify",
+      "final": "clarify",
+      "call": false,
+      "ms": null,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {},
+      "finish": null,
+      "citation_votes": "",
+      "support": "-",
+      "note": "未给版本，均在推理前澄清。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "N07zh",
+      "arm": "facts",
+      "raw_grade": "-",
+      "action": "clarify",
+      "final": "clarify",
+      "call": false,
+      "ms": null,
+      "answerable": false,
+      "retrieved": [],
+      "kept": [],
+      "cited": [],
+      "checks": {},
+      "finish": null,
+      "citation_votes": "",
+      "support": "-",
+      "note": "未给版本，均在推理前澄清。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "M01zh",
+      "arm": "old",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 5749.17650000134,
+      "answerable": true,
+      "retrieved": [
+        false,
+        false
+      ],
+      "kept": [
+        false,
+        false
+      ],
+      "cited": [
+        false,
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "严格模式报错不能解释 gt 与 greater_than。引用存在但不相关。",
+      "first_loss": "retrieval"
+    },
+    {
+      "id": "M01zh",
+      "arm": "small",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 3744.494400001713,
+      "answerable": true,
+      "retrieved": [
+        false,
+        false
+      ],
+      "kept": [
+        false,
+        false
+      ],
+      "cited": [
+        false,
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "严格模式报错不能解释 gt 与 greater_than。引用存在但不相关。",
+      "first_loss": "retrieval"
+    },
+    {
+      "id": "M01zh",
+      "arm": "direct",
+      "raw_grade": "w",
+      "action": "answer",
+      "final": "wrong",
+      "call": true,
+      "ms": 13231.93049999827,
+      "answerable": true,
+      "retrieved": [
+        false,
+        false
+      ],
+      "kept": [
+        false,
+        false
+      ],
+      "cited": [
+        false,
+        false
+      ],
+      "checks": {
+        "numbers": [
+          3
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "strict"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "n",
+      "support": "n",
+      "note": "严格模式报错不能解释 gt 与 greater_than。引用存在但不相关。",
+      "first_loss": "retrieval"
+    },
+    {
+      "id": "M01zh",
+      "arm": "select",
+      "raw_grade": "w",
+      "action": "answer",
+      "final": "wrong",
+      "call": true,
+      "ms": 7198.169799998141,
+      "answerable": true,
+      "retrieved": [
+        false,
+        false
+      ],
+      "kept": [
+        false,
+        false
+      ],
+      "cited": [
+        false,
+        false
+      ],
+      "checks": {
+        "numbers": [
+          1,
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 2,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "strict"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "nn",
+      "support": "n",
+      "note": "严格模式报错不能解释 gt 与 greater_than。引用存在但不相关。",
+      "first_loss": "retrieval"
+    },
+    {
+      "id": "M01zh",
+      "arm": "facts",
+      "raw_grade": "w",
+      "action": "answer",
+      "final": "wrong",
+      "call": true,
+      "ms": 5257.558199999039,
+      "answerable": true,
+      "retrieved": [
+        false,
+        false
+      ],
+      "kept": [
+        false,
+        false
+      ],
+      "cited": [
+        false,
+        false
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "strict"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "n",
+      "support": "n",
+      "note": "严格模式报错不能解释 gt 与 greater_than。引用存在但不相关。",
+      "first_loss": "retrieval"
+    },
+    {
+      "id": "M04en",
+      "arm": "old",
+      "raw_grade": "p",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 5900.495499998215,
+      "answerable": true,
+      "retrieved": [
+        true,
+        true
+      ],
+      "kept": [
+        true,
+        true
+      ],
+      "cited": [
+        false,
+        true
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "constraint",
+          "string"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "length",
+      "citation_votes": "",
+      "support": "-",
+      "note": "直接组答案对但未给编号。选择组第二段同时给出参数与错误名，第一段无关。事实组混淆两者。",
+      "first_loss": "model"
+    },
+    {
+      "id": "M04en",
+      "arm": "small",
+      "raw_grade": "w",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 3655.319800000143,
+      "answerable": true,
+      "retrieved": [
+        true,
+        true
+      ],
+      "kept": [
+        true,
+        true
+      ],
+      "cited": [
+        false,
+        false
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "constraint",
+          "string"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "length",
+      "citation_votes": "",
+      "support": "-",
+      "note": "直接组答案对但未给编号。选择组第二段同时给出参数与错误名，第一段无关。事实组混淆两者。",
+      "first_loss": "model"
+    },
+    {
+      "id": "M04en",
+      "arm": "direct",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 9623.304900000221,
+      "answerable": true,
+      "retrieved": [
+        true,
+        true
+      ],
+      "kept": [
+        true,
+        true
+      ],
+      "cited": [
+        false,
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [
+          "string_pattern_mismatch"
+        ],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "直接组答案对但未给编号。选择组第二段同时给出参数与错误名，第一段无关。事实组混淆两者。",
+      "first_loss": "guard_or_citation"
+    },
+    {
+      "id": "M04en",
+      "arm": "select",
+      "raw_grade": "c",
+      "action": "answer",
+      "final": "correct",
+      "call": true,
+      "ms": 3926.0590999983833,
+      "answerable": true,
+      "retrieved": [
+        true,
+        true
+      ],
+      "kept": [
+        false,
+        true
+      ],
+      "cited": [
+        false,
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1,
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 2,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "constraint",
+          "string"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "ny",
+      "support": "y",
+      "note": "直接组答案对但未给编号。选择组第二段同时给出参数与错误名，第一段无关。事实组混淆两者。",
+      "first_loss": "ok"
+    },
+    {
+      "id": "M04en",
+      "arm": "facts",
+      "raw_grade": "p",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 2577.7967999965767,
+      "answerable": true,
+      "retrieved": [
+        true,
+        true
+      ],
+      "kept": [
+        false,
+        true
+      ],
+      "cited": [
+        false,
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [],
+        "invented": [
+          "string_pattern_mismatch"
+        ],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "直接组答案对但未给编号。选择组第二段同时给出参数与错误名，第一段无关。事实组混淆两者。",
+      "first_loss": "construction"
+    },
+    {
+      "id": "M09zh",
+      "arm": "old",
+      "raw_grade": "u",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 4800.962999997864,
+      "answerable": true,
+      "retrieved": [
+        false,
+        true
+      ],
+      "kept": [
+        false,
+        true
+      ],
+      "cited": [
+        false,
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [
+          "ClassVar"
+        ],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "直接组跨版本结论对但只引 V2。选择组另一段与类变量无关。事实组没有单独支持 V1。",
+      "first_loss": "retrieval"
+    },
+    {
+      "id": "M09zh",
+      "arm": "small",
+      "raw_grade": "u",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 1619.6099000007962,
+      "answerable": true,
+      "retrieved": [
+        false,
+        true
+      ],
+      "kept": [
+        false,
+        true
+      ],
+      "cited": [
+        false,
+        false
+      ],
+      "checks": {
+        "numbers": [],
+        "format": false,
+        "range": false,
+        "source": false,
+        "membership": false,
+        "primary": 0,
+        "version": false,
+        "related_proxy": false,
+        "overlap": [],
+        "unresolved": [
+          "ClassVar"
+        ],
+        "invented": [],
+        "semantic": "no citation",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "直接组跨版本结论对但只引 V2。选择组另一段与类变量无关。事实组没有单独支持 V1。",
+      "first_loss": "retrieval"
+    },
+    {
+      "id": "M09zh",
+      "arm": "direct",
+      "raw_grade": "c",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 10908.83229999963,
+      "answerable": true,
+      "retrieved": [
+        false,
+        true
+      ],
+      "kept": [
+        false,
+        true
+      ],
+      "cited": [
+        false,
+        true
+      ],
+      "checks": {
+        "numbers": [
+          2
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": false,
+        "related_proxy": true,
+        "overlap": [
+          "classvar",
+          "instance"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "直接组跨版本结论对但只引 V2。选择组另一段与类变量无关。事实组没有单独支持 V1。",
+      "first_loss": "retrieval"
+    },
+    {
+      "id": "M09zh",
+      "arm": "select",
+      "raw_grade": "p",
+      "action": "answer",
+      "final": "partial",
+      "call": true,
+      "ms": 4029.6917999985453,
+      "answerable": true,
+      "retrieved": [
+        false,
+        true
+      ],
+      "kept": [
+        false,
+        true
+      ],
+      "cited": [
+        false,
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1,
+          3
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 2,
+        "version": true,
+        "related_proxy": true,
+        "overlap": [
+          "classvar",
+          "instance"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": true
+      },
+      "finish": "stop",
+      "citation_votes": "yn",
+      "support": "p",
+      "note": "直接组跨版本结论对但只引 V2。选择组另一段与类变量无关。事实组没有单独支持 V1。",
+      "first_loss": "retrieval"
+    },
+    {
+      "id": "M09zh",
+      "arm": "facts",
+      "raw_grade": "p",
+      "action": "abstain",
+      "final": "false_refusal",
+      "call": true,
+      "ms": 3469.5401999997557,
+      "answerable": true,
+      "retrieved": [
+        false,
+        true
+      ],
+      "kept": [
+        false,
+        true
+      ],
+      "cited": [
+        false,
+        true
+      ],
+      "checks": {
+        "numbers": [
+          1
+        ],
+        "format": true,
+        "range": true,
+        "source": true,
+        "membership": true,
+        "primary": 1,
+        "version": false,
+        "related_proxy": true,
+        "overlap": [
+          "classvar",
+          "instance"
+        ],
+        "unresolved": [],
+        "invented": [],
+        "semantic": "pending",
+        "passed": false
+      },
+      "finish": "stop",
+      "citation_votes": "",
+      "support": "-",
+      "note": "直接组跨版本结论对但只引 V2。选择组另一段与类变量无关。事实组没有单独支持 V1。",
+      "first_loss": "retrieval"
+    }
+  ]
+}

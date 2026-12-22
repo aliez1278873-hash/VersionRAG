@@ -1,0 +1,39 @@
+{
+  "index": "002-index",
+  "selected_by": "003-dev/005-dev-context",
+  "plan": {
+    "method": "dual",
+    "weight": 0.5,
+    "exact": 1.15
+  },
+  "budget": 640,
+  "model": "q3",
+  "strategy": "A",
+  "comparison": {
+    "old": [
+      "q2",
+      "800",
+      "A"
+    ],
+    "small": [
+      "q2",
+      "window",
+      "A"
+    ],
+    "direct": [
+      "q3",
+      "window",
+      "A"
+    ],
+    "select": [
+      "q3",
+      "window",
+      "B"
+    ],
+    "facts": [
+      "q3",
+      "window",
+      "C"
+    ]
+  }
+}

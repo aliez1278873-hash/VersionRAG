@@ -1,0 +1,8 @@
+{
+  "acceptance/new.json": "a1831c0ca67e12fa09d1a1cc7ced560199a59dcf463e83850b0732f1c82c5fa1",
+  "acceptance/dev.json": "a2ef39d9be756a5e15f13b7819ee305a2e564e6c3d4e30efb5b2a523a274433a",
+  "bench/dev.json": "a8c27858db1b1be87b3087987eabcb1e7fef7b4ac9c5189f94195ca2225dd29e",
+  "bench/test.json": "ee28dc9c76b143ddd6b88ddb302ac45a09c01ad7b269362378825c6d631377e9",
+  "corpus/manifest.json": "110a8974f464ee74ee82a4976d346ac88525cded5d2a612bfae84e8cffbb9e45",
+  "results/main-chunks.json": "3ea787633784f8a20713934857c9efe42ad8395a594a5020ebea14fc41e908b9"
+}

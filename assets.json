@@ -1,0 +1,47 @@
+[
+  {
+    "name": "bge-small-en-v1.5-q8_0.gguf",
+    "url": "https://huggingface.co/CompendiumLabs/bge-small-en-v1.5-gguf/resolve/d32f8c040ea3b516330eeb75b72bcc2d3a780ab7/bge-small-en-v1.5-q8_0.gguf?download=true",
+    "sha256": "ec38e8da142596baa913124ae50550de284b6916bf59577ef2f0cb9660c2f514"
+  },
+  {
+    "name": "config.json",
+    "url": "https://huggingface.co/segment-any-text/sat-1l-sm/resolve/00a783439c201b20ee91ee1624dc817f1bf0e578/config.json?download=true",
+    "sha256": "52252a4c239327ba46ee2843ca95017c2effc9abfb2163c121f1ee66ca9e1ddc"
+  },
+  {
+    "name": "fts.144.gz",
+    "url": "https://extensions.duckdb.org/v1.4.4/windows_amd64/fts.duckdb_extension.gz",
+    "sha256": "e6ed83386c2fadd386f5752114a4417ff204ab50a1241b9104afcec0bc2c5e4d"
+  },
+  {
+    "name": "model_optimized.onnx",
+    "url": "https://huggingface.co/segment-any-text/sat-1l-sm/resolve/00a783439c201b20ee91ee1624dc817f1bf0e578/model_optimized.onnx?download=true",
+    "sha256": "7ba39f92d8060d6a85fc4485e7fb8678278f48284d1b7db73219e942740f51aa"
+  },
+  {
+    "name": "ms-marco-MiniLM-L-12-v2.zip",
+    "url": "https://huggingface.co/prithivida/flashrank/resolve/858a1ac046a05663a35367eac852d7f76feeefdd/ms-marco-MiniLM-L-12-v2.zip?download=true",
+    "sha256": "bdd3772b651ffc34f70e414049285bb55ccc6d1b8e29d0640f836d44f70ec77a"
+  },
+  {
+    "name": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf?download=true",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+  },
+  {
+    "name": "tokenizer.json",
+    "url": "https://huggingface.co/facebookAI/xlm-roberta-base/resolve/e73636d4f797dec63c3081bb6ed5c7b0bb3f2089/tokenizer.json?download=true",
+    "sha256": "a898ea75433890f6610f4e470b8ebeb0c21dce5c8dd61f892eb09eb5919d2e2c"
+  },
+  {
+    "name": "vss.144.gz",
+    "url": "https://extensions.duckdb.org/v1.4.4/windows_amd64/vss.duckdb_extension.gz",
+    "sha256": "df8d01b739ddb94fd684d0b71e643f7419490e81719630b23aab6cc04af907a0"
+  },
+  {
+    "name": "cl100k_base.tiktoken",
+    "url": "https://openaipublic.blob.core.windows.net/encodings/cl100k_base.tiktoken",
+    "sha256": "223921b76ee99bde995b7ff738513eef100fb51d18c93597a113bcffe865b2a7"
+  }
+]

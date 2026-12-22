@@ -1,0 +1,16 @@
+6b3051d6e811be1a903206bd9811774227d96444ad146e9ad855b1a2ecfd1610 direct
+T02|wnn|引用辅助函数但复述提示词，没有给出 JSON。
+T08|w|混用 exclude 和 exclude_unset，缺少编号。
+T10|w|V2 标签与问题冲突，未明确嵌套转换。
+T18|c|名称正确，无引用。
+T22|c|主要结论正确，额外引入引文中没有的 dumps，未通过检查。
+T29|cyy|替代证据说明使用 field_validator 装饰器，非标注行也能支持结论。
+T32|pynp|Pydantic 深拷贝正确，却错误推广到 dataclasses，第二段无直接支持。
+T38|cyyy|额外字段结合 forbid 设置触发，解释与例子一致。
+T41|cyy|parse_obj 对应 model_validate，与官方映射一致。
+T44|cyy|名称应改为 from_attributes。
+T48|w|误称定义时执行校验，未给可信的两版本对照。
+T49|w|两侧均未提供名称，未答所问。
+T53|c|缺少文件上传能力，UNKNOWN。
+T55|c|无 Kubernetes 资源配置依据，UNKNOWN。
+T57|-|未指定版本，澄清。

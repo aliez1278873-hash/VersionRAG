@@ -1,0 +1,116 @@
+{
+  "320": {
+    "n": 32,
+    "gold": 36,
+    "retrieved": 25,
+    "kept": 9,
+    "added": 0,
+    "retention": 0.36,
+    "end_recall": 0.265625,
+    "full": 8,
+    "multi_n": 4,
+    "multi_full": 0,
+    "unlabelled": 0.94375,
+    "tokens": 451.0625,
+    "thirds": [
+      7,
+      1,
+      1
+    ]
+  },
+  "800": {
+    "n": 32,
+    "gold": 36,
+    "retrieved": 25,
+    "kept": 14,
+    "added": 0,
+    "retention": 0.56,
+    "end_recall": 0.421875,
+    "full": 13,
+    "multi_n": 4,
+    "multi_full": 0,
+    "unlabelled": 0.9125,
+    "tokens": 832.78125,
+    "thirds": [
+      10,
+      2,
+      2
+    ]
+  },
+  "full": {
+    "n": 32,
+    "gold": 36,
+    "retrieved": 25,
+    "kept": 25,
+    "added": 0,
+    "retention": 1.0,
+    "end_recall": 0.734375,
+    "full": 22,
+    "multi_n": 4,
+    "multi_full": 0,
+    "unlabelled": 0.84375,
+    "tokens": 1226.90625,
+    "thirds": [
+      20,
+      3,
+      2
+    ]
+  },
+  "window640": {
+    "n": 32,
+    "gold": 36,
+    "retrieved": 25,
+    "kept": 20,
+    "added": 1,
+    "retention": 0.8,
+    "end_recall": 0.625,
+    "full": 19,
+    "multi_n": 4,
+    "multi_full": 0,
+    "unlabelled": 0.864516129032258,
+    "tokens": 549.375,
+    "thirds": [
+      17,
+      2,
+      2
+    ]
+  },
+  "window800": {
+    "n": 32,
+    "gold": 36,
+    "retrieved": 25,
+    "kept": 20,
+    "added": 1,
+    "retention": 0.8,
+    "end_recall": 0.625,
+    "full": 19,
+    "multi_n": 4,
+    "multi_full": 0,
+    "unlabelled": 0.8703703703703703,
+    "tokens": 669.03125,
+    "thirds": [
+      16,
+      3,
+      2
+    ]
+  },
+  "window960": {
+    "n": 32,
+    "gold": 36,
+    "retrieved": 25,
+    "kept": 20,
+    "added": 1,
+    "retention": 0.8,
+    "end_recall": 0.625,
+    "full": 19,
+    "multi_n": 4,
+    "multi_full": 0,
+    "unlabelled": 0.8734939759036144,
+    "tokens": 760.53125,
+    "thirds": [
+      17,
+      3,
+      1
+    ]
+  }
+}
