@@ -4,7 +4,23 @@
 
 What replaces `model_dump()` when you port a Pydantic V2 service **back to V1**? A search finds both names in the migration guide. The guide lists them in the opposite direction.
 
-VersionRAG searches two Pydantic snapshots locally in English and Chinese. For explicit API migrations it determines the source and target, reads the mapping in that direction and links to the original line. For open questions it gives a local model a set of excerpts.
+VersionRAG searches two Pydantic snapshots locally in English and Chinese. For explicit API migrations it determines the source and target, reads the mapping in that direction and links to the original line. For supported behavior questions it checks individual claims against pinned passages and flags missing evidence.
+
+## Phase 4.1 · Experimental, independent review still open
+
+[Version selection](phase3/versions.py), [request parsing](phase3/intents.py), [claim checks](phase3/answers.py) and [source verification](phase3/proofs.py) operate on the two pinned snapshots. A genuine quote can still answer the wrong question. The service sets `complete` against the requirements it detected.
+
+- Known failures include treating a request to keep a field as an exclusion and missing a second setting or a named field while reporting completion. Check every requirement before applying advice to real data.
+- After [setup](#try-a-downgrade), set `$py` as shown below and try the examples. The second query deliberately conflicts with the selected version and should ask for clarification.
+
+~~~powershell
+& $py -X utf8 -m phase3 "How can model_dump() use aliases and omit unset fields?" --target-version 2 --sources
+& $py -X utf8 -m phase3 "Pydantic V2 serialization" --target-version 1
+~~~
+
+The first query should return `by_alias=True` and `exclude_unset=True`. The service can suggest passages for unsupported questions. Its generated prose stays out of verified answers.
+
+[Service regressions](test_scope41.py) include 18 known questions and additional boundary checks. They exercise established behavior and do not estimate performance on new traffic. The next section records earlier work.
 
 ## Phase 3.1 · Routing and tool use
 
@@ -19,11 +35,11 @@ Use PowerShell 7 and [uv](https://docs.astral.sh/uv/) on Windows x64 with AVX2. 
 ~~~powershell
 .\setup.ps1
 $py = '.\.venv\Scripts\python.exe'
-& $py -X utf8 -m phase3 "Pydantic V2 to V1 migration: model_dump" --sources
+& $py -X utf8 -m phase3 "Migrating from Pydantic V2 to V1, what replaces model_dump()?" --sources
 & $py -X utf8 -m phase3 "Which two operations trigger frozen_field in V2?" --sources
 ~~~
 
-The first example looks up **V2 model_dump → V1 dict** in [the migration table](https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L142). Check signatures and behavior separately. Try `--no-tools` to bypass the lookup. The `--sources` option also prints candidates that the model did not cite.
+The first example looks up **V2 model_dump → V1 dict** in [the migration table](https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L142). Check signatures and behavior separately. The short phrase `Pydantic V2 to V1 migration: model_dump` can return reading suggestions because it does not explicitly ask for a new name. Try `--no-tools` to bypass the lookup. The `--sources` option also prints candidates that the model did not cite.
 
 ## Where to start reading
 
@@ -48,7 +64,7 @@ In a [generation sample](runs/016-review/metrics.json), the preliminary AI revie
 ## Verify the records
 
 ~~~powershell
-& $py -X utf8 -m pytest -q --disable-plugin-autoload --noconftest test_phase2.py test_phase3.py test_phase31.py
+& $py -X utf8 -m pytest -q --disable-plugin-autoload --noconftest test_phase2.py test_phase3.py test_phase31.py test_versions41.py test_answers41.py test_repair41.py test_scope41.py
 & $py -X utf8 -m phase3.verify 101-check
 & $py -X utf8 -m phase3.route_audit 102-routes
 ~~~

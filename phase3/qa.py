@@ -378,53 +378,42 @@ class Service:
     def __init__(self):
         self.engine = Search(CONFIG["index"])
 
-    def answer(self, q, model=None, mode=None, tools=True):
-        trace = self.engine.search(q, CONFIG["plan"])
-        r = trace["route"]
-        result = mapping(q, r, self.engine.catalog, include_mixed=True) if tools else None
-        if result:
-            result["lookup_ids"] = [x["chunk"] for x in result["found"].values()]
-            text = [r["notice"], result["message"]]
-            for name, x in result["found"].items():
-                text.append(
-                    f"V{r['source']} {name} → V{r['target']} {x['destination']}\n{x['quote']}\n{x['url']}"
-                )
-            if result["missing"]:
-                text.append(
-                    ("仅部分命中。" if result["found"] else "")
-                    + "未找到映射："
-                    + ", ".join(result["missing"])
-                )
-            if not result.get("mixed"):
-                return dict(result, trace=trace, visible="\n".join(text), called=False)
-            # A verified rename cannot vouch for behavior. Use the original
-            # query and the same retrieval trace, without adding table rows to
-            # the generator's evidence or its allowed citations.
-            candidate = generate(
-                self.engine, trace, model or CONFIG["model"], "window", mode or CONFIG["strategy"]
-            )
-            gap = behavior_gap(q, result, candidate)
-            if not gap:
-                text.extend(
-                    [
-                        "行为部分尚未核实。以下候选需对照引文确认。",
-                        candidate["visible"].removeprefix(r["notice"] + "\n"),
-                    ]
-                )
-            else:
-                text.append("行为部分无法确认。" + gap)
+    def answer(self, q, model=None, mode=None, tools=True, *, target_version=None):
+        from phase3.answers import answer
+        from phase3.routing import NOTICE
+        from phase3.proofs import InvalidSource
+        import duckdb
+
+        if not isinstance(q, str) or not 1 <= len(q.strip()) <= 600:
             return dict(
-                candidate,
-                action=("partial" if result["found"] or not gap else "abstain"),
-                lookup=result,
-                generation_action=candidate["action"],
-                behavior_gap=gap,
-                trace=trace,
-                visible="\n".join(text),
+                action="clarify",
+                visible=NOTICE + "请输入 1 至 600 字符的问题。",
+                parts=[],
+                items=[],
+                called=False,
+                trace=None,
+                complete=False,
+                requests=[],
             )
-        return dict(
-            generate(
-                self.engine, trace, model or CONFIG["model"], "window", mode or CONFIG["strategy"]
-            ),
-            trace=trace,
-        )
+        try:
+            return answer(
+                self.engine,
+                q,
+                model or CONFIG["model"],
+                mode or CONFIG["strategy"],
+                tools,
+                target_version,
+                CONFIG,
+            )
+        except (InvalidSource, OSError, RuntimeError, ValueError, duckdb.Error) as e:
+            return dict(
+                action="error",
+                visible=NOTICE + "暂时无法核实来源或执行检索，请检查本地资源后重试。",
+                parts=[],
+                items=[],
+                called=False,
+                trace=None,
+                complete=False,
+                requests=[],
+                error=type(e).__name__,
+            )

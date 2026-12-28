@@ -144,7 +144,13 @@ def releases(text):
     return [num for _, num in ordered], text
 
 
-def route(q):
+def route(q, target_version=None):
+    from phase3.versions import resolve
+
+    return resolve(q, target_version, _route)
+
+
+def _route(q):
     q = q.strip()
     if not q or len(q) > 600:
         raise ValueError("问题长度应为 1 至 600 字符")
@@ -301,6 +307,13 @@ def mapping(q, r, catalog, *, include_mixed=False):
     if mixed and not include_mixed:
         return None
     if not names:
+        return None
+    return lookup_names(names, r, catalog, mixed)
+
+
+def lookup_names(names, r, catalog, mixed=False):
+    """Use the same authenticated name table for per-clause and legacy lookup."""
+    if r["kind"] not in ("forward", "reverse") or not names:
         return None
     pairs = {}
     for c in catalog.values():

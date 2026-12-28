@@ -4,7 +4,23 @@
 
 把 Pydantic V2 代码改回 V1，`model_dump()` 应该换成什么？搜一下迁移指南就能找到 `dict()` 和 `model_dump()`，难点在于这张表是从 V1 写到 V2 的。用户在问反方向。
 
-VersionRAG 在本机查两份文档快照，支持中英文问题。遇到明确的 API 迁移请求，程序先判断起点和终点，再按正确方向读表，附上原文行链接。其他问题交给本地模型，回答旁边可以展开候选原文。
+VersionRAG 在本机查两份文档快照，支持中英文问题。遇到明确的 API 迁移请求，程序先判断起点和终点，再按正确方向读表，附上原文行链接。部分行为问题会逐项核对原文，证据不足的部分标记为未核实。可展开候选原文复查。
+
+## 阶段 4.1 · 实验版，独立验收仍有阻塞
+
+在两个文档快照上，新增[目标版本选择](phase3/versions.py)、[问题拆分](phase3/intents.py)与[逐项证据核验](phase3/answers.py)。[引用检查](phase3/proofs.py)按固定文档与原文位置校验。规则覆盖有限，引用真实也可能答非所问。`complete` 只表示程序认为已覆盖所识别的要求。
+
+- 已知问题包括把“保留”理解为“排除”，以及漏掉并列配置或指定字段仍报告完成。修改真实项目之前请逐项核对原文并运行自己的测试。
+- 完成[下方安装](#试一次反向迁移)并设置 `$py` 后，运行以下示例。`--target-version` 允许显式指定文档版本。若它与问题中的明确版本冲突，系统会要求澄清。
+
+~~~powershell
+& $py -X utf8 -m phase3 "model_dump() 如何按别名输出并排除未设置的字段？" --target-version 2 --sources
+& $py -X utf8 -m phase3 "V2 的序列化方式？" --target-version 1
+~~~
+
+这些示例不会更改索引。第二问应要求澄清，第一问应提到 `by_alias=True` 和 `exclude_unset=True`。
+
+[服务回归样例](test_scope41.py)包含 18 个已知问题和部分拆分边界，适合检查行为变化。它们不代表全新用户问题的效果。下节保留上一阶段的背景。
 
 ## 阶段 3.1 · 版本识别与工具调用
 
@@ -23,7 +39,7 @@ $py = '.\.venv\Scripts\python.exe'
 & $py -X utf8 -m phase3 "Which two operations trigger frozen_field in V2?" --sources
 ~~~
 
-第一问应该得到 **V2 model_dump → V1 dict**，并指向[迁移表原文](https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L142)。这里核对的是方法名，参数和行为要另查。也可以加 `--no-tools` 看模型自己怎么回答。`--sources` 会展示全部候选，其中可能有未被引用的段落。
+第一问应该得到 **V2 model_dump → V1 dict**，并指向[迁移表原文](https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md#L142)。这里核对的是方法名，参数和行为要另查。加 `--no-tools` 可以禁用名称映射。模型只能推荐阅读片段，自由生成的解释不会作为核实结论展示。`--sources` 会展示全部候选，其中可能有未被引用的段落。
 
 ## 一条查询怎么走
 
@@ -48,7 +64,7 @@ $py = '.\.venv\Scripts\python.exe'
 ## 复核
 
 ~~~powershell
-& $py -X utf8 -m pytest -q --disable-plugin-autoload --noconftest test_phase2.py test_phase3.py test_phase31.py
+& $py -X utf8 -m pytest -q --disable-plugin-autoload --noconftest test_phase2.py test_phase3.py test_phase31.py test_versions41.py test_answers41.py test_repair41.py test_scope41.py
 & $py -X utf8 -m phase3.verify 101-check
 & $py -X utf8 -m phase3.route_audit 102-routes
 ~~~

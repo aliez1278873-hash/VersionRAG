@@ -75,9 +75,9 @@ class Search:
             branches[v] = dict(bm=bm, vec=hits, attempts=attempts)
         return dict(model=model, text=text, branches=branches)
 
-    def search(self, q, plan):
+    def search(self, q, plan, *, target_version=None):
         start = perf_counter()
-        r = route(q)
+        r = route(q, target_version)
         versions = r["versions"]
         translated = rewrite(q)
         requested = {
