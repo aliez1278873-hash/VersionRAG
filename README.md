@@ -6,6 +6,12 @@
 
 VersionRAG 在本机查两份文档快照，支持中英文问题。遇到明确的 API 迁移请求，程序先判断起点和终点，再按正确方向读表，附上原文行链接。其他问题交给本地模型，回答旁边可以展开候选原文。
 
+## 阶段 3.1 · 版本识别与工具调用
+
+- `V2 中 Field(gt=0.5) 如何使用？` 里的 0.5 是字段约束。路由会区分库版本、依赖版本和参数值，对没有快照的版本保留提示。
+- 单问方法改名可以查迁移表。再问默认行为时，表格只能证明名称对应关系。此时单独检查生成结果，空模板、照抄问题和只有改名表的行为解释不能直接当作完整答案。
+- [公开回归样例](test_phase31.py)覆盖上述边界。下文的检索与问答数据来自阶段三的历史实验，不能推断新问题的成功率。仅收录可复现的公开测试，不附个人运行记录和模型。
+
 ## 试一次反向迁移
 
 在 Windows x64 上使用 PowerShell 7、[uv](https://docs.astral.sh/uv/) 和支持 AVX2 的 CPU。首次安装会下载 Python 3.12、RAGLite、模型权重和 DuckDB 扩展，请预留数 GB 空间。脚本会校验文件并在本地构建索引。之后可以离线问答，无需云端密钥。
@@ -42,7 +48,7 @@ $py = '.\.venv\Scripts\python.exe'
 ## 复核
 
 ~~~powershell
-& $py -X utf8 -m pytest -q --disable-plugin-autoload --noconftest test_phase2.py test_phase3.py
+& $py -X utf8 -m pytest -q --disable-plugin-autoload --noconftest test_phase2.py test_phase3.py test_phase31.py
 & $py -X utf8 -m phase3.verify 101-check
 & $py -X utf8 -m phase3.route_audit 102-routes
 ~~~

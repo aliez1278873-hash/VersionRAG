@@ -1,9 +1,9 @@
 """One production retrieval, version decision and citation path, also used by experiments."""
 
-import re, time
+import re, time, unicodedata
 from pathlib import Path
 from phase3.resources import llm, read, digest, tokens
-from phase3.routing import mapping, api_names
+from phase3.routing import mapping, api_names, RENAME
 from phase3.search import Search, rewrite
 from phase3.windows import atomic, piece, render, terms, windows
 
@@ -108,6 +108,49 @@ def substantial(text):
     return len(re.sub(r"\W", "", body)) >= 9
 
 
+# Only discard labels when comparing content. Never rewrite the user's answer
+# or loosen the independent citation and source checks.
+LABELS = re.compile(
+    r"\b(?:cite both for a comparison|use only the supplied facts|supporting sources?|"
+    r"(?:here is )?(?:the )?(?:final )?"
+    r"(?:answer|question|explanation|comparison|response|summary)(?: is)?|unknown)\b(?!\s*\()"
+    r"|(?<!\w)(?:q|a|问|答)(?=\s*:)"
+    r"|(?:问题|提问|答案|回答|说明|解释|解析|对比|比较|参考来源|引用|原文|结论)(?:如下|是|为)?(?=[\s:，。！？,.!?;]|$)",
+    re.I,
+)
+
+
+def content_status(query, raw):
+    """Fail closed on empty scaffolding and verbatim echoes, not on short answers."""
+
+    def normalize(text):
+        text = unicodedata.normalize("NFKC", text).casefold()
+        return re.sub(r"\[(?:\d+|v[12])\]", " ", text)
+
+    def key(text):
+        # Preserve identifiers (including underscores inside names). Formatting,
+        # punctuation and the model's own labels don't count as new information.
+        return re.sub(r"[^\w]+", "", LABELS.sub(" ", text)).strip("_")
+
+    body = normalize(raw)
+    answer = key(body)
+    if not answer:
+        return "empty"
+    question = key(normalize(query))
+    if question and answer == question * (len(answer) // len(question)):
+        return "echo"
+    # An explicit question synopsis followed by an empty answer slot can
+    # paraphrase the prompt, so verbatim comparison alone is insufficient.
+    synopsis = re.match(
+        r"^\s*(?:the question (?:is about|asks)|the user (?:is asking|asks)|"
+        r"问题是关于|用户问的是)[^\n!?。]*?[.!?。]\s*(?=(?:the )?answer\b|答案|回答)",
+        body,
+    )
+    if synopsis and not key(body[synopsis.end() :]):
+        return "echo"
+    return "content"
+
+
 def check(q, raw, items, catalog, trace, allowed, mode):
     """Only structural constraints are machine verified. Semantic status is separate."""
     numbers = list(dict.fromkeys(map(int, re.findall(r"\[(\d+)\]", raw))))
@@ -168,9 +211,11 @@ def check(q, raw, items, catalog, trace, allowed, mode):
     title = any(
         claim.strip("# ").lower() == x["heading"].split(" / ")[-1].strip().lower() for x in used
     )
+    content = "selection" if mode == "B" else content_status(q, raw)
     meaningful = mode == "B" or (
         bool(re.search("[A-Za-z0-9一-龥]", claim))
         and not title
+        and content == "content"
         and claim.lower().strip(" .:") not in {"answer", "unknown", "回答"}
     )
     passed = bool(
@@ -195,6 +240,7 @@ def check(q, raw, items, catalog, trace, allowed, mode):
         overlap=overlap,
         unresolved=absent,
         invented=invented,
+        content=content,
         semantic="pending" if used else "no citation",
         passed=passed,
     )
@@ -209,6 +255,13 @@ def generate(e, trace, model, context, mode):
     allowed = {x["id"] for x in items}
     prompt_items = facts(q, items, e.catalog) if mode in ("B", "C") else items
     out = infer(model, q, prompt_items, mode)
+    return finalize(e, trace, model, context, mode, prompt_items, allowed, out)
+
+
+def finalize(e, trace, model, context, mode, prompt_items, allowed, out):
+    """Use exactly the production checks and renderer on local backend responses."""
+    r = trace["route"]
+    q = trace["query"]
     check_result = check(q, out["raw"], prompt_items, e.catalog, trace, allowed, mode)
     cited = [prompt_items[n - 1] for n in check_result["numbers"]] if check_result["range"] else []
     out.update(
@@ -268,6 +321,59 @@ def generate(e, trace, model, context, mode):
     )
 
 
+def behavior_gap(q, lookup, candidate):
+    """A rename row alone does not support a claim about use or behavior."""
+    if candidate["action"] != "answer":
+        return "生成内容未通过回答校验。"
+    raw = candidate["raw"]
+    names = set()
+    for source, item in lookup["found"].items():
+        target = item["destination"]
+        names.update(terms(source + " " + target))
+        # When the candidate also proposes a rename, require agreement with
+        # the exact table entry. A behavior-only answer need not repeat it.
+        if RENAME.search(raw) and re.search(rf"(?<![a-z_]){re.escape(source)}(?![a-z_])", raw):
+            if not re.search(rf"(?<![a-z_]){re.escape(target)}(?![a-z_])", raw):
+                return "候选中的名称转换未能与官方映射核对。"
+    cues = (
+        terms(rewrite(q))
+        - names
+        - {
+            "migration",
+            "migrating",
+            "upgrading",
+            "downgrading",
+            "upgrade",
+            "downgrade",
+            "rename",
+            "renamed",
+            "replace",
+            "replacement",
+            "old",
+            "new",
+            "name",
+            "correspond",
+            "model",
+            "value",
+            "field",
+            "method",
+            "version",
+            "api",
+        }
+    )
+    # Ignore table rows, headings and standalone arrow mappings. This is
+    # a relevance proxy only. Semantic support still needs review.
+    prose = "\n".join(
+        line
+        for i in candidate["check"]["numbers"]
+        for line in candidate["items"][i - 1]["text"].splitlines()
+        if not line.lstrip().startswith(("|", "#")) and "→" not in line
+    )
+    if not cues.intersection(terms(prose)):
+        return "所引正文缺少可核对的行为依据。"
+    return None
+
+
 class Service:
     def __init__(self):
         self.engine = Search(CONFIG["index"])
@@ -275,7 +381,7 @@ class Service:
     def answer(self, q, model=None, mode=None, tools=True):
         trace = self.engine.search(q, CONFIG["plan"])
         r = trace["route"]
-        result = mapping(q, r, self.engine.catalog) if tools else None
+        result = mapping(q, r, self.engine.catalog, include_mixed=True) if tools else None
         if result:
             result["lookup_ids"] = [x["chunk"] for x in result["found"].values()]
             text = [r["notice"], result["message"]]
@@ -289,7 +395,33 @@ class Service:
                     + "未找到映射："
                     + ", ".join(result["missing"])
                 )
-            return dict(result, trace=trace, visible="\n".join(text), called=False)
+            if not result.get("mixed"):
+                return dict(result, trace=trace, visible="\n".join(text), called=False)
+            # A verified rename cannot vouch for behavior. Use the original
+            # query and the same retrieval trace, without adding table rows to
+            # the generator's evidence or its allowed citations.
+            candidate = generate(
+                self.engine, trace, model or CONFIG["model"], "window", mode or CONFIG["strategy"]
+            )
+            gap = behavior_gap(q, result, candidate)
+            if not gap:
+                text.extend(
+                    [
+                        "行为部分尚未核实。以下候选需对照引文确认。",
+                        candidate["visible"].removeprefix(r["notice"] + "\n"),
+                    ]
+                )
+            else:
+                text.append("行为部分无法确认。" + gap)
+            return dict(
+                candidate,
+                action=("partial" if result["found"] or not gap else "abstain"),
+                lookup=result,
+                generation_action=candidate["action"],
+                behavior_gap=gap,
+                trace=trace,
+                visible="\n".join(text),
+            )
         return dict(
             generate(
                 self.engine, trace, model or CONFIG["model"], "window", mode or CONFIG["strategy"]

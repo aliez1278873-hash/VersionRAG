@@ -6,6 +6,12 @@ What replaces `model_dump()` when you port a Pydantic V2 service **back to V1**?
 
 VersionRAG searches two Pydantic snapshots locally in English and Chinese. For explicit API migrations it determines the source and target, reads the mapping in that direction and links to the original line. For open questions it gives a local model a set of excerpts.
 
+## Phase 3.1 · Routing and tool use
+
+- The router distinguishes Pydantic releases from dependencies and values such as `0.5` in `Field(gt=0.5)`.
+- A mapping row supports a name change. If the question also asks about behavior, the service checks that part separately. It filters empty answer templates and question echoes.
+- [Public regressions](test_phase31.py) exercise these boundaries. The figures below describe historical phase-three runs. They do not predict accuracy on new questions. Model files and private traces are excluded.
+
 ## Try a downgrade
 
 Use PowerShell 7 and [uv](https://docs.astral.sh/uv/) on Windows x64 with AVX2. Allow several GB for Python 3.12, RAGLite, model weights and DuckDB extensions. Setup downloads and checks the assets, then builds the database locally. Queries work offline after setup.
@@ -42,7 +48,7 @@ In a [generation sample](runs/016-review/metrics.json), the preliminary AI revie
 ## Verify the records
 
 ~~~powershell
-& $py -X utf8 -m pytest -q --disable-plugin-autoload --noconftest test_phase2.py test_phase3.py
+& $py -X utf8 -m pytest -q --disable-plugin-autoload --noconftest test_phase2.py test_phase3.py test_phase31.py
 & $py -X utf8 -m phase3.verify 101-check
 & $py -X utf8 -m phase3.route_audit 102-routes
 ~~~
