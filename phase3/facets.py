@@ -6,6 +6,7 @@ Record what must be answered even when the snapshot has no such capability.
 
 from dataclasses import dataclass
 import re
+from phase3.export_ops import FILTER, FILTERS, KEEP, operations, describe, value_targets
 
 
 @dataclass(frozen=True)
@@ -19,24 +20,11 @@ class Facet:
 
 SCHEMA = r"(?<![a-z_])(?:model_json_schema|(?:json[ _-]?)?schema)(?![a-z_])|草案|draft"
 DUMP = r"(?<![a-z_])(?:model_dump(?:_json)?|dict\s*\(|json\s*\()(?![a-z_])"
-ALIAS = r"别名|alias(?:es)?"
+ALIAS = r"别名|alias(?:es)?(?![a-z_])"
 EXTRA = r"多余字段|额外字段|未声明字段|未知字段|多余输入|额外输入|(?:unknown|unexpected|extra|unrecognized) (?:fields|keys|inputs|attributes)|(?<![a-z_])extra(?![a-z_])|__pydantic_extra__"
 STRICT = r"严格(?:模式|校验|验证|检查|下)|(?<![a-z_])strict(?: mode|\s*=\s*true|\b)"
 ERROR = r"错误(?:码|编码|代码|类型|标识)|异常(?:码|类型)|报错(?:码|类型)|error[ _-]?(?:code|type|id|identifier)|(?:type|code|kind) of (?:validation )?error|errors\(\).*type|exception type|what error|什么(?:验证|校验)?错误"
-FILTER = r"排除|过滤|去掉|剔除|不要|跳过|不(?:导出|包含|输出|保留)|忽略|去除|省略|(?:exclud|omit|skip|drop|filter|remov|leav\w* out|without)\w*"
-PRESERVE = r"(?<!不)(?:但|并|又|同时|且|还)?保留(?!.*别名)|不(?:想)?排除|\b(?:keep|retain|preserve|not exclude|without (?:dropping|excluding))\b"
-SELECT = r"(?<![a-z_])include\b|只(?:想|需要)?(?:导出|输出|保留|包含|返回|选|要)|指定字段|(?:only|just|specific|select|subset of)(?!\s+(?:exclude|omit|drop|skip)).{0,32}\bfields?\b|(?:only|just) (?:export|dump|keep|include)|(?:return|dump|export|keep|select|output|serialize) (?:only|just)\b"
-FILTERS = {
-    "exclude_unset": (
-        r"unset|未(?:显式|明确|手动)?(?:设置|赋值|提供|传入|传递|指定)|没(?:有)?.{0,5}(?:设置|传入)|(?:never|not|n't) (?:been )?(?:explicitly )?(?:set|provided|supplied|passed|given)",
-        "排除未设置字段",
-    ),
-    "exclude_defaults": (
-        r"exclude_defaults|默认值|\bdefaults\b|default values?|(?:equal|match|at|their|the).{0,12}\bdefaults?\b",
-        "排除等于默认值的字段",
-    ),
-    "none": (r"none|空值|null", "排除 None"),
-}
+SELECT = r"(?<![a-z_])include\b|(?:只|仅)(?:想|需要)?(?:导出|输出|保留|包含|返回|选|要)|指定字段|(?:only|just|specific|select|subset of)(?!\s+(?:exclude|omit|drop|skip)).{0,32}\bfields?\b|(?:only|just) (?:export|dump|keep|include)|(?:return|dump|export|keep|select|output|serialize) (?:only|just)\b"
 OPTIONS = frozenset(
     {
         "export_alias",
@@ -46,6 +34,7 @@ OPTIONS = frozenset(
         "exclude_defaults",
         "include",
         "exclude_pair",
+        "exclude_fields",
         "export",
     }
 )
@@ -67,9 +56,9 @@ def collect(clause, context, prior):
     context = context.lower()
     result = {}
 
-    def need(owner, key, label, mode, pattern):
+    def need(owner, key, label, mode, pattern, *, cue=None):
         m = has(pattern, s)
-        result.setdefault(key, Facet(owner, key, label, mode, m[0] if m else clause))
+        result.setdefault(key, Facet(owner, key, label, mode, cue or (m[0] if m else clause)))
 
     explicit_schema = has(SCHEMA, s)
     explicit_dump = has(DUMP, s)
@@ -160,7 +149,7 @@ def collect(clause, context, prior):
     # Priority, literal validity and explicit exception handling use their own
     # scoped contracts. They must not be answered from ordinary option usage.
     specialized = has(
-        r"validation_alias|serialization_alias|alias_priority|alias_generator|优先|冲突|priority|wins|preced|override|field\s*\([^)]*exclude|(?:别名|alias).{0,10}['“\x22]",
+        r"validation_alias|serialization_alias|alias_priority|alias_generator|优先|冲突|priority|wins|preced|override|field\s*\([^)]*exclude|(?:别名|alias)(?:(?!排除|过滤|去掉|omit|drop|exclude).){0,10}['“\x22]",
         s,
     )
     if (
@@ -168,7 +157,7 @@ def collect(clause, context, prior):
         and (not (extra or strict) or explicit_dump)
         and not has(r"optional|\bany\b|default_factory|copy_on_model_validation|model_construct", s)
     ):
-        export_needs(s, prior, explicit_dump, alias, need)
+        export_needs(clause, prior, explicit_dump, alias, need)
     if result and has(r"默认也|默认都|默认.*这样|also .*by default", s) and not has("默认值", s):
         for key, f in list(result.items()):
             if key in FILTERS:
@@ -212,6 +201,33 @@ def extra_needs(s, context, prior, extra, code, need):
         "alias|别名|exclude|排除|过滤|去掉", s
     ):
         need("extra", "extra_output", "额外输入在导出时的具体行为", "gap", EXTRA)
+        return
+    # A comparison asks for each policy, even when both occur in one clause.
+    policies = list(dict.fromkeys(re.findall(r"(?<![a-z_])(?:forbid|allow|ignore)(?![a-z_])", s)))
+    # In "does forbid allow unknown fields?" allow is a verb. Require
+    # coordination or two explicit assignments before reading a comparison.
+    paired = has(
+        r"和|与|及|、|对比|比较|区别|分别|相比|[，,/]|\b(?:and|or|vs|versus|compare|between|differ\w*)\b",
+        s,
+    )
+    assigned = re.findall(r"extra\s*=\s*['\x22]?(?:allow|forbid|ignore)", s)
+    if len(policies) > 1 and (paired or len(assigned) > 1):
+        for option in policies:
+            if option == "allow":
+                need("extra", "extra_storage", "allow 如何保留并存放额外字段", "location", "allow")
+            elif option == "forbid":
+                if code:
+                    need("extra", "extra_code", "常规模型 forbid 的错误码", "code", ERROR)
+                else:
+                    need("extra", "extra_forbid", "forbid 如何处理额外字段", "effect", "forbid")
+            else:
+                need(
+                    "extra",
+                    "extra_ignore",
+                    "常规校验显式设置 extra='ignore' 的行为",
+                    "gap",
+                    "ignore",
+                )
         return
     if code:
         if has("forbid", s) or (
@@ -260,8 +276,20 @@ def extra_needs(s, context, prior, extra, code, need):
         need("extra", "extra", "额外字段的默认行为和策略", "effect", EXTRA)
 
 
-def export_needs(s, prior, explicit_dump, alias, need):
+def interaction_only(op):
+    """A negated relation between options has no field operation to resolve."""
+    if op.target != "scope" or op.action or not op.negation or value_targets(op.fragment):
+        return False
+    if has(r"字段|属性|`|['\x22_]|\b(?:fields?|keys?)\b", op.fragment):
+        return False
+    subject = r"\b(?:options|settings|flags|parameters)"
+    return bool(has(rf"{subject}\s+{re.escape(op.negation)}\s+interact\s*$", op.fragment))
+
+
+def export_needs(clause, prior, explicit_dump, alias, need):
+    s = clause.lower()
     filtering = has(FILTER, s)
+    preserving = has(KEEP, s)
     selection = has(SELECT, s)
     export_context = (
         explicit_dump
@@ -273,7 +301,9 @@ def export_needs(s, prior, explicit_dump, alias, need):
         or prior in OPTIONS
         or prior == "dict"
     )
-    if not (filtering or selection or (alias and export_context)):
+    if preserving and any(has(p, s) for p, _ in FILTERS.values()):
+        export_context = True
+    if not (filtering or selection or ((preserving or alias) and export_context)):
         return
     if selection and not export_context and not has("include|导出|指定字段|字段集合", s):
         selection = False
@@ -303,13 +333,16 @@ def export_needs(s, prior, explicit_dump, alias, need):
         s,
     )
     if alias and export_context:
-        key = "enable_alias" if has(r"force|enable|开启|启用", s) and not default else "export_alias"
+        key = (
+            "enable_alias" if has(r"force|enable|开启|启用", s) and not default else "export_alias"
+        )
         need("export", key, "按别名导出的默认值和开关", "default" if default else "setting", ALIAS)
-    if selection and not has(r"不排除|保留默认", s):
+    if selection and not (selection[0] == "指定字段" and filtering):
         need("export", "include", "选择导出字段", "setting", SELECT)
     if has(r"递归|子模型|recursive|sub.?models?", s) and export_context:
         need("export", "export", "嵌套导出", "effect", "递归|子模型|recursive|sub")
-    if has("保证|相互作用|一起.*(?:冲突|保证)|guarantee|interact|precedence|which wins", s):
+    interaction = has("保证|相互作用|一起.*(?:冲突|保证)|guarantee|interact|precedence|which wins", s)
+    if interaction:
         need("export", "interaction", "这些选项组合后的相互作用", "gap", FILTER)
     if has(r"顺序|sort order|key order|order of|排序|例外|除了|except for|unless|冲突|优先级", s):
         need(
@@ -325,25 +358,84 @@ def export_needs(s, prior, explicit_dump, alias, need):
         and has(r"还是|or (?:the )?(?:alias|field)|which names?|哪些名|该传.*名", s)
     ):
         need("export", "selection_keys", "选择器接收原字段名还是别名", "gap", SELECT)
-    if not filtering:
+    if not filtering and not preserving:
         return
     if has(r"空字符串|空列表|空字典|零值|负数|空白|空数组|empty|zero|negative|blank", s):
         need("export", "unknown_filter", "额外的值过滤条件与 None 不等价", "gap", FILTER)
-    # Never convert 'keep defaults' into 'exclude defaults'.
-    # Strip only the preserved segment. A subsequent exclusion may have
-    # another object, including in the same sentence.
-    omit = s
-    preserve = has(
-        PRESERVE, re.sub(r"keep (?:the )?(?:field )?alias(?:es)?", lambda m: " " * len(m[0]), s)
+    ops = list(operations(clause))
+    if interaction:
+        # Only the dedicated interaction gap owns this fragment. Keep independent filters.
+        ops = [op for op in ops if not interaction_only(op)]
+    keep = {o.target for o in ops if o.direction == "keep" and o.target != "field"}
+    drop = {o.target for o in ops if o.direction == "drop" and o.target != "field"}
+    retained = [o for o in ops if o.direction == "keep"]
+    if retained:
+        labels = "、".join(dict.fromkeys(describe(o) for o in retained))
+        message = f"如何在这些导出条件下保留{labels}"
+        if "none" in keep and any(
+            o.direction == "drop"
+            and o.target == "exclude_defaults"
+            and not re.search(r"默认值 -?\d", describe(o))
+            for o in ops
+        ):
+            message += (
+                "。当字段的默认值是 None 时，按默认值过滤会与保留 None 冲突，请先确认字段默认值"
+            )
+        elif "none" in drop and "exclude_unset" in keep:
+            message += "。未设置的字段若取值为 None，也会被按值过滤"
+        if keep & drop:
+            message += "。同一对象同时要求保留与排除，请确认方向"
+        need("export", "preserve", message, "gap", KEEP, cue=labels)
+
+    excluded = list(
+        dict.fromkeys(o.text for o in ops if o.target == "field" and o.direction == "drop")
     )
-    if preserve and (not selection or has(r"不排除|not exclude|保留默认|keep (?:the )?default", s)):
-        need("export", "preserve", "所要求保留的例外条件", "gap", PRESERVE)
-        tail = s[preserve.end() :]
-        next_filter = has(FILTER, tail)
-        omit = s[: preserve.start()] + (tail[next_filter.start() :] if next_filter else "")
-    matched = [k for k, (p, _) in FILTERS.items() if has(p, omit)]
-    if not matched and not preserve:
+    unknown = [o.text for o in ops if o.direction == "unknown"]
+    # An unbound phrase cannot justify even an otherwise recognized drop
+    # on the same target. Other independent targets remain answerable.
+    uncertain = [o.fragment for o in ops if o.target == "scope"]
+    for fragment in uncertain:
+        drop.difference_update(value_targets(fragment))
+        excluded = [
+            name for name in excluded
+            if not re.search(rf"(?<![a-zA-Z0-9_]){re.escape(name)}(?![a-zA-Z0-9_])", fragment)
+        ]
+    if excluded:
+        overlap = set(excluded).intersection(o.text for o in retained)
+        if (
+            overlap
+            or (selection and selection[0] != "指定字段")
+            or default
+            or has(r"嵌套|nested|子模型", s)
+        ):
+            why = "保留与排除冲突" if overlap else "指定范围或默认行为下的排除效果"
+            need(
+                "export", "field_scope", "字段 " + "、".join(excluded) + " 的" + why, "gap", FILTER
+            )
+        else:
+            need(
+                "export",
+                "exclude_fields",
+                "按字段名排除 " + "、".join(excluded),
+                "setting",
+                FILTER,
+                cue=",".join(excluded),
+            )
+    if unknown:
+        prompt = (
+            "未核实以下片段的操作方向或对象，请确认要保留还是排除："
+            if uncertain else "未确定以下字段的操作或范围："
+        )
+        need(
+            "export",
+            "unknown_filter",
+            prompt + "、".join(unknown),
+            "gap",
+            FILTER,
+        )
+    if filtering and not ops:
         need("export", "unknown_filter", "要过滤的字段或值的具体条件", "gap", FILTER)
-    for key in matched:
-        pattern, label = FILTERS[key]
-        need("export", key, label, "default" if default else "setting", pattern)
+    for key in FILTERS:
+        if key in drop - keep:
+            pattern, label = FILTERS[key]
+            need("export", key, label, "default" if default else "setting", pattern)

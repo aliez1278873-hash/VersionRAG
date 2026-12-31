@@ -2,7 +2,8 @@
 
 import re
 from dataclasses import dataclass, replace
-from phase3.facets import Facet, collect
+from phase3.facets import Facet, collect, DUMP
+from phase3.export_ops import VERB, NAME, value_targets
 from phase3.routing import api_names, migration_names, RENAME
 
 # A soft boundary needs a predicate on both sides. Do not split a list of
@@ -126,6 +127,14 @@ def split_requests(q):
                 continue
             if sep[0] in ("和", "与", "并") and re.match(r"默认值", after):
                 continue
+            # A trailing question particle does not turn a coordinated
+            # field name into an independent request without a verb.
+            if (
+                sep[0] in ("以及", "并且", "、", ",", "，")
+                and VERB.search(before)
+                and NAME.fullmatch(q[start + sep.end() : end].strip())
+            ):
+                continue
             # A coordinated option is still part of the same operation.
             if re.match(
                 r"(?:omit|exclude|include|use|skip|drop|filter|keep|retain|select)\b|分别传",
@@ -133,12 +142,11 @@ def split_requests(q):
                 re.I,
             ) and not ASK.search(after):
                 continue
-            independent = re.match(NEXT, after, re.I) or ASK.search(after)
-            if (
-                sep[0] in ("以及", "并且", "and")
-                and not re.match(NEXT, after, re.I)
-                and not ASK.search(after)
-            ):
+            # "do not exclude" is a negated instruction, not a question
+            # that would force a split inside the preceding list of fields.
+            predicate = re.sub(r"\b(?:do|does) not\b", "not", after, flags=re.I)
+            independent = re.match(NEXT, predicate, re.I) or ASK.search(predicate)
+            if sep[0] in ("以及", "并且", "and") and not independent:
                 continue
             if independent or sep[0] in ("另外", "还想知道", "此外", "顺便"):
                 yield q[start + last : start + sep.start()]
@@ -163,6 +171,7 @@ def inventory(q):
             i < len(raw) - 1
             and not explicit
             and lead
+            and not (VERB.search(s) and (re.search(DUMP, s, re.I) or value_targets(s)))
             and not re.search(
                 r"能否|能不能|能.*吗|能.*么|如何|请(?!求)|(?:^|\s)(?:will|how|why|can)\b", s, re.I
             )

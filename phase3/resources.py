@@ -2,13 +2,12 @@
 
 from pathlib import Path
 from functools import cache
-import os, time, hashlib, json, re
+import time, hashlib, json, re
+from delivery44.checks import select_models
 from vr.corpus import read, save, digest
 
 ROOT = Path(__file__).resolve().parents[1]
-EXTERNAL = Path(
-    os.environ.get("VR_RECALL_MODELS", ROOT / "models" / "extras")
-).resolve()
+EXTERNAL = select_models()
 WEIGHTS = {
     "q3": (
         EXTERNAL / "qwen.gguf",

@@ -32,3 +32,4 @@ reports/**/*.lock
 !/runs/016-review/
 !/runs/017-history-review/
 !/runs/027-regression/
+/feedback-local/

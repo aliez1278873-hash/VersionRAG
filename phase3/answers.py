@@ -21,6 +21,18 @@ def entry(task, status, statement, sources=(), **extra):
     return dict(**asdict(task), status=status, statement=statement, sources=list(sources), **extra)
 
 
+def bind_rule(rule, task, docs):
+    proof = rule.bind(docs)
+    if task.subject == "exclude_fields":
+        if not task.operands or not all(
+            re.fullmatch(r"[a-zA-Z_][a-zA-Z_0-9]*", k) for k in task.operands
+        ):
+            raise InvalidSource("field name")
+        fields = "{" + ", ".join(map(repr, task.operands)) + "}"
+        proof["statement"] = proof["statement"].replace("{fields}", fields)
+    return proof
+
+
 def resolve(task, r, docs, table):
     key = task.subject
     if task.kind == "unassigned":
@@ -100,7 +112,7 @@ def resolve(task, r, docs, table):
             fid = name
         rule = CLAIMS.get(fid) or SCOPED.get(fid) or FACTS.get(fid)
         if task.kind == "rule" and rule:
-            proof = rule.bind(docs)
+            proof = bind_rule(rule, task, docs)
             if key == "export" and r["kind"] == "forward" and not task.referent and not task.owner:
                 proof["sources"].insert(0, locate(docs[MIG], "| `dict()` |"))
                 proof["statement"] = "原 dict() 对应 model_dump()。" + proof["statement"]
@@ -194,6 +206,7 @@ STATUS = {
     "mapping": "名称",
     "fact": "文档规则",
     "definition": "原文定义",
+    "verified": "窗口原文核实",
     "reference": "待查证",
     "incomplete": "证据不完整",
     "out_of_scope": "范围外",
@@ -260,7 +273,7 @@ def display(r, parts):
 DIRECT = {"fact", "mapping", "definition"}
 
 
-def supports(task, part):
+def supports(task, part, proofs=None):
     """Only the capability selected for this facet can discharge it."""
     if not part.get("sources") or part.get("clause") != task.clause:
         return False
@@ -269,13 +282,18 @@ def supports(task, part):
         for k in ("subject", "aspect", "kind", "request_id", "mode", "owner")
     ):
         return False
+    if part["status"] == "verified":
+        proof = (proofs or {}).get(task)
+        return proof is not None and proof.part(task) == part
     via = part.get("via", "")
     if task.owner:
         # A genuine but unrelated quote is insufficient even if the tag was copied.
         rule = CLAIMS.get(via) or SCOPED.get(via) or FACTS.get(via)
         if not rule:
             return False
-        proof = rule.bind(documents())
+        if tuple(part.get("operands", ())) != task.operands:
+            return False
+        proof = bind_rule(rule, task, documents())
         if proof["statement"] != part.get("statement") or proof["sources"] != part["sources"]:
             return False
     if task.kind == "rename":
@@ -295,16 +313,29 @@ def supports(task, part):
 def covers(f, task):
     if f.owner != task.owner or f.mode != task.mode:
         return False
+    if f.subject == "exclude_fields" and task.kind == "rule":
+        return task.subject == f.subject and task.operands == tuple(f.cue.split(","))
     if task.subject == "exclude_pair":
         return f.subject in ("exclude_defaults", "none")
     return task.subject == f.subject
 
 
+def requested(req, task):
+    if task.owner not in {"extra", "export"}:
+        return True
+    if task.subject == "exclude_pair":
+        required = {f.subject for f in req.facets if covers(f, task)}
+        return required == {"exclude_defaults", "none"}
+    return any(covers(f, task) for f in req.facets)
+
+
 def reconcile(requests, tasks):
     """Make lost conditions visible even if a capability resolver filters them out."""
-    checked = list(tasks)
+    # A resolver may narrow a claim, never invent an opposite operation.
+    by_id = {r.id: r for r in requests}
+    checked = [t for t in tasks if t.kind != "rule" or requested(by_id[t.request_id], t)]
     for req in requests:
-        goals = [t for t in tasks if t.request_id == req.id and t.kind != "operand"]
+        goals = [t for t in checked if t.request_id == req.id and t.kind != "operand"]
         for f in req.facets:
             if not any(covers(f, t) for t in goals):
                 checked.append(
@@ -313,7 +344,7 @@ def reconcile(requests, tasks):
     return checked
 
 
-def summarize(requests, tasks, parts):
+def summarize(requests, tasks, parts, proofs=None):
     """Require coverage of the pre-filter inventory and every requested facet."""
     results = []
     for req in requests:
@@ -321,13 +352,22 @@ def summarize(requests, tasks, parts):
         indices = [i for i, p in enumerate(parts, 1) if p["request_id"] == req.id]
         # Reconcile against the pre-classification inventory, not just surviving tasks.
         solved = all(any(covers(f, t) for t in goals) for f in req.facets)
+        # Extra unsupported statements are unsafe even if all answers are present.
+        solved &= all(
+            any(
+                parts[i - 1]["subject"] == t.subject and parts[i - 1]["aspect"] == t.aspect
+                for t in goals
+            )
+            for i in indices
+        )
         for t in goals:
+            solved &= requested(req, t)
             matches = [
                 parts[i - 1]
                 for i in indices
                 if parts[i - 1]["subject"] == t.subject and parts[i - 1]["aspect"] == t.aspect
             ]
-            solved &= bool(matches) and all(supports(t, p) for p in matches)
+            solved &= bool(matches) and all(supports(t, p, proofs) for p in matches)
         if not goals or not indices:
             raise RuntimeError("Request not represented")
         results.append(dict(**asdict(req), parts=indices, complete=solved))
@@ -335,7 +375,7 @@ def summarize(requests, tasks, parts):
     complete = bool(results) and all(r["complete"] for r in results)
     if complete:
         action = "mapping" if states == {"mapping"} else "answer"
-    elif states & DIRECT or len(states) > 1:
+    elif states & (DIRECT | {"verified"}) or len(states) > 1:
         action = "partial"
     else:
         action = parts[0]["status"]
@@ -387,8 +427,13 @@ def answer(engine, q, model, mode, tools, target_version, config):
             base.update(proposal=proposal, called=proposal["called"])
         except (OSError, RuntimeError, ValueError) as exc:
             base.update(model_error=type(exc).__name__)
+    from phase3.evidence import verify
+
+    proofs = verify(tasks, trace, items, proposal, engine.catalog)
     parts = []
     for t, p in pairs:
+        if p is None and t in proofs:
+            p = proofs[t].part(t)
         if p and p["status"] in DIRECT and not supports(t, p):
             p = entry(t, "incomplete", f"来源或适用条件与{t.aspect}不符，未核实。")
         parts.append(p or reference(t, items, proposal))
@@ -401,7 +446,7 @@ def answer(engine, q, model, mode, tools, target_version, config):
         for p in parts:
             if p["status"] == "no_evidence" and p["kind"] != "rename":
                 p.update(status="error", statement="模型运行失败，未完成核查。")
-    requests, complete, action = summarize(requests, tasks, parts)
+    requests, complete, action = summarize(requests, tasks, parts, proofs)
     note = display(r, parts)
     if "model_error" in base:
         note += "\n模型运行异常。请稍后重试，原文核查结果仍可使用。"

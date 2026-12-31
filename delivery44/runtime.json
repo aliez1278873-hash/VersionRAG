@@ -1,0 +1,142 @@
+{
+  "assets.json": {
+    "source": "repository",
+    "bytes": 2353,
+    "sha256": "57427ea78f227e868a02f6b4b83899e291795fb6bd276a35cf298849a885d32d"
+  },
+  "phase3/config.json": {
+    "source": "repository",
+    "bytes": 520,
+    "sha256": "8fc7c3f6a5c3fc2f5bb333fcea6cf52d1f68ccf42175c73cf5f3a6a43d8d3449"
+  },
+  "phase3/glossary.json": {
+    "source": "repository",
+    "bytes": 1583,
+    "sha256": "3be282d9fbae3eb5ecf119d92527ffc02dc392f21cbfda58dea16c43f9d1f490"
+  },
+  "results/main-chunks.json": {
+    "source": "repository",
+    "bytes": 799213,
+    "sha256": "3ea787633784f8a20713934857c9efe42ad8395a594a5020ebea14fc41e908b9"
+  },
+  "corpus/manifest.json": {
+    "source": "repository",
+    "bytes": 11834,
+    "sha256": "110a8974f464ee74ee82a4976d346ac88525cded5d2a612bfae84e8cffbb9e45"
+  },
+  "runs/002-index/index.json": {
+    "source": "repository",
+    "bytes": 1296,
+    "sha256": "51e36055f6245018c3e6411b39a8cd7d11271448cd5c52d5f5f6380ff173f57d"
+  },
+  "runs/002-index/bge.npz": {
+    "source": "repository",
+    "bytes": 1711654,
+    "sha256": "1d99f0e73e39f0c02af78945e636b29c51081a4e5e72c50723cefea336c26d59"
+  },
+  "runs/002-index/mini.npz": {
+    "source": "repository",
+    "bytes": 1711658,
+    "sha256": "44681c830ab1141f3e0cc7428baa846f0ada51788407bb6d80c3fa59327a7eff"
+  },
+  "corpus/v1.10.15/docs/usage/models.md": {
+    "source": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/models.md",
+    "bytes": 23645,
+    "sha256": "93a04c0e93631d0e7be8910014a3176b07502b4852e5ba606ffa693d7c2a6c21"
+  },
+  "corpus/v1.10.15/docs/usage/exporting_models.md": {
+    "source": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/exporting_models.md",
+    "bytes": 8109,
+    "sha256": "a03261c6f99e155cbc6f302c6558478a6b21535c1f70c3d467ceffbf9ea05139"
+  },
+  "corpus/v1.10.15/docs/usage/model_config.md": {
+    "source": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/model_config.md",
+    "bytes": 8692,
+    "sha256": "61536853429f1286b9d024e3f9fa3461cd88c78a217e58968e9d23fdaf3d191d"
+  },
+  "corpus/v1.10.15/docs/usage/validators.md": {
+    "source": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/validators.md",
+    "bytes": 5119,
+    "sha256": "d310eb09d07df7eb75382fca955e2fdc38af5d7f89ce329afe818177cab4088d"
+  },
+  "corpus/v1.10.15/docs/usage/schema.md": {
+    "source": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/schema.md",
+    "bytes": 9897,
+    "sha256": "74975f09e1b284f6bb152aedfa3312bda554a6158f59bfe252480693209c72be"
+  },
+  "corpus/v1.10.15/docs/usage/validation_decorator.md": {
+    "source": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/validation_decorator.md",
+    "bytes": 7626,
+    "sha256": "c6f2042f6f9557b3a93fb9e4e1002932aa0262a71e9c4a5c47b1080e236e2bd9"
+  },
+  "corpus/v1.10.15/docs/usage/dataclasses.md": {
+    "source": "https://github.com/pydantic/pydantic/blob/5476a758c8ac59887dbfa3aa1c3481d0a0e20837/docs/usage/dataclasses.md",
+    "bytes": 5519,
+    "sha256": "44dfba7a7c4e3ea7d44bd3bf043e150e0fa3efc3c1bb65c06a3b95c8ba1e594e"
+  },
+  "corpus/v2.10.6/docs/concepts/models.md": {
+    "source": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/models.md",
+    "bytes": 58946,
+    "sha256": "df0f73168540831338ae77ce1a4caeda99d221cc7efe82aa01806beb61135945"
+  },
+  "corpus/v2.10.6/docs/concepts/config.md": {
+    "source": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/config.md",
+    "bytes": 3545,
+    "sha256": "b6cbc3508853b670dea726409fc07f132e9b5edb025e43a747f9b2c4c59c0ea1"
+  },
+  "corpus/v2.10.6/docs/concepts/serialization.md": {
+    "source": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/serialization.md",
+    "bytes": 28170,
+    "sha256": "2c787eab75dba01840b03514e428120d8f4d66ef643986f26114ad6bafa2a7ca"
+  },
+  "corpus/v2.10.6/docs/concepts/validators.md": {
+    "source": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/validators.md",
+    "bytes": 28951,
+    "sha256": "8dd0d1aa298237c81fbca4f50fc726c5a97176f5a8d2432ffb7bb2118a7e2274"
+  },
+  "corpus/v2.10.6/docs/concepts/fields.md": {
+    "source": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/fields.md",
+    "bytes": 28738,
+    "sha256": "eebd4bc75bbe4dd4554cfe6ac852cc1fb2d4d2cc34d924a5be2c6be46ecf86fe"
+  },
+  "corpus/v2.10.6/docs/concepts/strict_mode.md": {
+    "source": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/strict_mode.md",
+    "bytes": 14380,
+    "sha256": "98484f492f16a6967a0be38bedf247ee3143bbc5adc32d38318fe2e804ce176d"
+  },
+  "corpus/v2.10.6/docs/concepts/type_adapter.md": {
+    "source": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/type_adapter.md",
+    "bytes": 5160,
+    "sha256": "68f8801c33350c580e59d2eb42fb347ef0cce9fc9cb70ee065b5a1a1d7a1410f"
+  },
+  "corpus/v2.10.6/docs/concepts/validation_decorator.md": {
+    "source": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/concepts/validation_decorator.md",
+    "bytes": 11157,
+    "sha256": "99643520fdf2e0be17313806f13ac09a9fd14c8584c4b0e9edf183c6896c162c"
+  },
+  "corpus/v2.10.6/docs/migration.md": {
+    "source": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/migration.md",
+    "bytes": 49362,
+    "sha256": "9e51980256231ceb88bf3d4a87a6e7b1513e636b165744f7a566c88734e9c9a0"
+  },
+  "corpus/v2.10.6/docs/errors/validation_errors.md": {
+    "source": "https://github.com/pydantic/pydantic/blob/df05e69a8a3fb37628a0e3a33518ca0425334bc9/docs/errors/validation_errors.md",
+    "bytes": 43569,
+    "sha256": "53b536ed094b776de91a08c93843d388fc0067ca805bbbd93a2e9211e4146f14"
+  },
+  ".cache/.duckdb/extensions/v1.4.4/windows_amd64/fts.duckdb_extension": {
+    "source": "models/fts.144.gz",
+    "bytes": 47032854,
+    "sha256": "d4b8dca9d6e40f93019f049c0de8ad4bd97b0b1a0a7e00efdfed71929070634b"
+  },
+  ".cache/.duckdb/extensions/v1.4.4/windows_amd64/vss.duckdb_extension": {
+    "source": "models/vss.144.gz",
+    "bytes": 46759446,
+    "sha256": "cdc010416240bdfc242ca863fc09bfae5e13763bd19d90d3cb335568af99a614"
+  },
+  ".cache/tiktoken/9b5ad71b2ce5302211f9c61530b329a4922fc6a4": {
+    "source": "models/cl100k_base.tiktoken",
+    "bytes": 1681126,
+    "sha256": "223921b76ee99bde995b7ff738513eef100fb51d18c93597a113bcffe865b2a7"
+  }
+}

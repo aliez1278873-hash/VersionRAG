@@ -1,0 +1,35 @@
+<svg width="396" height="200" viewBox="0 0 396 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#94b7ff"/></pattern>
+ <radialGradient id="fade"><stop offset=".47" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+ <mask id="haze"><ellipse cx="210" cy="99" rx="214" ry="107" fill="url(#fade)"/></mask>
+ <linearGradient id="blue" x1="0" y1="1" x2=".94" y2=".22"><stop stop-color="#234ecf"/><stop offset="1" stop-color="#78b2ff"/></linearGradient>
+ <linearGradient id="side"><stop stop-color="#588dff"/><stop offset=".52" stop-color="#3062ef"/><stop offset="1" stop-color="#2246bd"/></linearGradient>
+ <linearGradient id="frost" x1="0" y1="1" x2=".65" y2=".1"><stop stop-color="#dce9ff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+ <path id="sheet" d="M97 49 Q89 45 97 41 L184 0 Q192 -4 200 0 L307 50 Q315 54 307 58 L220 99 Q212 103 204 99 Z"/>
+ <path id="edge" d="M93 45v7q0 2 4 4l107 50q8 4 16 0l87-41q4-2 4-4v-7l-99 46Z"/>
+ <filter id="soft" x="-50%" y="-60%" width="200%" height="220%"><feGaussianBlur stdDeviation="9"/></filter>
+ <g id="pin"><circle r="5" fill="white" stroke="#86aafa"/><circle r="2.5" fill="#3768e8"/></g>
+</defs>
+<path fill="url(#dots)" mask="url(#haze)" d="M0 0h396v200H0z"/>
+<g stroke="#90b1ef" stroke-width="1" stroke-dasharray="4 5">
+ <path d="m37 112 189-89 144 67-182 90ZM33 83l228 106M218 8l147 69M74 154 330 34"/>
+</g>
+<use href="#sheet" y="86" fill="#6e98e8" opacity=".37" filter="url(#soft)"/>
+<use href="#edge" y="73" fill="url(#side)"/><use href="#sheet" y="73" fill="url(#blue)" stroke="#4278fc"/>
+<use href="#edge" y="47" fill="#a4c2ff" stroke="#729bff"/>
+<use href="#sheet" y="47" fill="#cfe1ff" fill-opacity=".88" stroke="#6392fb"/>
+<use href="#edge" y="16" fill="#bad3ff" stroke="#588af9" stroke-width="1.3"/>
+<use href="#sheet" y="16" fill="url(#frost)" stroke="#6b97fa" stroke-width="1.4"/>
+<g transform="matrix(1 .47 -1 .47 192 28)" stroke-linecap="round">
+<rect width="40" height="35" rx="6" fill="url(#blue)"/>
+<path d="m13 12-6 6 6 6m14-12 6 6-6 6m-5-15-5 18" stroke="white" stroke-width="3.3" stroke-linejoin="round"/>
+<path d="M53 9h46m-46 12h31M1 48h98M1 60h88M1 72h55" stroke="#abc8ff" stroke-width="6"/>
+<path d="M1 48h27m12 12h25" stroke="#699aff" stroke-width="6"/>
+</g>
+<path d="M276 51l26-23h28M132 137l-24 22H74" stroke="#608aef" stroke-width="1.5"/>
+<use href="#pin" x="276" y="51"/><use href="#pin" x="132" y="137"/>
+<g fill="#fff" stroke="#abc7ff"><rect x="308" y="13" width="78" height="28" rx="7"/><rect x="20" y="145" width="89" height="28" rx="7"/></g>
+<g fill="#2b57be" font-family="Consolas,monospace" font-weight="bold" font-size="14" text-anchor="middle"><text x="347" y="32">v2.10.6</text><text x="64" y="164">v1.10.15</text></g>
+<path d="M65 52h12m-6-6v12m252 91h10m-5-5v10" stroke="#7aa6ff" stroke-width="2"/>
+</svg>

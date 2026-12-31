@@ -1,26 +1,53 @@
 # VersionRAG
 
-[English](README.en.md) · [检索结果](runs/007-eval/metrics.json) · [评测题](acceptance/new.json)
+[English](README.en.md) · [本地工作台](desk43) · [证据核对](phase3/evidence.py) · [回归用例](test_window42.py)
 
-把 Pydantic V2 代码改回 V1，`model_dump()` 应该换成什么？搜一下迁移指南就能找到 `dict()` 和 `model_dump()`，难点在于这张表是从 V1 写到 V2 的。用户在问反方向。
+把 Pydantic V2 的 `model_dump()` 改回 V1，该用什么？迁移表能证明方法名的对应关系。要确认参数行为，还得回到相应版本的 API 说明。VersionRAG 把问题拆成可查证的分项，在本地展示结论、缺少的证据和原文行。
 
-VersionRAG 在本机查两份文档快照，支持中英文问题。遇到明确的 API 迁移请求，程序先判断起点和终点，再按正确方向读表，附上原文行链接。部分行为问题会逐项核对原文，证据不足的部分标记为未核实。可展开候选原文复查。
+**4.4 首轮 · 本地单人演示。** 仅覆盖 Pydantic 1.10.15 和 2.10.6 两份快照中的部分官方文档。支持中英文问法。尚未验证第二台设备和真实用户。仓库提供源码、文档快照、部分索引及测试。数据库由本地构建，权重、离线安装包和反馈均不随源码分发。
 
-## 阶段 4.1 · 实验版，独立验收仍有阻塞
+## 启动与试用
 
-在两个文档快照上，新增[目标版本选择](phase3/versions.py)、[问题拆分](phase3/intents.py)与[逐项证据核验](phase3/answers.py)。[引用检查](phase3/proofs.py)按固定文档与原文位置校验。规则覆盖有限，引用真实也可能答非所问。`complete` 只表示程序认为已覆盖所识别的要求。
-
-- 已知问题包括把“保留”理解为“排除”，以及漏掉并列配置或指定字段仍报告完成。修改真实项目之前请逐项核对原文并运行自己的测试。
-- 完成[下方安装](#试一次反向迁移)并设置 `$py` 后，运行以下示例。`--target-version` 允许显式指定文档版本。若它与问题中的明确版本冲突，系统会要求澄清。
+Windows x64、AVX2、PowerShell 7 和 [uv](https://docs.astral.sh/uv/)。在全新仓库目录中选择一种方式安装，预留至少 10 GB 空间。联网安装会下载 Python 3.12、固定依赖、模型和 DuckDB 扩展。
 
 ~~~powershell
-& $py -X utf8 -m phase3 "model_dump() 如何按别名输出并排除未设置的字段？" --target-version 2 --sources
-& $py -X utf8 -m phase3 "V2 的序列化方式？" --target-version 1
+.\setup.ps1
+.\start-versionrag.cmd --check
+.\start-versionrag.cmd
 ~~~
 
-这些示例不会更改索引。第二问应要求澄清，第一问应提到 `by_alias=True` 和 `exclude_unset=True`。
+已有可信离线资源时，第一行改用 `.\setup.ps1 -OfflineAssets ..\assets`。目录结构必须符合[离线清单](delivery44/manifest.json)，包含完整的 python/（CPython 3.12.15 x64）、wheels/（137 个固定包）与 models/（8 项资源，含建库用重排模型压缩包）。安装后保留基础解释器目录。**当前安装入口只比对基础发行版的 python.exe，其他解释器文件需在运行前单独核验。** 同版本的其他 wheel 也可能无法通过摘要校验。若以前设置过 `VR_RECALL_MODELS` 或 `VERSIONRAG_PYTHON`，请先检查是否指向正确资源。
 
-[服务回归样例](test_scope41.py)包含 18 个已知问题和部分拆分边界，适合检查行为变化。它们不代表全新用户问题的效果。下节保留上一阶段的背景。
+1. 打开 [127.0.0.1:8765](http://127.0.0.1:8765/)，输入「Pydantic V2 迁移到 V1，model_dump 怎么改？」核对方向和 `dict`，点击引文查看本地原文。
+2. 试用「多条件查证」，逐项区分有据结论和未核实的要求。核对版本和原文后再修改代码。首次加载和模型生成可能需要几十秒。
+3. 反馈保存在本机 `feedback-local/`，勿填写私人内容。若保存响应丢失，保留原弹窗，按原端口和目录重启再试。已保存的同号同内容请求会返回原结果，内容冲突会被拒绝。刷新页面会失去原编号。Ctrl+C 停服并等推理结束，换端口用 `--port 8766`。
+
+## 本次累计更新与边界
+
+| 范围 | 观察点 |
+| --- | --- |
+| 4.1 收尾 | [版本选择](phase3/versions.py)、[问题拆分](phase3/intents.py)和[证据核对](phase3/answers.py)处理否定与多条件问题。 |
+| 4.2 | [证据窗口](phase3/evidence.py)核对结论、限定条件和引用。命中文档仍可能无法回答。 |
+| 4.3 | [工作台](desk43/web)支持版本选择、分项显示、原文定位和[反馈重试](desk43/feedback.py)。 |
+| 4.4 首轮 | [安装](setup.ps1)和[启动检查](delivery44/checks.py)支持独立本地目录。公开版自己建库并保存本机校验记录。 |
+
+**开发版固定评测。** 255 问中 175 问完整完成，包括 156 个回答和 19 个仅名称映射。按包含合理澄清、拒答等在内的处置口径为 247/255，仍有 8 问未妥善处理。4.4 首轮复算了存档，没有对 255 问重新推理。16 个界面案例中的 28 次引文点击匹配磁盘原文，只验证定位。公开仓不包含全部开发档案。
+
+**已知边界。** 在固定候选与证据窗口回放中，[R11](test_window42.py) 的问题以「Pydantic V2 中」开头时能核实 `union_mode`，加一个「在」就可能仅给参考。这是限定条件识别的局限。需复核重要结论，不能用 `complete` 代替人工判断。
+
+## 公开测试
+
+在安装后的仓库根目录指定公开测试文件。部分检查重放合成输入，完整开发测评单独保留。
+
+~~~powershell
+$py = '.\.venv\Scripts\python.exe'
+$tests = (Get-ChildItem -File -Filter 'test_*.py').Name
+& $py -B -X utf8 -m pytest -q --disable-plugin-autoload --noconftest @tests
+~~~
+
+## 早期实验和命令行
+
+以下检索、问答数据来自早期版本，与上面的分项核验使用不同任务和判据。
 
 ## 阶段 3.1 · 版本识别与工具调用
 
@@ -30,10 +57,9 @@ VersionRAG 在本机查两份文档快照，支持中英文问题。遇到明确
 
 ## 试一次反向迁移
 
-在 Windows x64 上使用 PowerShell 7、[uv](https://docs.astral.sh/uv/) 和支持 AVX2 的 CPU。首次安装会下载 Python 3.12、RAGLite、模型权重和 DuckDB 扩展，请预留数 GB 空间。脚本会校验文件并在本地构建索引。之后可以离线问答，无需云端密钥。
+完成安装后在仓库根目录执行。
 
 ~~~powershell
-.\setup.ps1
 $py = '.\.venv\Scripts\python.exe'
 & $py -X utf8 -m phase3 "Pydantic V2 迁移到 V1，model_dump 怎么改？" --sources
 & $py -X utf8 -m phase3 "Which two operations trigger frozen_field in V2?" --sources

@@ -1,9 +1,18 @@
 """Direct answers limited to the snapshot, owner and question type."""
 
-from phase3.proofs import fact, FIELDS, MODELS, CONFIG
+from phase3.proofs import fact, FIELDS, MODELS, CONFIG, SERIAL, EXPORT
 
 
 CLAIMS = {
+    "2:exclude_fields": fact(
+        "若这些名称是模型的顶层字段名，可以用 model_dump(exclude={fields}) 排除。这里按名称选择，不按字段值判断。",
+        (SERIAL, "methods support `include` and `exclude` arguments", 2),
+        (SERIAL, "print(m.model_dump(exclude={'foo', 'bar'}))", 2),
+    ),
+    "1:exclude_fields": fact(
+        "若这些名称是模型的顶层字段名，可以用 dict(exclude={fields}) 排除。",
+        (EXPORT, "## `model.dict(...)`::* `exclude`: fields to exclude", 1),
+    ),
     "2:extra_policy": fact(
         "V2 默认忽略未识别的额外字段。", (MODELS, "By default, Pydantic models won't error", 1)
     ),

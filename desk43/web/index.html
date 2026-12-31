@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VersionRAG · Pydantic 文档查证</title>
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header>
+ <nav aria-label="工具">
+  <div class="brand"><img src="/mark.svg" alt="" width="37" height="37">VersionRAG</div>
+  <span id="health" role="status">正在连接</span>
+  <button id="guide" aria-label="使用指南" data-icon="help">使用指南</button>
+ </nav>
+</header>
+<main>
+ <section class="hero">
+  <div><h1>Pydantic 文档查证</h1><p>查 API 用法，对比版本差异，逐条核对官方原文。</p></div>
+  <img src="/layers.svg" width="396" height="200" alt="">
+ </section>
+ <form id="editor" autocomplete="off">
+  <div class="inputRow">
+   <textarea id="q" aria-label="查证问题" maxlength="600" rows="3" placeholder="想了解 Pydantic 的哪个用法？可以直接粘贴 API 名称或代码片段…" spellcheck="false"></textarea>
+   <button id="clear" type="button" data-icon="x" title="清空问题" aria-label="清空问题" hidden></button>
+  </div>
+  <div class="tools">
+   <strong>目标版本</strong>
+   <div class="versions" role="group" aria-label="已收录的版本">
+    <label><input type="radio" name="version" checked value=""><span data-icon="auto">自动判断</span></label>
+    <label><input type="radio" name="version" value="1.10.15"><span>1.10.15</span></label>
+    <label><input type="radio" name="version" value="2.10.6"><span>2.10.6</span></label>
+   </div>
+   <div id="hint">Ctrl + Enter</div>
+   <button id="ask" class="primary" data-icon="search" type="submit">开始查证</button>
+  </div>
+ </form>
+ <div id="problem" role="alert" hidden><span data-icon="warn"></span><p></p><button id="retry" data-icon="retry">重试</button></div>
+ <div id="loading" role="status" hidden><span class="spinner"></span><div><b>正在查证本地文档</b><p>首次加载和模型推理需要一些时间，请稍候。</p></div><time>0 s</time></div>
+ <section id="examples">
+   <div class="bar"><h2>试试这些问题</h2><button id="shuffle" data-icon="retry">换一组</button></div>
+   <div id="list"></div>
+ </section>
+ <section id="result" hidden aria-labelledby="heading">
+  <div class="bar"><h2 id="heading" tabindex="-1">查证结果</h2><button id="reset" data-icon="plus">新查证</button></div>
+  <div class="split">
+   <section class="answers card">
+    <div id="summary"></div><div id="requests"></div><div id="notes"></div>
+    <details><summary>查看服务原文</summary><pre id="original"></pre></details>
+    <div id="vote"><span>解决了你的问题吗？</span><button data-icon="yes" id="yes">已解决</button><button data-icon="no" id="no">未解决</button></div>
+    <p role="status" id="saved" hidden></p>
+   </section>
+   <aside id="reader" class="card" aria-label="引用原文">
+    <div class="bar readerTop"><h3 data-icon="book">引用原文</h3>
+     <div class="pager"><button id="prev" data-icon="left" aria-label="上一处引文"></button><span id="index"></span><button id="next" data-icon="right" aria-label="下一处引文"></button></div>
+     <button id="close" data-icon="x" aria-label="关闭原文"></button>
+    </div>
+    <div id="location"></div>
+    <div id="lines" tabindex="0" aria-label="本地文档行" dir="ltr"></div>
+    <div class="bar readerEnd"><button id="copy" data-icon="copy">复制引文</button><a id="remote" data-icon="external" target="_blank" rel="noopener noreferrer">上游文档</a></div>
+   </aside>
+  </div>
+ </section>
+ <footer data-icon="shield">本地运行<span>·</span>问题与文档均在本机处理</footer>
+</main>
+<dialog id="help" aria-labelledby="helpTitle">
+ <div class="bar"><h2 id="helpTitle">使用指南</h2><button data-close data-icon="x" aria-label="关闭"></button></div>
+ <h3>选择文档版本</h3><p>仅收录 Pydantic 1.10.15 和 2.10.6 的部分官方文档。自动判断会分析问题里的版本。跨版本比较请用自动判断，迁移时写清起点和目标。</p>
+ <h3>查看结论与缺口</h3><p>同一个问题可能有多个子项。名称映射仅核对名字，待查证材料仅供阅读。部分回答中的未核实条件需要另行确认。</p>
+ <h3>核对原文</h3><p>点击结论下的文件名，查看本地原文。高亮行对应引文，上下各附最多三行。打开上游文档才需要联网。</p>
+ <h3>本地与隐私</h3><p>问题最多 600 字，按 Ctrl + Enter 提交。默认不保存问答。主动反馈后，仅在本机保存匿名编号、版本和结果类别及你提交的内容。</p>
+</dialog>
+<dialog id="feedback" aria-labelledby="feedbackTitle">
+ <form id="send" autocomplete="off">
+  <div class="bar"><h2 id="feedbackTitle">反馈</h2><button type="button" data-close data-icon="x" aria-label="关闭"></button></div>
+  <label>原因<select id="reason" required></select></label>
+  <label>补充说明（可选）<textarea id="note" maxlength="400" rows="4" placeholder="请勿填写账号、密钥等敏感信息"></textarea></label>
+  <p>只在本机保存匿名编号、版本、结果类别和以上反馈，不附带问题或回答。</p>
+  <p id="saveError" role="alert"></p>
+  <button type="submit" class="primary">保存反馈</button>
+ </form>
+</dialog>
+</body>
+</html>

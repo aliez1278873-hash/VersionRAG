@@ -1,26 +1,53 @@
 # VersionRAG
 
-[中文](README.md) · [Retrieval results](runs/007-eval/metrics.json) · [Questions](acceptance/new.json)
+[中文](README.md) · [Local workspace](desk43) · [Evidence checks](phase3/evidence.py) · [Regression cases](test_window42.py)
 
-What replaces `model_dump()` when you port a Pydantic V2 service **back to V1**? A search finds both names in the migration guide. The guide lists them in the opposite direction.
+How do you port Pydantic V2's `model_dump()` back to V1? A migration table supports a name mapping. A claim about arguments needs evidence from the relevant API documentation. VersionRAG separates the requirements and shows supporting lines alongside unresolved parts.
 
-VersionRAG searches two Pydantic snapshots locally in English and Chinese. For explicit API migrations it determines the source and target, reads the mapping in that direction and links to the original line. For supported behavior questions it checks individual claims against pinned passages and flags missing evidence.
+**4.4, round one.** Local Windows demo for one operator. Chinese and English questions over selected documentation from Pydantic 1.10.15 and 2.10.6. Testing is limited to one machine and controlled tasks. The repository provides source, documentation snapshots, selected indexes and tests. The main database is built locally. Weights, binary kits and private feedback stay outside Git.
 
-## Phase 4.1 · Experimental, independent review still open
+## Start the workspace
 
-[Version selection](phase3/versions.py), [request parsing](phase3/intents.py), [claim checks](phase3/answers.py) and [source verification](phase3/proofs.py) operate on the two pinned snapshots. A genuine quote can still answer the wrong question. The service sets `complete` against the requirements it detected.
-
-- Known failures include treating a request to keep a field as an exclusion and missing a second setting or a named field while reporting completion. Check every requirement before applying advice to real data.
-- After [setup](#try-a-downgrade), set `$py` as shown below and try the examples. The second query deliberately conflicts with the selected version and should ask for clarification.
+Use PowerShell 7 on Windows x64 with AVX2 and [uv](https://docs.astral.sh/uv/). Allow at least 10 GB of free space and start in a fresh checkout. The online installer downloads Python 3.12, pinned dependencies, models and DuckDB extensions.
 
 ~~~powershell
-& $py -X utf8 -m phase3 "How can model_dump() use aliases and omit unset fields?" --target-version 2 --sources
-& $py -X utf8 -m phase3 "Pydantic V2 serialization" --target-version 1
+.\setup.ps1
+.\start-versionrag.cmd --check
+.\start-versionrag.cmd
 ~~~
 
-The first query should return `by_alias=True` and `exclude_unset=True`. The service can suggest passages for unsupported questions. Its generated prose stays out of verified answers.
+For an existing trusted kit, replace the first line with `.\setup.ps1 -OfflineAssets ..\assets`. Follow the [inventory](delivery44/manifest.json). Supply python/ with the full CPython 3.12.15 x64 distribution, wheels/ with 137 matching wheels and models/ with eight assets including the ranker archive for indexing. Keep the base Python directory in place. **The initial interpreter check covers python.exe only. Independently verify the rest of the distribution before use.** Check any existing `VR_RECALL_MODELS` or `VERSIONRAG_PYTHON` overrides.
 
-[Service regressions](test_scope41.py) include 18 known questions and additional boundary checks. They exercise established behavior and do not estimate performance on new traffic. The next section records earlier work.
+1. Open [127.0.0.1:8765](http://127.0.0.1:8765/). Try “Pydantic V2 迁移到 V1，model_dump 怎么改？” Check the direction, `dict` and the cited lines.
+2. Select the multi-condition example. Inspect each claim, any gaps and the selected version before applying a change. A cold start or model call may take tens of seconds.
+3. Feedback stays in `feedback-local/`. Keep sensitive data out. If the response is lost after a save, keep the dialog open and retry with the same port, folder and content. Conflicting retries are rejected. Reloading the page loses the original ID. Stop with Ctrl+C and wait for inference to finish. Use `--port 8766` for an alternate port.
+
+## Changes and limits
+
+| Scope | What to inspect |
+| --- | --- |
+| 4.1 follow-up | [Version selection](phase3/versions.py), [request splitting](phase3/intents.py) and [claim checks](phase3/answers.py) for negation and multiple requirements. |
+| 4.2 | [Evidence checks](phase3/evidence.py) for qualifiers, text and citations. A retrieved passage may still leave a gap. |
+| 4.3 | [Local UI](desk43/web) for selecting a version, checking each item, opening sources and [retrying feedback](desk43/feedback.py). |
+| 4.4 round one | [Setup](setup.ps1) and [preflight](delivery44/checks.py) support isolated local installs. The public version creates a local database and records its fingerprint. |
+
+In a fixed development evaluation, 175/255 questions were fully resolved, including 156 answers and 19 name-only mappings. The broader handling criterion included appropriate clarification and refusal, yielding 247/255 with eight unresolved cases. Round one rescored the archive without rerunning all 255 inferences. A separate UI check matched 28 citation clicks to disk across 16 cases. That checks navigation only. Full internal archives are excluded.
+
+**Known limitation.** With identical candidate text and evidence windows, adding “在” before “Pydantic V2 中” in [R11](test_window42.py) can downgrade the verified `union_mode` result to reference only. Check important claims manually even when the app reports `complete`.
+
+## Public tests
+
+Run the root-level test files after installation. Some tests replay synthetic fixtures. The original development evaluation had wider coverage.
+
+~~~powershell
+$py = '.\.venv\Scripts\python.exe'
+$tests = (Get-ChildItem -File -Filter 'test_*.py').Name
+& $py -B -X utf8 -m pytest -q --disable-plugin-autoload --noconftest @tests
+~~~
+
+## Earlier experiments and CLI
+
+The following retrieval and QA numbers used different tasks and scoring criteria.
 
 ## Phase 3.1 · Routing and tool use
 
@@ -30,10 +57,9 @@ The first query should return `by_alias=True` and `exclude_unset=True`. The serv
 
 ## Try a downgrade
 
-Use PowerShell 7 and [uv](https://docs.astral.sh/uv/) on Windows x64 with AVX2. Allow several GB for Python 3.12, RAGLite, model weights and DuckDB extensions. Setup downloads and checks the assets, then builds the database locally. Queries work offline after setup.
+After setup, run these commands from the repository root.
 
 ~~~powershell
-.\setup.ps1
 $py = '.\.venv\Scripts\python.exe'
 & $py -X utf8 -m phase3 "Migrating from Pydantic V2 to V1, what replaces model_dump()?" --sources
 & $py -X utf8 -m phase3 "Which two operations trigger frozen_field in V2?" --sources

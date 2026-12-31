@@ -38,6 +38,14 @@ def bind_facets(req, route, previous):
         )
         if paired[0].kind == "rule":
             return paired
+    fields = next(
+        (tuple(f.cue.split(",")) for f in req.facets if f.subject == "exclude_fields"), ()
+    )
+    allowed_fields = fields
+    if any(f.subject in ("unknown_filter", "preserve") for f in req.facets):
+        from phase3.export_ops import scoped_field_names
+
+        allowed_fields += tuple(scoped_field_names(s))
     for f in req.facets:
         key = f.subject
         mode = f.mode
@@ -58,9 +66,15 @@ def bind_facets(req, route, previous):
         elif key == "alias_roles" and route.get("target") == "1":
             reason = "V1 别名在校验和序列化中的适用范围"
         t = Task(
-            "gap" if reason else "rule", key, s, aspect=reason or aspect, owner=f.owner, mode=mode
+            "gap" if reason else "rule",
+            key,
+            s,
+            aspect=reason or aspect,
+            owner=f.owner,
+            mode=mode,
+            operands=fields if key == "exclude_fields" else (),
         )
-        scoped = check_scope([t], s, route, previous)[0]
+        scoped = check_scope([t], s, route, previous, allowed_fields)[0]
         if scoped != t:
             scoped = replace(scoped, aspect=aspect + "，" + scoped.aspect, owner=f.owner, mode=mode)
         tasks.append(scoped)
@@ -186,7 +200,9 @@ def conditions(s, prior, context, route):
             return facets + [task("none", "排除 None")]
         return facets
     if has(r"update\b|更新数据|更新值|更新参数") and (has("copy|拷贝|复制") or "copy" in prior):
-        depth = [task("copy", "复制深度")] if has("深拷贝|浅拷贝|深复制|浅复制|shallow|deep") else []
+        depth = (
+            [task("copy", "复制深度")] if has("深拷贝|浅拷贝|深复制|浅复制|shallow|deep") else []
+        )
         if has(r"validat|校验|验证|检查"):
             return depth + gap("model_copy", "update 示例未说明传入数据是否经过校验")
         return depth + [task("model_copy", "更新参数", "open")]
@@ -290,7 +306,7 @@ OPTIONS = {
 }
 
 
-def check_scope(tasks, s, r, previous):
+def check_scope(tasks, s, r, previous, fields=()):
     def gap(name, reason):
         return Task("gap", name, s, aspect=reason)
 
@@ -308,7 +324,7 @@ def check_scope(tasks, s, r, previous):
             allowed = {"model_copy", "copy"} if key == "copy" else {"model_dump", "dict"}
             if (
                 (obj and obj.isdisjoint(allowed))
-                or explicit - OPTIONS
+                or explicit - OPTIONS - {name.lower() for name in fields}
                 or (not obj and previous in {"copy", "model_copy"} and key in EXPORT)
             ):
                 candidate = gap(key, "相关规则不覆盖所问方法或参数")
